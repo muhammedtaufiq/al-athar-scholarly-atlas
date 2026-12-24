@@ -1,0 +1,313 @@
+[
+  {
+    "id": "lex_hijrah",
+    "term_vowelled": "الْهِجْرَة",
+    "transliteration": "Al-Hijrah",
+    "root": "هـ - ج - ر",
+    "sarf_form": "Fi'lah (Noun of Manner / State)",
+    "classical_def": "Deliberate severance from a state of oppression to establish a principled sanctuary and moral order (Lisan al-Arab).",
+    "quran_occurrences": [
+      "4:100",
+      "9:20",
+      "16:41"
+    ],
+    "linked_events": [
+      "evt_hijrah_constitution"
+    ]
+  },
+  {
+    "id": "lex_shura",
+    "term_vowelled": "الشُّورَى",
+    "transliteration": "Al-Shura",
+    "root": "ش - و - ر",
+    "sarf_form": "Fu'la (Verbal Noun)",
+    "classical_def": "Extracting wisdom through structured mutual consultation—originally derived from extracting pure honey from a hive.",
+    "quran_occurrences": [
+      "3:159",
+      "42:38"
+    ],
+    "linked_events": [
+      "evt_badr",
+      "evt_uhud",
+      "evt_khandaq"
+    ]
+  },
+  {
+    "id": "lex_fath",
+    "term_vowelled": "الْفَتْح",
+    "transliteration": "Al-Fath",
+    "root": "ف - ت - ح",
+    "sarf_form": "Fa'l (Masdar)",
+    "classical_def": "Opening, unlocking, or decisive resolution. Used in Surah Al-Fath (48:1) for the diplomatic Treaty of Hudaybiyyah before Makkah was entered.",
+    "quran_occurrences": [
+      "48:1",
+      "110:1",
+      "8:19"
+    ],
+    "linked_events": [
+      "evt_hudaybiyyah"
+    ]
+  },
+  {
+    "id": "lex_ummah",
+    "term_vowelled": "الأُمَّة",
+    "transliteration": "Al-Ummah",
+    "root": "أ - م - م",
+    "sarf_form": "Fu'lah",
+    "classical_def": "A purposeful community bound by shared values, covenant, and direction (related to 'Umm' [origin/mother] and 'Imam' [guide]).",
+    "quran_occurrences": [
+      "2:143",
+      "3:110",
+      "21:92"
+    ],
+    "linked_events": [
+      "evt_hijrah_constitution"
+    ]
+  },
+  {
+    "id": "lex_furqan",
+    "term_vowelled": "الْفُرْقَان",
+    "transliteration": "Al-Furqan",
+    "root": "ف - ر - ق",
+    "sarf_form": "Fu'lan (Intensive Criterion)",
+    "classical_def": "The decisive criterion that separates truth from falsehood. Applied to both the Qur'an and the Day of Badr (Yawm al-Furqan).",
+    "quran_occurrences": [
+      "8:41",
+      "25:1",
+      "2:185"
+    ],
+    "linked_events": [
+      "evt_badr"
+    ]
+  },
+  {
+    "id": "lex_bayah",
+    "term_vowelled": "الْبَيْعَة",
+    "transliteration": "Al-Bay'ah",
+    "root": "ب - ي - ع",
+    "sarf_form": "Fa'lah (Contractual Pledge)",
+    "classical_def": "A binding mutual covenant of allegiance and public trust—derived from commercial exchange where both parties uphold obligations.",
+    "quran_occurrences": [
+      "48:10",
+      "48:18",
+      "60:12"
+    ],
+    "linked_events": [
+      "evt_hudaybiyyah"
+    ]
+  },
+  {
+    "id": "lex_aman",
+    "term_vowelled": "الأَمَان",
+    "transliteration": "Al-Aman",
+    "root": "أ - م - ن",
+    "sarf_form": "Fa'al (Security / Sanctuary)",
+    "classical_def": "Legal guarantee of life, property, and religious security granted by an Islamic authority, exemplified in the Pact of Umar.",
+    "quran_occurrences": [
+      "9:6",
+      "2:126"
+    ],
+    "linked_events": [
+      "evt_pact_umar"
+    ]
+  },
+  {
+    "id": "lex_ikhtilaf",
+    "term_vowelled": "الاخْتِلَاف",
+    "transliteration": "Al-Ikhtilaf",
+    "root": "خ - ل - ف",
+    "sarf_form": "Ifti'al (Form VIII Masdar)",
+    "classical_def": "Principled scholarly divergence based on differing chains of transmission, linguistic readings, or historical reports.",
+    "quran_occurrences": [
+      "30:22",
+      "2:164"
+    ],
+    "linked_events": [
+      "evt_birth",
+      "evt_yarmouk"
+    ]
+  },
+  {
+    "id": "lex_tahqiq",
+    "term_vowelled": "التَّحْقِيق",
+    "transliteration": "Al-Tahqiq",
+    "root": "ح - ق - ق",
+    "sarf_form": "Taf'il (Form II Masdar)",
+    "classical_def": "Rigorous verification and critical authentication of texts, chains (isnad), and historical claims.",
+    "quran_occurrences": [
+      "8:8",
+      "10:82"
+    ],
+    "linked_events": [
+      "evt_yamamah_mushaf"
+    ]
+  },
+  {
+    "id": "lex_ansab",
+    "term_vowelled": "الأَنْسَاب",
+    "transliteration": "Al-Ansab",
+    "root": "ن - س - ب",
+    "sarf_form": "Af'al (Broken Plural of Nasab)",
+    "classical_def": "Genealogical lineages and tribal kinship networks—essential for decoding pre-Islamic and early Islamic diplomacy.",
+    "quran_occurrences": [
+      "23:101",
+      "25:54"
+    ],
+    "linked_events": [
+      "evt_birth",
+      "evt_hijrah_constitution"
+    ]
+  },
+  {
+    "id": "lex_asbab",
+    "term_vowelled": "أَسْبَابُ النُّزُول",
+    "transliteration": "Asbab al-Nuzul",
+    "root": "س - ب - ب / ن - ز - ل",
+    "sarf_form": "Idafah (Construct Phrase)",
+    "classical_def": "The specific historical occasions, questions, or battlefield contexts accompanying the revelation of Qur'anic verses.",
+    "quran_occurrences": [
+      "17:106",
+      "25:32"
+    ],
+    "linked_events": [
+      "evt_badr",
+      "evt_uhud",
+      "evt_hudaybiyyah"
+    ]
+  },
+  {
+    "id": "lex_sakinah",
+    "term_vowelled": "السَّكِينَة",
+    "transliteration": "Al-Sakinah",
+    "root": "س - ك - ن",
+    "sarf_form": "Fa'ilah",
+    "classical_def": "Divinely sent composure and strategic steadiness under extreme pressure—descended at the Cave of Thawr, Hudaybiyyah, and Hunayn.",
+    "quran_occurrences": [
+      "9:26",
+      "9:40",
+      "48:4",
+      "48:18"
+    ],
+    "linked_events": [
+      "evt_hudaybiyyah"
+    ]
+  },
+  {
+    "id": "lex_wahy",
+    "term_vowelled": "الْوَحْي",
+    "transliteration": "Al-Wahy",
+    "root": "و - ح - ي",
+    "sarf_form": "Fa'l (Masdar)",
+    "classical_def": "Swift, direct divine communication or inspiration conveyed to the Prophets.",
+    "quran_occurrences": [
+      "42:51",
+      "53:4"
+    ],
+    "linked_events": [
+      "evt_first_revelation"
+    ]
+  },
+  {
+    "id": "lex_isnad",
+    "term_vowelled": "الإِسْنَاد",
+    "transliteration": "Al-Isnad",
+    "root": "س - ن - د",
+    "sarf_form": "If'al (Form IV Masdar)",
+    "classical_def": "The unbroken chain of human transmitters supporting a report—called by Abdullah ibn al-Mubarak 'part of the religion.'",
+    "quran_occurrences": [
+      "63:4"
+    ],
+    "linked_events": [
+      "evt_sahih_bukhari"
+    ]
+  },
+  {
+    "id": "lex_ijtihad",
+    "term_vowelled": "الاجْتِهَاد",
+    "transliteration": "Al-Ijtihad",
+    "root": "ج - هـ - د",
+    "sarf_form": "Ifti'al (Form VIII Masdar)",
+    "classical_def": "Exerting utmost scholarly effort to derive legal rulings from primary texts, famously endorsed by the Prophet (ﷺ) when sending Mu'adh ibn Jabal to Yemen.",
+    "quran_occurrences": [
+      "29:69"
+    ],
+    "linked_events": [
+      "evt_umar_ii_hadith"
+    ]
+  },
+  {
+    "id": "lex_taqwa",
+    "term_vowelled": "التَّقْوَى",
+    "transliteration": "Al-Taqwa",
+    "root": "و - ق - ي",
+    "sarf_form": "Fa'la (Protective Consciousness)",
+    "classical_def": "Vigilant moral awareness of Allah that shields a person or community from injustice—the foundation upon which Masjid Quba was built.",
+    "quran_occurrences": [
+      "2:2",
+      "9:108",
+      "49:13"
+    ],
+    "linked_events": [
+      "evt_farewell_pilgrimage"
+    ]
+  },
+  {
+    "id": "lex_hikmah",
+    "term_vowelled": "الْحِكْمَة",
+    "transliteration": "Al-Hikmah",
+    "root": "ح - ك - م",
+    "sarf_form": "Fi'lah",
+    "classical_def": "Placing every word, law, and strategic action in its exact proper place; coupled with the Book throughout the Qur'an.",
+    "quran_occurrences": [
+      "2:269",
+      "16:125"
+    ],
+    "linked_events": [
+      "evt_founding_baghdad"
+    ]
+  },
+  {
+    "id": "lex_asabiyyah",
+    "term_vowelled": "الْعَصَبِيَّة",
+    "transliteration": "Al-Asabiyyah",
+    "root": "ع - ص - ب",
+    "sarf_form": "Nisbah Abstract Noun",
+    "classical_def": "Group solidarity and social cohesion; condemned when used for blind tribalism, and analyzed sociologically by Ibn Khaldun as the engine of state formation.",
+    "quran_occurrences": [
+      "12:8"
+    ],
+    "linked_events": [
+      "evt_founding_baghdad"
+    ]
+  },
+  {
+    "id": "lex_usul",
+    "term_vowelled": "أُصُولُ الْفِقْه",
+    "transliteration": "Usul al-Fiqh",
+    "root": "أ - ص - ل / ف - ق - هـ",
+    "sarf_form": "Idafah (Construct Phrase)",
+    "classical_def": "The foundational methodology of Islamic legal theory—systematically codified by Imam al-Shafi'i in Al-Risalah.",
+    "quran_occurrences": [
+      "14:24",
+      "9:122"
+    ],
+    "linked_events": [
+      "evt_founding_baghdad"
+    ]
+  },
+  {
+    "id": "lex_hurmah",
+    "term_vowelled": "الْحُرْمَة",
+    "transliteration": "Al-Hurmah",
+    "root": "ح - ر - م",
+    "sarf_form": "Fu'lah (Inviolable Sanctity)",
+    "classical_def": "Sacred inviolability of human life, dignity, and property—proclaimed universally in the Farewell Sermon at Arafat.",
+    "quran_occurrences": [
+      "22:30",
+      "2:194"
+    ],
+    "linked_events": [
+      "evt_farewell_pilgrimage"
+    ]
+  }
+]

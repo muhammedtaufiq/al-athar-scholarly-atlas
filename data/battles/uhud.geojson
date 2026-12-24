@@ -1,0 +1,94 @@
+{
+  "id": "uhud",
+  "name": "Battle of Uhud (Shawwal 3 AH / 625 CE)",
+  "center": [
+    24.5019,
+    39.6122
+  ],
+  "zoom": 14,
+  "summary": "50 archers stationed on Jabal al-Rumat protected the Muslim left flank. When most descended prematurely, Khalid ibn al-Walid swept behind the hill to encircle the Muslim center.",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "Jabal al-Rumat (Archers' Hill)",
+        "side": "terrain",
+        "phase": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.6115,
+          24.4995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "Muslim Main Line (Backed by Mount Uhud)",
+        "side": "muslim",
+        "phase": 1
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            39.609,
+            24.503
+          ],
+          [
+            39.614,
+            24.503
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "Khalid ibn al-Walid's Cavalry Flanking Sweep",
+        "side": "opposing",
+        "phase": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            39.616,
+            24.495
+          ],
+          [
+            39.6175,
+            24.5005
+          ],
+          [
+            39.6125,
+            24.5015
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "Prophetic Rally to Uhud High Ground",
+        "side": "muslim",
+        "phase": 3
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            39.6115,
+            24.502
+          ],
+          [
+            39.612,
+            24.506
+          ]
+        ]
+      }
+    }
+  ]
+}

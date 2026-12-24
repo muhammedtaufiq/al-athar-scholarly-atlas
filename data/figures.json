@@ -1,0 +1,2923 @@
+[
+  {
+    "id": "fig_muhammad",
+    "name": "Muhammad ibn Abdullah (ﷺ)",
+    "arabic_name": "مُحَمَّدٌ رَسُولُ اللَّهِ ﷺ",
+    "kunya": "Abu al-Qasim",
+    "clan": "Banu Hashim (Quraysh)",
+    "tabaqah": "Prophet & Messenger (Khatam al-Nabiyyin)",
+    "birth_year": 570,
+    "death_year": 632,
+    "color": "#d4af37",
+    "nasab_parent_id": null,
+    "lineage_links": [
+      {
+        "target_id": "fig_ali",
+        "relation": "Cousin & Son-in-law"
+      },
+      {
+        "target_id": "fig_abu_bakr",
+        "relation": "Closest Companion & Father-in-law"
+      },
+      {
+        "target_id": "fig_umar",
+        "relation": "Senior Advisor & Father-in-law"
+      },
+      {
+        "target_id": "fig_uthman",
+        "relation": "Son-in-law (Dhul-Nurayn)"
+      },
+      {
+        "target_id": "fig_aishah",
+        "relation": "Spouse (Umm al-Mu'minin)"
+      }
+    ],
+    "biography": "The Final Messenger of Islam (ﷺ), unifier of Arabia, and architect of the Madinan constitutional order.",
+    "waypoints": [
+      {
+        "year": 570,
+        "location_id": "loc_makkah",
+        "role": "Birth in the Year of the Elephant (Am al-Fil)"
+      },
+      {
+        "year": 610,
+        "location_id": "loc_makkah",
+        "role": "First Revelation at Cave Hira (Surah Al-Alaq)"
+      },
+      {
+        "year": 619,
+        "location_id": "loc_taif",
+        "role": "Mission to Al-Ta'if during the Year of Sorrow"
+      },
+      {
+        "year": 620,
+        "location_id": "loc_quds",
+        "role": "Al-Isra' wal-Mi'raj (Night Journey)"
+      },
+      {
+        "year": 622,
+        "location_id": "loc_madinah",
+        "role": "Al-Hijrah & Constitution of Madinah"
+      },
+      {
+        "year": 624,
+        "location_id": "loc_badr",
+        "role": "Supreme Commander at Battle of Badr"
+      },
+      {
+        "year": 625,
+        "location_id": "loc_uhud",
+        "role": "Supreme Commander at Battle of Uhud"
+      },
+      {
+        "year": 627,
+        "location_id": "loc_khandaq",
+        "role": "Strategic Defense at Battle of the Trench"
+      },
+      {
+        "year": 628,
+        "location_id": "loc_hudaybiyyah",
+        "role": "Architect of the Treaty of Hudaybiyyah"
+      },
+      {
+        "year": 628,
+        "location_id": "loc_khaybar",
+        "role": "Campaign of Khaybar"
+      },
+      {
+        "year": 630,
+        "location_id": "loc_makkah",
+        "role": "Peaceful Opening of Makkah (Fath Makkah)"
+      },
+      {
+        "year": 630,
+        "location_id": "loc_hunayn",
+        "role": "Battle of Hunayn & Siege of Ta'if"
+      },
+      {
+        "year": 630,
+        "location_id": "loc_tabuk",
+        "role": "Expedition of Tabuk (Northern Deterrence)"
+      },
+      {
+        "year": 632,
+        "location_id": "loc_makkah",
+        "role": "Farewell Pilgrimage (Hajjat al-Wada')"
+      },
+      {
+        "year": 632,
+        "location_id": "loc_madinah",
+        "role": "Passing in Madinah (12 Rabi' al-Awwal 11 AH)"
+      }
+    ]
+  },
+  {
+    "id": "fig_abu_bakr",
+    "name": "Abu Bakr al-Siddiq (RA)",
+    "arabic_name": "أَبُو بَكْرٍ الصِّدِّيق",
+    "kunya": "Abu Bakr (Abdullah ibn Abi Quhafah)",
+    "clan": "Banu Taym (Quraysh)",
+    "tabaqah": "1st Rashidun Caliph / Asharah Mubasharah",
+    "birth_year": 573,
+    "death_year": 634,
+    "color": "#2ecc71",
+    "nasab_parent_id": null,
+    "lineage_links": [
+      {
+        "target_id": "fig_aishah",
+        "relation": "Father"
+      },
+      {
+        "target_id": "fig_muhammad",
+        "relation": "Companion in the Cave & Father-in-law"
+      }
+    ],
+    "biography": "First Rightly Guided Caliph (632–634 CE). Preserved the unity of the Ummah during the Ridda crisis, initiated the Mushaf compilation, and dispatched the Syrian and Iraqi campaigns.",
+    "waypoints": [
+      {
+        "year": 610,
+        "location_id": "loc_makkah",
+        "role": "First adult male to embrace Islam"
+      },
+      {
+        "year": 622,
+        "location_id": "loc_madinah",
+        "role": "Companion of the Hijrah (Cave Thawr)"
+      },
+      {
+        "year": 624,
+        "location_id": "loc_badr",
+        "role": "Senior counselor at Badr"
+      },
+      {
+        "year": 630,
+        "location_id": "loc_tabuk",
+        "role": "Standard-bearer & major financier"
+      },
+      {
+        "year": 632,
+        "location_id": "loc_madinah",
+        "role": "Elected 1st Caliph at Saqifah; directed Ridda Wars & Qur'an compilation"
+      }
+    ]
+  },
+  {
+    "id": "fig_umar",
+    "name": "Umar ibn al-Khattab (RA)",
+    "arabic_name": "عُمَرُ بْنُ الْخَطَّاب",
+    "kunya": "Abu Hafs (Al-Faruq)",
+    "clan": "Banu Adi (Quraysh)",
+    "tabaqah": "2nd Rashidun Caliph / Asharah Mubasharah",
+    "birth_year": 584,
+    "death_year": 644,
+    "color": "#3498db",
+    "nasab_parent_id": null,
+    "lineage_links": [
+      {
+        "target_id": "fig_muhammad",
+        "relation": "Senior Advisor & Father-in-law (via Hafsah)"
+      }
+    ],
+    "biography": "Second Rightly Guided Caliph (634–644 CE). Institutionalized the Diwan (treasury/stipend registry), Hijri calendar, judicial independence, and oversaw the openings of Al-Sham, Iraq, and Egypt.",
+    "waypoints": [
+      {
+        "year": 616,
+        "location_id": "loc_makkah",
+        "role": "Public declaration of Islam at the Ka'bah"
+      },
+      {
+        "year": 622,
+        "location_id": "loc_madinah",
+        "role": "Public Hijrah to Madinah"
+      },
+      {
+        "year": 624,
+        "location_id": "loc_badr",
+        "role": "Senior counselor at Badr"
+      },
+      {
+        "year": 628,
+        "location_id": "loc_hudaybiyyah",
+        "role": "Witness to Treaty of Hudaybiyyah"
+      },
+      {
+        "year": 634,
+        "location_id": "loc_madinah",
+        "role": "Assumed Caliphate; established Diwan & Hijri calendar"
+      },
+      {
+        "year": 637,
+        "location_id": "loc_quds",
+        "role": "Traveled to Jerusalem to sign the Pact of Umar (Al-Uhda al-Umariyyah)"
+      },
+      {
+        "year": 644,
+        "location_id": "loc_madinah",
+        "role": "Martyred in Al-Masjid al-Nabawi"
+      }
+    ]
+  },
+  {
+    "id": "fig_uthman",
+    "name": "Uthman ibn Affan (RA)",
+    "arabic_name": "عُثْمَانُ بْنُ عَفَّان",
+    "kunya": "Abu Amr (Dhul-Nurayn)",
+    "clan": "Banu Umayyah (Quraysh)",
+    "tabaqah": "3rd Rashidun Caliph / Asharah Mubasharah",
+    "birth_year": 576,
+    "death_year": 656,
+    "color": "#9b59b6",
+    "nasab_parent_id": null,
+    "lineage_links": [
+      {
+        "target_id": "fig_muhammad",
+        "relation": "Son-in-law (Ruqayyah & Umm Kulthum)"
+      }
+    ],
+    "biography": "Third Rightly Guided Caliph (644–656 CE). Standardized and distributed the canonical Uthmanic Mushaf across the provinces, built the first Muslim navy, and financed the Tabuk army and Well of Rumah.",
+    "waypoints": [
+      {
+        "year": 615,
+        "location_id": "loc_aksum",
+        "role": "First Hijrah to Abyssinia"
+      },
+      {
+        "year": 622,
+        "location_id": "loc_madinah",
+        "role": "Purchased Well of Rumah for public endowment (Waqf)"
+      },
+      {
+        "year": 628,
+        "location_id": "loc_hudaybiyyah",
+        "role": "Diplomatic envoy to Quraysh"
+      },
+      {
+        "year": 630,
+        "location_id": "loc_tabuk",
+        "role": "Outfitted one-third of the Tabuk expedition"
+      },
+      {
+        "year": 644,
+        "location_id": "loc_madinah",
+        "role": "3rd Caliph; standardized the Qur'anic codex (Al-Mushaf al-Imam)"
+      }
+    ]
+  },
+  {
+    "id": "fig_ali",
+    "name": "Ali ibn Abi Talib (RA)",
+    "arabic_name": "عَلِيُّ بْنُ أَبِي طَالِب",
+    "kunya": "Abu al-Hasan / Abu Turab",
+    "clan": "Banu Hashim (Quraysh)",
+    "tabaqah": "4th Rashidun Caliph / Asharah Mubasharah",
+    "birth_year": 600,
+    "death_year": 661,
+    "color": "#e67e22",
+    "nasab_parent_id": null,
+    "lineage_links": [
+      {
+        "target_id": "fig_muhammad",
+        "relation": "Cousin & Son-in-law (via Fatimah)"
+      }
+    ],
+    "biography": "Fourth Rightly Guided Caliph (656–661 CE), master jurist, and standard-bearer at Badr and Khaybar. Shifted the administrative capital to Kufa and authored foundational principles of governance.",
+    "waypoints": [
+      {
+        "year": 622,
+        "location_id": "loc_makkah",
+        "role": "Slept in the Prophet's bed to return Makkan trusts"
+      },
+      {
+        "year": 624,
+        "location_id": "loc_badr",
+        "role": "Champion in opening duel & standard-bearer"
+      },
+      {
+        "year": 628,
+        "location_id": "loc_hudaybiyyah",
+        "role": "Official scribe of the Treaty of Hudaybiyyah"
+      },
+      {
+        "year": 628,
+        "location_id": "loc_khaybar",
+        "role": "Led the decisive breach of Fortress Qamus"
+      },
+      {
+        "year": 656,
+        "location_id": "loc_madinah",
+        "role": "Elected 4th Caliph"
+      },
+      {
+        "year": 657,
+        "location_id": "loc_kufa",
+        "role": "Established Kufa as administrative capital"
+      }
+    ]
+  },
+  {
+    "id": "fig_khalid",
+    "name": "Khalid ibn al-Walid (RA)",
+    "arabic_name": "خَالِدُ بْنُ الْوَلِيد",
+    "kunya": "Abu Sulayman (Sayf Allah al-Maslul)",
+    "clan": "Banu Makhzum (Quraysh)",
+    "tabaqah": "Senior Sahabi & Undefeated Field Marshal",
+    "birth_year": 585,
+    "death_year": 642,
+    "color": "#e74c3c",
+    "nasab_parent_id": null,
+    "lineage_links": [
+      {
+        "target_id": "fig_abu_ubaydah",
+        "relation": "Co-Commander in Al-Sham"
+      }
+    ],
+    "biography": "Master of operational maneuver and psychological warfare. Embraced Islam in 8 AH, rescued the army at Mu'tah, led the Ridda campaigns, executed the desert march from Iraq to Syria, and won Yarmouk.",
+    "waypoints": [
+      {
+        "year": 625,
+        "location_id": "loc_uhud",
+        "role": "Quraysh cavalry commander (flanked Archers' Hill)"
+      },
+      {
+        "year": 629,
+        "location_id": "loc_madinah",
+        "role": "Embraced Islam alongside Amr ibn al-As"
+      },
+      {
+        "year": 629,
+        "location_id": "loc_mutah",
+        "role": "Assumed command; executed tactical extraction; titled 'Sword of Allah'"
+      },
+      {
+        "year": 630,
+        "location_id": "loc_makkah",
+        "role": "Commanded southern column during Fath Makkah"
+      },
+      {
+        "year": 632,
+        "location_id": "loc_yamamah",
+        "role": "Decisive victory over Musaylimah in Ridda Wars"
+      },
+      {
+        "year": 635,
+        "location_id": "loc_damascus",
+        "role": "Spearheaded the Siege of Damascus"
+      },
+      {
+        "year": 636,
+        "location_id": "loc_yarmouk",
+        "role": "Tactical Commander at the Battle of Yarmouk"
+      }
+    ]
+  },
+  {
+    "id": "fig_amr",
+    "name": "Amr ibn al-As (RA)",
+    "arabic_name": "عَمْرُو بْنُ الْعَاص",
+    "kunya": "Abu Abdullah",
+    "clan": "Banu Sahm (Quraysh)",
+    "tabaqah": "Senior Sahabi, Diplomat & Governor of Egypt",
+    "birth_year": 573,
+    "death_year": 664,
+    "color": "#1abc9c",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Renowned Qurayshi strategist and diplomat who embraced Islam in 8 AH, commanded at Dhat al-Salasil, fought in Palestine/Yarmouk, and led the opening and administration of Egypt.",
+    "waypoints": [
+      {
+        "year": 615,
+        "location_id": "loc_aksum",
+        "role": "Pre-Islamic Quraysh envoy to the Negus"
+      },
+      {
+        "year": 629,
+        "location_id": "loc_madinah",
+        "role": "Embraced Islam in Madinah"
+      },
+      {
+        "year": 636,
+        "location_id": "loc_yarmouk",
+        "role": "Division commander at Yarmouk"
+      },
+      {
+        "year": 641,
+        "location_id": "loc_fustat",
+        "role": "Led opening of Egypt & founded Al-Fustat"
+      }
+    ]
+  },
+  {
+    "id": "fig_sad",
+    "name": "Sa'd ibn Abi Waqqas (RA)",
+    "arabic_name": "سَعْدُ بْنُ أَبِي وَقَّاص",
+    "kunya": "Abu Ishaq",
+    "clan": "Banu Zuhrah (Quraysh)",
+    "tabaqah": "Asharah Mubasharah & Conqueror of Iraq",
+    "birth_year": 595,
+    "death_year": 674,
+    "color": "#f39c12",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Early convert, master archer at Uhud, supreme commander at the Battle of Al-Qadisiyyah, and founder of Kufa.",
+    "waypoints": [
+      {
+        "year": 610,
+        "location_id": "loc_makkah",
+        "role": "Among the earliest converts in Makkah"
+      },
+      {
+        "year": 625,
+        "location_id": "loc_uhud",
+        "role": "Defended the Prophet (ﷺ) with archery"
+      },
+      {
+        "year": 636,
+        "location_id": "loc_qadisiyyah",
+        "role": "Supreme Commander at Al-Qadisiyyah"
+      },
+      {
+        "year": 638,
+        "location_id": "loc_kufa",
+        "role": "Founded the garrison city of Kufa"
+      }
+    ]
+  },
+  {
+    "id": "fig_abu_ubaydah",
+    "name": "Abu Ubaydah ibn al-Jarrah (RA)",
+    "arabic_name": "أَبُو عُبَيْدَةَ بْنُ الْجَرَّاح",
+    "kunya": "Amin al-Ummah (Trustworthy of the Nation)",
+    "clan": "Banu al-Harith ibn Fihr (Quraysh)",
+    "tabaqah": "Asharah Mubasharah & Supreme Commander of Al-Sham",
+    "birth_year": 583,
+    "death_year": 639,
+    "color": "#16a085",
+    "nasab_parent_id": null,
+    "lineage_links": [
+      {
+        "target_id": "fig_khalid",
+        "relation": "Co-Commander in Al-Sham"
+      }
+    ],
+    "biography": "Titled 'Amin al-Ummah' by the Prophet (ﷺ). Combined humility with supreme strategic command across Syria, Damascus, Yarmouk, and Jerusalem.",
+    "waypoints": [
+      {
+        "year": 615,
+        "location_id": "loc_aksum",
+        "role": "Second Hijrah to Abyssinia"
+      },
+      {
+        "year": 624,
+        "location_id": "loc_badr",
+        "role": "Veteran of Badr & Uhud"
+      },
+      {
+        "year": 635,
+        "location_id": "loc_damascus",
+        "role": "Negotiated peaceful entry at Bab al-Jabiyah"
+      },
+      {
+        "year": 636,
+        "location_id": "loc_yarmouk",
+        "role": "Overall Theater Commander of Al-Sham"
+      },
+      {
+        "year": 637,
+        "location_id": "loc_quds",
+        "role": "Oversaw siege and peaceful handover of Jerusalem"
+      }
+    ]
+  },
+  {
+    "id": "fig_salman",
+    "name": "Salman al-Farisi (RA)",
+    "arabic_name": "سَلْمَانُ الْفَارِسِيّ",
+    "kunya": "Abu Abdullah",
+    "clan": "Persian (Adopted into Ahl al-Bayt in spirit)",
+    "tabaqah": "Senior Sahabi & Strategic Engineer",
+    "birth_year": 568,
+    "death_year": 656,
+    "color": "#8e44ad",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Seeker of truth from Isfahan who introduced Persian trench fortification doctrine at Al-Khandaq and later served as Governor of Al-Mada'in (Ctesiphon).",
+    "waypoints": [
+      {
+        "year": 622,
+        "location_id": "loc_madinah",
+        "role": "Embraced Islam upon recognizing Prophetic signs"
+      },
+      {
+        "year": 627,
+        "location_id": "loc_khandaq",
+        "role": "Proposed the defensive trench (Al-Khandaq)"
+      },
+      {
+        "year": 638,
+        "location_id": "loc_kufa",
+        "role": "Served in Iraq / Al-Mada'in administration"
+      }
+    ]
+  },
+  {
+    "id": "fig_aishah",
+    "name": "Aishah bint Abi Bakr (RA)",
+    "arabic_name": "عَائِشَةُ بِنْتُ أَبِي بَكْر",
+    "kunya": "Umm Abdullah (Al-Siddiqah)",
+    "clan": "Banu Taym (Quraysh)",
+    "tabaqah": "Umm al-Mu'minin & Foremost Female Jurist/Muhaddithah",
+    "birth_year": 614,
+    "death_year": 678,
+    "color": "#e84393",
+    "nasab_parent_id": "fig_abu_bakr",
+    "lineage_links": [
+      {
+        "target_id": "fig_abu_bakr",
+        "relation": "Daughter"
+      },
+      {
+        "target_id": "fig_muhammad",
+        "relation": "Spouse (Umm al-Mu'minin)"
+      }
+    ],
+    "biography": "Transmitted over 2,210 hadiths, mentored generations of senior Tabi'un scholars in Madinah, and authored critical juristic corrections (Al-Istidrakat) to companion rulings.",
+    "waypoints": [
+      {
+        "year": 622,
+        "location_id": "loc_madinah",
+        "role": "Migrated to Madinah; center of Hadith & Fiqh transmission"
+      },
+      {
+        "year": 632,
+        "location_id": "loc_makkah",
+        "role": "Farewell Pilgrimage; later taught pilgrims annually at Makkah"
+      }
+    ]
+  },
+  {
+    "id": "fig_zayd_thabit",
+    "name": "Zayd ibn Thabit (RA)",
+    "arabic_name": "زَيْدُ بْنُ ثَابِت",
+    "kunya": "Abu Sa'id",
+    "clan": "Banu al-Najjar (Khazraj / Ansar)",
+    "tabaqah": "Chief Revelation Scribe & Qur'an Compiler",
+    "birth_year": 611,
+    "death_year": 665,
+    "color": "#00b894",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Polyglot chief scribe of revelation (Katib al-Wahy), master of inheritance law (Fara'id), and chair of both the Abu Bakr and Uthman Qur'an compilation committees.",
+    "waypoints": [
+      {
+        "year": 625,
+        "location_id": "loc_madinah",
+        "role": "Learned Syriac/Hebrew for diplomatic correspondence & recorded revelation"
+      },
+      {
+        "year": 633,
+        "location_id": "loc_madinah",
+        "role": "Chaired the Mushaf compilation under Abu Bakr & Uthman"
+      }
+    ]
+  },
+  {
+    "id": "fig_tariq",
+    "name": "Tariq ibn Ziyad",
+    "arabic_name": "طَارِقُ بْنُ زِيَاد",
+    "kunya": "Commander of Al-Andalus",
+    "clan": "Amazigh (Nafza)",
+    "tabaqah": "Umayyad Era Commander (2nd Century Expansion)",
+    "birth_year": 670,
+    "death_year": 720,
+    "color": "#0984e3",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Amazigh general who crossed the strait bearing his name (Jabal Tariq) in 711 CE, opening the Iberian Peninsula.",
+    "waypoints": [
+      {
+        "year": 711,
+        "location_id": "loc_gibraltar",
+        "role": "Crossed Strait of Gibraltar into Iberia"
+      },
+      {
+        "year": 715,
+        "location_id": "loc_damascus",
+        "role": "Summoned to Umayyad court in Damascus"
+      }
+    ]
+  },
+  {
+    "id": "fig_salahuddin",
+    "name": "Salahuddin al-Ayyubi",
+    "arabic_name": "صَلَاحُ الدِّينِ الْأَيُّوبِيّ",
+    "kunya": "Al-Malik al-Nasir",
+    "clan": "Ayyubid (Kurdish)",
+    "tabaqah": "Ayyubid Sultan & Unifier of Egypt/Al-Sham",
+    "birth_year": 1137,
+    "death_year": 1193,
+    "color": "#fdcb6e",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Unified Egypt and Syria, defeated the Crusader states at Hattin (1187 CE), and restored Jerusalem with celebrated clemency.",
+    "waypoints": [
+      {
+        "year": 1169,
+        "location_id": "loc_fustat",
+        "role": "Vizier & Sultan of Egypt"
+      },
+      {
+        "year": 1174,
+        "location_id": "loc_damascus",
+        "role": "Unified Damascus with Egypt"
+      },
+      {
+        "year": 1187,
+        "location_id": "loc_hattin",
+        "role": "Decisive victory at the Horns of Hattin"
+      },
+      {
+        "year": 1187,
+        "location_id": "loc_quds",
+        "role": "Peaceful liberation of Al-Quds"
+      }
+    ]
+  },
+  {
+    "id": "fig_talhah",
+    "name": "Talhah ibn Ubaydullah (RA)",
+    "arabic_name": "طَلْحَةُ بْنُ عُبَيْدِ اللَّه",
+    "kunya": "Abu Muhammad (Al-Fayyad)",
+    "clan": "Banu Taym (Quraysh)",
+    "tabaqah": "Asharah Mubasharah",
+    "birth_year": 594,
+    "death_year": 656,
+    "color": "#27ae60",
+    "nasab_parent_id": null,
+    "lineage_links": [
+      {
+        "target_id": "fig_abu_bakr",
+        "relation": "Clansman (Banu Taym)"
+      }
+    ],
+    "biography": "Among the earliest eight converts; shielded the Prophet (ﷺ) with his own hand at Uhud and was titled 'the Living Martyr.'",
+    "waypoints": [
+      {
+        "year": 610,
+        "location_id": "loc_makkah",
+        "role": "Early convert via Abu Bakr"
+      },
+      {
+        "year": 625,
+        "location_id": "loc_uhud",
+        "role": "Shielded the Prophet (ﷺ) at Uhud"
+      },
+      {
+        "year": 656,
+        "location_id": "loc_basra",
+        "role": "Martyred near Basra"
+      }
+    ]
+  },
+  {
+    "id": "fig_zubayr",
+    "name": "Al-Zubayr ibn al-Awwam (RA)",
+    "arabic_name": "الزُّبَيْرُ بْنُ الْعَوَّام",
+    "kunya": "Abu Abdullah (Hawari al-Nabi)",
+    "clan": "Banu Asad (Quraysh)",
+    "tabaqah": "Asharah Mubasharah",
+    "birth_year": 594,
+    "death_year": 656,
+    "color": "#2980b9",
+    "nasab_parent_id": null,
+    "lineage_links": [
+      {
+        "target_id": "fig_muhammad",
+        "relation": "Cousin (via Safiyyah) & Disciple"
+      }
+    ],
+    "biography": "Titled 'The Disciple of the Prophet' (ﷺ); migrated to Abyssinia, fought at Badr and Yarmouk, and led the reinforcement column into Egypt.",
+    "waypoints": [
+      {
+        "year": 615,
+        "location_id": "loc_aksum",
+        "role": "Hijrah to Abyssinia"
+      },
+      {
+        "year": 624,
+        "location_id": "loc_badr",
+        "role": "Cavalryman at Badr"
+      },
+      {
+        "year": 636,
+        "location_id": "loc_yarmouk",
+        "role": "Elite veteran at Yarmouk"
+      },
+      {
+        "year": 641,
+        "location_id": "loc_fustat",
+        "role": "Scaled Babylon Fortress walls in Egypt"
+      }
+    ]
+  },
+  {
+    "id": "fig_abdurrahman_awf",
+    "name": "Abd al-Rahman ibn Awf (RA)",
+    "arabic_name": "عَبْدُ الرَّحْمَٰنِ بْنُ عَوْف",
+    "kunya": "Abu Muhammad",
+    "clan": "Banu Zuhrah (Quraysh)",
+    "tabaqah": "Asharah Mubasharah",
+    "birth_year": 581,
+    "death_year": 652,
+    "color": "#16a085",
+    "nasab_parent_id": null,
+    "lineage_links": [
+      {
+        "target_id": "fig_sad",
+        "relation": "Clansman (Banu Zuhrah)"
+      }
+    ],
+    "biography": "Master entrepreneur and philanthropist who built the independent Madinan marketplace, financed Tabuk, and chaired the six-man Shura council selecting the 3rd Caliph.",
+    "waypoints": [
+      {
+        "year": 615,
+        "location_id": "loc_aksum",
+        "role": "Hijrah to Abyssinia"
+      },
+      {
+        "year": 622,
+        "location_id": "loc_madinah",
+        "role": "Built Madinah's independent commercial market"
+      },
+      {
+        "year": 644,
+        "location_id": "loc_madinah",
+        "role": "Chaired Umar's Shura Succession Council"
+      }
+    ]
+  },
+  {
+    "id": "fig_said_zayd",
+    "name": "Sa'id ibn Zayd (RA)",
+    "arabic_name": "سَعِيدُ بْنُ زَيْد",
+    "kunya": "Abu al-A'war",
+    "clan": "Banu Adi (Quraysh)",
+    "tabaqah": "Asharah Mubasharah",
+    "birth_year": 593,
+    "death_year": 671,
+    "color": "#8e44ad",
+    "nasab_parent_id": null,
+    "lineage_links": [
+      {
+        "target_id": "fig_umar",
+        "relation": "Brother-in-law & Cousin"
+      }
+    ],
+    "biography": "Early Makkan convert whose household catalyzed Umar ibn al-Khattab's conversion; later served as infantry commander at Yarmouk and Governor of Damascus.",
+    "waypoints": [
+      {
+        "year": 614,
+        "location_id": "loc_makkah",
+        "role": "Early convert; hosted Surah Ta-Ha recitation"
+      },
+      {
+        "year": 635,
+        "location_id": "loc_damascus",
+        "role": "First Muslim Governor of Damascus"
+      },
+      {
+        "year": 636,
+        "location_id": "loc_yarmouk",
+        "role": "Infantry commander at Yarmouk"
+      }
+    ]
+  },
+  {
+    "id": "fig_khadijah",
+    "name": "Khadijah bint Khuwaylid (RA)",
+    "arabic_name": "خَدِيجَةُ بِنْتُ خُوَيْلِد",
+    "kunya": "Umm al-Mu'minin (Al-Tahirah)",
+    "clan": "Banu Asad (Quraysh)",
+    "tabaqah": "First Believer & Umm al-Mu'minin",
+    "birth_year": 555,
+    "death_year": 619,
+    "color": "#f1c40f",
+    "nasab_parent_id": null,
+    "lineage_links": [
+      {
+        "target_id": "fig_muhammad",
+        "relation": "First Spouse & Pillar of Support"
+      },
+      {
+        "target_id": "fig_fatimah",
+        "relation": "Mother"
+      }
+    ],
+    "biography": "Prominent Makkan merchant, first person to embrace Islam, and emotional/financial anchor of the early Makkan mission until her passing in the Year of Sorrow.",
+    "waypoints": [
+      {
+        "year": 595,
+        "location_id": "loc_makkah",
+        "role": "Married Muhammad (ﷺ) in Makkah"
+      },
+      {
+        "year": 610,
+        "location_id": "loc_hira",
+        "role": "Consoled the Prophet (ﷺ) after first revelation & consulted Waraqah ibn Nawfal"
+      }
+    ]
+  },
+  {
+    "id": "fig_fatimah",
+    "name": "Fatimah al-Zahra (RA)",
+    "arabic_name": "فَاطِمَةُ الزَّهْرَاء",
+    "kunya": "Umm Abiha (Sayyidat Nisa' al-Alamin)",
+    "clan": "Banu Hashim (Quraysh)",
+    "tabaqah": "Ahl al-Bayt",
+    "birth_year": 605,
+    "death_year": 632,
+    "color": "#e84393",
+    "nasab_parent_id": "fig_muhammad",
+    "lineage_links": [
+      {
+        "target_id": "fig_muhammad",
+        "relation": "Daughter"
+      },
+      {
+        "target_id": "fig_ali",
+        "relation": "Spouse"
+      }
+    ],
+    "biography": "Beloved daughter of the Prophet (ﷺ), mother of Al-Hasan and Al-Husayn, through whom the Prophetic lineage continued.",
+    "waypoints": [
+      {
+        "year": 615,
+        "location_id": "loc_makkah",
+        "role": "Endured the Makkan boycott alongside the Prophet (ﷺ)"
+      },
+      {
+        "year": 622,
+        "location_id": "loc_madinah",
+        "role": "Migrated to Madinah & married Ali ibn Abi Talib"
+      }
+    ]
+  },
+  {
+    "id": "fig_bilal",
+    "name": "Bilal ibn Rabah (RA)",
+    "arabic_name": "بِلَالُ بْنُ رَبَاح",
+    "kunya": "Abu Abdullah (Mu'adhdhin al-Rasul)",
+    "clan": "Abyssinian / Freed by Abu Bakr",
+    "tabaqah": "Senior Sahabi & First Mu'adhdhin",
+    "birth_year": 580,
+    "death_year": 640,
+    "color": "#d35400",
+    "nasab_parent_id": null,
+    "lineage_links": [
+      {
+        "target_id": "fig_abu_bakr",
+        "relation": "Emancipator & Brother in Faith"
+      }
+    ],
+    "biography": "Endured severe torture in Makkah proclaiming 'Ahad, Ahad'; appointed first Mu'adhdhin of Islam, called the Adhan atop the Ka'bah at Fath Makkah, and later settled in Damascus.",
+    "waypoints": [
+      {
+        "year": 614,
+        "location_id": "loc_makkah",
+        "role": "Steadfastness under persecution; emancipated by Abu Bakr"
+      },
+      {
+        "year": 622,
+        "location_id": "loc_madinah",
+        "role": "First Mu'adhdhin of Al-Masjid al-Nabawi"
+      },
+      {
+        "year": 630,
+        "location_id": "loc_makkah",
+        "role": "Called the Adhan atop the Ka'bah"
+      },
+      {
+        "year": 637,
+        "location_id": "loc_quds",
+        "role": "Called the Adhan in Jerusalem at Umar's request"
+      },
+      {
+        "year": 640,
+        "location_id": "loc_damascus",
+        "role": "Passed away in Damascus"
+      }
+    ]
+  },
+  {
+    "id": "fig_muadh",
+    "name": "Mu'adh ibn Jabal (RA)",
+    "arabic_name": "مُعَاذُ بْنُ جَبَل",
+    "kunya": "Abu Abd al-Rahman",
+    "clan": "Banu Salimah (Khazraj / Ansar)",
+    "tabaqah": "Chief Jurist of the Sahabah",
+    "birth_year": 603,
+    "death_year": 639,
+    "color": "#00cec9",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Described by the Prophet (ﷺ) as the most knowledgeable of the Ummah in halal and haram; dispatched as chief judge and teacher to Yemen, establishing the famous Ijtihad methodology.",
+    "waypoints": [
+      {
+        "year": 622,
+        "location_id": "loc_mina",
+        "role": "Witnessed the Second Pledge of Al-Aqabah"
+      },
+      {
+        "year": 631,
+        "location_id": "loc_yemen_sanaa",
+        "role": "Prophetic Envoy, Judge & Teacher in Yemen"
+      },
+      {
+        "year": 636,
+        "location_id": "loc_yarmouk",
+        "role": "Scholar-commander in Al-Sham"
+      }
+    ]
+  },
+  {
+    "id": "fig_ibn_abbas",
+    "name": "Abdullah ibn Abbas (RA)",
+    "arabic_name": "عَبْدُ اللَّهِ بْنُ عَبَّاس",
+    "kunya": "Abu al-Abbas (Habr al-Ummah / Tarjuman al-Qur'an)",
+    "clan": "Banu Hashim (Quraysh)",
+    "tabaqah": "Junior Sahabi & Master of Tafsir",
+    "birth_year": 619,
+    "death_year": 687,
+    "color": "#6c5ce7",
+    "nasab_parent_id": null,
+    "lineage_links": [
+      {
+        "target_id": "fig_muhammad",
+        "relation": "First Cousin"
+      }
+    ],
+    "biography": "Titled 'Interpreter of the Qur'an'; founded the Makkan school of Tafsir and mentored senior Tabi'un exegetes (Mujahid, Ikrimah, Sa'id ibn Jubayr).",
+    "waypoints": [
+      {
+        "year": 630,
+        "location_id": "loc_madinah",
+        "role": "Studied directly under the Prophet (ﷺ) and senior Sahabah"
+      },
+      {
+        "year": 657,
+        "location_id": "loc_basra",
+        "role": "Served as Governor of Basra under Caliph Ali"
+      },
+      {
+        "year": 687,
+        "location_id": "loc_taif",
+        "role": "Taught Tafsir and passed away in Al-Ta'if"
+      }
+    ]
+  },
+  {
+    "id": "fig_ibn_masud",
+    "name": "Abdullah ibn Mas'ud (RA)",
+    "arabic_name": "عَبْدُ اللَّهِ بْنُ مَسْعُود",
+    "kunya": "Abu Abd al-Rahman",
+    "clan": "Banu Hudhayl (Ally of Banu Zuhrah)",
+    "tabaqah": "Senior Sahabi & Founder of Kufan Fiqh",
+    "birth_year": 594,
+    "death_year": 653,
+    "color": "#e17055",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "First to recite the Qur'an aloud at the Ka'bah; dispatched by Caliph Umar to Kufa as chief teacher, laying the juristic foundation later inherited by Imam Abu Hanifah.",
+    "waypoints": [
+      {
+        "year": 615,
+        "location_id": "loc_aksum",
+        "role": "Hijrah to Abyssinia"
+      },
+      {
+        "year": 624,
+        "location_id": "loc_badr",
+        "role": "Veteran of Badr"
+      },
+      {
+        "year": 642,
+        "location_id": "loc_kufa",
+        "role": "Chief Qur'an & Fiqh Teacher of Kufa"
+      }
+    ]
+  },
+  {
+    "id": "fig_abu_hurayrah",
+    "name": "Abu Hurayrah (RA)",
+    "arabic_name": "أَبُو هُرَيْرَةَ الدَّوْسِيّ",
+    "kunya": "Abu Hurayrah (Abd al-Rahman ibn Sakhr)",
+    "clan": "Banu Daws (Azd)",
+    "tabaqah": "Foremost Hadith Narrator",
+    "birth_year": 603,
+    "death_year": 681,
+    "color": "#00b894",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Devoted resident of Ahl al-Suffah who memorized and transmitted over 5,300 hadiths, becoming a primary pillar of the Sunnah.",
+    "waypoints": [
+      {
+        "year": 628,
+        "location_id": "loc_khaybar",
+        "role": "Embraced Islam & joined the Prophet (ﷺ) at Khaybar"
+      },
+      {
+        "year": 629,
+        "location_id": "loc_madinah",
+        "role": "Dedicated Hadith memorization in Al-Masjid al-Nabawi"
+      }
+    ]
+  },
+  {
+    "id": "fig_musab",
+    "name": "Mus'ab ibn Umayr (RA)",
+    "arabic_name": "مُصْعَبُ بْنُ عُمَيْر",
+    "kunya": "Abu Abdullah (First Ambassador of Islam)",
+    "clan": "Banu Abd al-Dar (Quraysh)",
+    "tabaqah": "Senior Sahabi & Diplomat",
+    "birth_year": 585,
+    "death_year": 625,
+    "color": "#fd79a8",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Dispatched to Yathrib after the First Pledge of Aqabah; peacefully won over the chieftains of Aws and Khazraj, making the Hijrah possible. Martyred as standard-bearer at Uhud.",
+    "waypoints": [
+      {
+        "year": 615,
+        "location_id": "loc_aksum",
+        "role": "Hijrah to Abyssinia"
+      },
+      {
+        "year": 621,
+        "location_id": "loc_madinah",
+        "role": "First Ambassador & Teacher in Yathrib"
+      },
+      {
+        "year": 625,
+        "location_id": "loc_uhud",
+        "role": "Martyred holding the Muslim standard at Uhud"
+      }
+    ]
+  },
+  {
+    "id": "fig_hamzah",
+    "name": "Hamzah ibn Abd al-Muttalib (RA)",
+    "arabic_name": "حَمْزَةُ بْنُ عَبْدِ الْمُطَّلِب",
+    "kunya": "Abu Umarah (Asad Allah / Sayyid al-Shuhada')",
+    "clan": "Banu Hashim (Quraysh)",
+    "tabaqah": "Senior Sahabi & Master of Martyrs",
+    "birth_year": 568,
+    "death_year": 625,
+    "color": "#c0392b",
+    "nasab_parent_id": null,
+    "lineage_links": [
+      {
+        "target_id": "fig_muhammad",
+        "relation": "Paternal Uncle & Foster Brother"
+      }
+    ],
+    "biography": "Paternal uncle of the Prophet (ﷺ) whose conversion strengthened the Makkan community; championed the opening duel at Badr and was martyred at Uhud.",
+    "waypoints": [
+      {
+        "year": 615,
+        "location_id": "loc_makkah",
+        "role": "Embraced Islam defending the Prophet (ﷺ)"
+      },
+      {
+        "year": 624,
+        "location_id": "loc_badr",
+        "role": "Champion in opening duel at Badr"
+      },
+      {
+        "year": 625,
+        "location_id": "loc_uhud",
+        "role": "Martyred at Mount Uhud"
+      }
+    ]
+  },
+  {
+    "id": "fig_jafar",
+    "name": "Ja'far ibn Abi Talib (RA)",
+    "arabic_name": "جَعْفَرُ بْنُ أَبِي طَالِب",
+    "kunya": "Abu Abdullah (Al-Tayyar)",
+    "clan": "Banu Hashim (Quraysh)",
+    "tabaqah": "Senior Sahabi & Spokesman in Abyssinia",
+    "birth_year": 589,
+    "death_year": 629,
+    "color": "#f39c12",
+    "nasab_parent_id": null,
+    "lineage_links": [
+      {
+        "target_id": "fig_ali",
+        "relation": "Older Brother"
+      },
+      {
+        "target_id": "fig_muhammad",
+        "relation": "First Cousin"
+      }
+    ],
+    "biography": "Led the Muslim refugees in Abyssinia, delivered the famed diplomatic address before the Negus, returned at Khaybar, and was martyred as second commander at Mu'tah.",
+    "waypoints": [
+      {
+        "year": 615,
+        "location_id": "loc_aksum",
+        "role": "Spokesman of the Muslims before King Al-Najashi"
+      },
+      {
+        "year": 628,
+        "location_id": "loc_khaybar",
+        "role": "Returned from Abyssinia to reunite with the Prophet (ﷺ)"
+      },
+      {
+        "year": 629,
+        "location_id": "loc_mutah",
+        "role": "Martyred as 2nd Commander at Battle of Mu'tah"
+      }
+    ]
+  },
+  {
+    "id": "fig_abu_hanifah",
+    "name": "Imam Abu Hanifah",
+    "arabic_name": "الإِمَامُ أَبُو حَنِيفَةَ النُّعْمَان",
+    "kunya": "Al-Imam al-A'zam",
+    "clan": "Persian (Kufa)",
+    "tabaqah": "Tabi'i / Founder of Hanafi Madhhab",
+    "birth_year": 699,
+    "death_year": 767,
+    "color": "#3498db",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Systematized Islamic jurisprudence through collective Shura-based legal circles in Kufa, mastering Qiyas (analogical reasoning) and Istihsan.",
+    "waypoints": [
+      {
+        "year": 720,
+        "location_id": "loc_kufa",
+        "role": "Founded the Kufan Fiqh Academy"
+      },
+      {
+        "year": 767,
+        "location_id": "loc_baghdad",
+        "role": "Passed away in Baghdad after refusing political co-optation"
+      }
+    ]
+  },
+  {
+    "id": "fig_malik",
+    "name": "Imam Malik ibn Anas",
+    "arabic_name": "الإِمَامُ مَالِكُ بْنُ أَنَس",
+    "kunya": "Imam Dar al-Hijrah",
+    "clan": "Banu Asbah (Yemeni / Madinah)",
+    "tabaqah": "Atba' al-Tabi'in / Founder of Maliki Madhhab",
+    "birth_year": 711,
+    "death_year": 795,
+    "color": "#2ecc71",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Author of Al-Muwatta', the earliest surviving Hadith-Fiqh compendium, anchoring jurisprudence in the continuous living practice (Amal) of Madinah.",
+    "waypoints": [
+      {
+        "year": 740,
+        "location_id": "loc_madinah",
+        "role": "Taught Hadith & Fiqh in Al-Masjid al-Nabawi; authored Al-Muwatta'"
+      }
+    ]
+  },
+  {
+    "id": "fig_shafii",
+    "name": "Imam Muhammad ibn Idris al-Shafi'i",
+    "arabic_name": "الإِمَامُ الشَّافِعِيّ",
+    "kunya": "Abu Abdullah (Nasir al-Sunnah)",
+    "clan": "Banu al-Muttalib (Quraysh)",
+    "tabaqah": "Founder of Shafi'i Madhhab & Usul al-Fiqh",
+    "birth_year": 767,
+    "death_year": 820,
+    "color": "#9b59b6",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Codified the science of legal theory (Usul al-Fiqh) in Al-Risalah, synthesizing the Madinan Hadith tradition and Iraqi juristic reasoning.",
+    "waypoints": [
+      {
+        "year": 787,
+        "location_id": "loc_madinah",
+        "role": "Studied Al-Muwatta' directly under Imam Malik"
+      },
+      {
+        "year": 810,
+        "location_id": "loc_baghdad",
+        "role": "Formulated the Old School (Al-Qadim) & taught Imam Ahmad"
+      },
+      {
+        "year": 815,
+        "location_id": "loc_fustat",
+        "role": "Formulated the New School (Al-Jadid) & authored Al-Umm in Egypt"
+      }
+    ]
+  },
+  {
+    "id": "fig_ahmad",
+    "name": "Imam Ahmad ibn Hanbal",
+    "arabic_name": "الإِمَامُ أَحْمَدُ بْنُ حَنْبَل",
+    "kunya": "Abu Abdullah (Imam Ahl al-Sunnah)",
+    "clan": "Banu Shayban",
+    "tabaqah": "Founder of Hanbali Madhhab & Muhaddith",
+    "birth_year": 780,
+    "death_year": 855,
+    "color": "#e67e22",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Compiled the monumental Musnad Ahmad (~27,000 hadiths) and stood firm for scholarly independence during the Mihnah inquisition.",
+    "waypoints": [
+      {
+        "year": 800,
+        "location_id": "loc_baghdad",
+        "role": "Studied under Imam al-Shafi'i & compiled Al-Musnad"
+      },
+      {
+        "year": 814,
+        "location_id": "loc_yemen_sanaa",
+        "role": "Traveled on foot to Sana'a to collect Hadith from Abd al-Razzaq"
+      }
+    ]
+  },
+  {
+    "id": "fig_bukhari",
+    "name": "Imam Muhammad al-Bukhari",
+    "arabic_name": "الإِمَامُ الْبُخَارِيّ",
+    "kunya": "Abu Abdullah (Amir al-Mu'minin fil-Hadith)",
+    "clan": "Bukhara (Transoxiana)",
+    "tabaqah": "Master Muhaddith",
+    "birth_year": 810,
+    "death_year": 870,
+    "color": "#f1c40f",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Traveled for 16 years across the Islamic world to compile Al-Jami' al-Sahih (Sahih al-Bukhari), applying the strictest chain-verification criteria in history.",
+    "waypoints": [
+      {
+        "year": 826,
+        "location_id": "loc_makkah",
+        "role": "Began intensive Hadith study in the Hijaz"
+      },
+      {
+        "year": 828,
+        "location_id": "loc_madinah",
+        "role": "Authored Al-Tarikh al-Kabir beside the Prophet's Mosque"
+      },
+      {
+        "year": 840,
+        "location_id": "loc_baghdad",
+        "role": "Passed the famous 100-Hadith memory & isnad test"
+      },
+      {
+        "year": 865,
+        "location_id": "loc_bukhara",
+        "role": "Returned to Bukhara as foremost Hadith authority"
+      }
+    ]
+  },
+  {
+    "id": "fig_muslim",
+    "name": "Imam Muslim ibn al-Hajjaj",
+    "arabic_name": "الإِمَامُ مُسْلِمٌ النَّيْسَابُورِيّ",
+    "kunya": "Abu al-Husayn",
+    "clan": "Banu Qushayr (Nishapur)",
+    "tabaqah": "Master Muhaddith",
+    "birth_year": 821,
+    "death_year": 875,
+    "color": "#1abc9c",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Student of Imam al-Bukhari and compiler of Sahih Muslim, celebrated for its architectural precision in grouping all parallel chains (Turuq) of a narration together.",
+    "waypoints": [
+      {
+        "year": 845,
+        "location_id": "loc_nishapur",
+        "role": "Compiled Sahih Muslim in Nishapur"
+      },
+      {
+        "year": 855,
+        "location_id": "loc_baghdad",
+        "role": "Collected narrations across Iraq, Hijaz, and Egypt"
+      }
+    ]
+  },
+  {
+    "id": "fig_umar_ii",
+    "name": "Umar ibn Abd al-Aziz",
+    "arabic_name": "عُمَرُ بْنُ عَبْدِ الْعَزِيز",
+    "kunya": "Abu Hafs (The Fifth Rightly Guided Caliph)",
+    "clan": "Banu Umayyah (Maternal grandson of Umar I)",
+    "tabaqah": "Umayyad Reformer Caliph",
+    "birth_year": 682,
+    "death_year": 720,
+    "color": "#2ecc71",
+    "nasab_parent_id": null,
+    "lineage_links": [
+      {
+        "target_id": "fig_umar",
+        "relation": "Maternal Great-Grandfather"
+      }
+    ],
+    "biography": "Restored Rashidun governance standards (717–720 CE), abolished unjust taxation, and commissioned the first official state-wide compilation of Hadith (via Al-Zuhri).",
+    "waypoints": [
+      {
+        "year": 706,
+        "location_id": "loc_madinah",
+        "role": "Governor of Madinah; consulted the Seven Jurists"
+      },
+      {
+        "year": 717,
+        "location_id": "loc_damascus",
+        "role": "Caliph; launched fiscal reform & official Hadith codification"
+      }
+    ]
+  },
+  {
+    "id": "fig_mansur",
+    "name": "Caliph Abu Ja'far al-Mansur",
+    "arabic_name": "أَبُو جَعْفَرٍ الْمَنْصُور",
+    "kunya": "Founder of Baghdad",
+    "clan": "Banu al-Abbas (Quraysh)",
+    "tabaqah": "2nd Abbasid Caliph",
+    "birth_year": 714,
+    "death_year": 775,
+    "color": "#34495e",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "True institutional architect of the Abbasid Caliphate who designed and built the Round City of Baghdad (762 CE) and initiated the early translation movement.",
+    "waypoints": [
+      {
+        "year": 762,
+        "location_id": "loc_baghdad",
+        "role": "Founded Baghdad (Madinat al-Salam)"
+      },
+      {
+        "year": 775,
+        "location_id": "loc_makkah",
+        "role": "Passed away en route to Hajj"
+      }
+    ]
+  },
+  {
+    "id": "fig_harun",
+    "name": "Caliph Harun al-Rashid",
+    "arabic_name": "هَارُونُ الرَّشِيد",
+    "kunya": "Abu Ja'far",
+    "clan": "Banu al-Abbas (Quraysh)",
+    "tabaqah": "5th Abbasid Caliph",
+    "birth_year": 763,
+    "death_year": 809,
+    "color": "#d4af37",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Presided over the zenith of Abbasid Baghdad, establishing the foundations of Bayt al-Hikmah and maintaining diplomatic correspondence with Charlemagne.",
+    "waypoints": [
+      {
+        "year": 786,
+        "location_id": "loc_baghdad",
+        "role": "Caliph during Baghdad's Golden Age"
+      },
+      {
+        "year": 809,
+        "location_id": "loc_nishapur",
+        "role": "Khurasan expedition"
+      }
+    ]
+  },
+  {
+    "id": "fig_abdurrahman_i",
+    "name": "Abd al-Rahman I (Al-Dakhil)",
+    "arabic_name": "عَبْدُ الرَّحْمَٰنِ الدَّاخِل",
+    "kunya": "Saqr Quraysh (Falcon of Quraysh)",
+    "clan": "Banu Umayyah (Quraysh)",
+    "tabaqah": "Founder of Umayyad Al-Andalus",
+    "birth_year": 731,
+    "death_year": 788,
+    "color": "#e74c3c",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Escaped the Abbasid revolution across North Africa, unified Al-Andalus in 756 CE, and initiated construction of the Great Mosque of Cordoba.",
+    "waypoints": [
+      {
+        "year": 750,
+        "location_id": "loc_damascus",
+        "role": "Fled Syria across Egypt and North Africa"
+      },
+      {
+        "year": 755,
+        "location_id": "loc_gibraltar",
+        "role": "Crossed into Al-Andalus"
+      },
+      {
+        "year": 756,
+        "location_id": "loc_cordoba",
+        "role": "Established the Emirate of Cordoba"
+      }
+    ]
+  },
+  {
+    "id": "fig_ghazali",
+    "name": "Imam Abu Hamid al-Ghazali",
+    "arabic_name": "الإِمَامُ أَبُو حَامِدٍ الْغَزَالِيّ",
+    "kunya": "Hujjat al-Islam (Proof of Islam)",
+    "clan": "Tus (Khurasan)",
+    "tabaqah": "Mujaddid, Jurist & Theologian",
+    "birth_year": 1058,
+    "death_year": 1111,
+    "color": "#9b59b6",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Head of the Nizamiyyah University in Baghdad who harmonized jurisprudence, theology, and spirituality in Ihya' Ulum al-Din and Tahafut al-Falasifah.",
+    "waypoints": [
+      {
+        "year": 1091,
+        "location_id": "loc_baghdad",
+        "role": "Chair of the Nizamiyyah College"
+      },
+      {
+        "year": 1096,
+        "location_id": "loc_damascus",
+        "role": "Spiritual retreat & composition of Ihya' Ulum al-Din"
+      },
+      {
+        "year": 1097,
+        "location_id": "loc_quds",
+        "role": "Contemplative retreat at Al-Aqsa"
+      },
+      {
+        "year": 1106,
+        "location_id": "loc_nishapur",
+        "role": "Returned to teach at Nishapur"
+      }
+    ]
+  },
+  {
+    "id": "fig_ibn_sina",
+    "name": "Ibn Sina (Avicenna)",
+    "arabic_name": "ابْنُ سِينَا",
+    "kunya": "Al-Shaykh al-Ra'is",
+    "clan": "Bukhara / Persian",
+    "tabaqah": "Polymath & Physician",
+    "birth_year": 980,
+    "death_year": 1037,
+    "color": "#00cec9",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Author of Al-Qanun fil-Tibb (The Canon of Medicine), the standard medical encyclopedia across both the Islamic world and Europe for six centuries.",
+    "waypoints": [
+      {
+        "year": 997,
+        "location_id": "loc_bukhara",
+        "role": "Mastered medicine & Samanid royal library by age 18"
+      }
+    ]
+  },
+  {
+    "id": "fig_ibn_rushd",
+    "name": "Ibn Rushd (Averroes)",
+    "arabic_name": "ابْنُ رُشْد",
+    "kunya": "Abu al-Walid (Chief Qadi of Cordoba)",
+    "clan": "Andalusian (Maliki)",
+    "tabaqah": "Jurist, Judge & Philosopher",
+    "birth_year": 1126,
+    "death_year": 1198,
+    "color": "#e67e22",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Chief Judge of Cordoba, author of the comparative fiqh classic Bidayat al-Mujtahid, and premier commentator on Aristotelian philosophy.",
+    "waypoints": [
+      {
+        "year": 1171,
+        "location_id": "loc_cordoba",
+        "role": "Chief Qadi of Cordoba; authored Bidayat al-Mujtahid"
+      }
+    ]
+  },
+  {
+    "id": "fig_ibn_taymiyyah",
+    "name": "Shaykh al-Islam Ibn Taymiyyah",
+    "arabic_name": "ابْنُ تَيْمِيَّة",
+    "kunya": "Taqi al-Din Abu al-Abbas",
+    "clan": "Harran / Damascus",
+    "tabaqah": "Hanbali Jurist & Mujtahid",
+    "birth_year": 1263,
+    "death_year": 1328,
+    "color": "#c0392b",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Prolific Damascus jurist and theologian who rallied Mamluk resistance against the Mongol invasion at Marj al-Saffar (1303 CE) and authored Majmu' al-Fatawa.",
+    "waypoints": [
+      {
+        "year": 1284,
+        "location_id": "loc_damascus",
+        "role": "Led scholarly renewal & Mongol defense in Damascus"
+      },
+      {
+        "year": 1306,
+        "location_id": "loc_fustat",
+        "role": "Debated & taught in Mamluk Cairo"
+      }
+    ]
+  },
+  {
+    "id": "fig_ibn_khaldun",
+    "name": "Ibn Khaldun",
+    "arabic_name": "ابْنُ خَلْدُون",
+    "kunya": "Wali al-Din Abu Zayd",
+    "clan": "Hadrami-Andalusian (Tunis)",
+    "tabaqah": "Founder of Sociology & Historiography",
+    "birth_year": 1332,
+    "death_year": 1406,
+    "color": "#f39c12",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Authored Al-Muqaddimah, pioneering structural historiography, economics, and the theory of Asabiyyah (social cohesion) in the rise and fall of dynasties.",
+    "waypoints": [
+      {
+        "year": 1362,
+        "location_id": "loc_cordoba",
+        "role": "Diplomatic missions across Al-Andalus"
+      },
+      {
+        "year": 1384,
+        "location_id": "loc_fustat",
+        "role": "Grand Maliki Qadi in Cairo"
+      },
+      {
+        "year": 1401,
+        "location_id": "loc_damascus",
+        "role": "Negotiated with Timur outside Damascus"
+      }
+    ]
+  },
+  {
+    "id": "fig_mehmed_ii",
+    "name": "Sultan Mehmed II (Al-Fatih)",
+    "arabic_name": "السُّلْطَانُ مُحَمَّدُ الْفَاتِح",
+    "kunya": "Al-Fatih (The Conqueror)",
+    "clan": "Ottoman Dynasty",
+    "tabaqah": "Ottoman Sultan & Strategist",
+    "birth_year": 1432,
+    "death_year": 1481,
+    "color": "#e74c3c",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Polyglot military engineer and patron of learning who opened Constantinople at age 21 (1453 CE) and established the Sahn-i Seman university complex.",
+    "waypoints": [
+      {
+        "year": 1453,
+        "location_id": "loc_constantinople",
+        "role": "Opened Constantinople & established imperial capital"
+      }
+    ]
+  },
+  {
+    "id": "fig_hasan_ali",
+    "name": "Al-Hasan ibn Ali (RA)",
+    "arabic_name": "الْحَسَنُ بْنُ عَلِيّ",
+    "kunya": "Abu Muhammad (Sayyid Shabab Ahl al-Jannah)",
+    "clan": "Banu Hashim (Quraysh)",
+    "tabaqah": "5th Caliph / Ahl al-Bayt",
+    "birth_year": 624,
+    "death_year": 670,
+    "color": "#2ecc71",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Grandson of the Prophet (ﷺ) who voluntarily abdicated political power in 41 AH (Year of Unity) to halt Muslim bloodshed, fulfilling a famous Sahih al-Bukhari prophecy.",
+    "waypoints": [
+      {
+        "year": 624,
+        "location_id": "loc_madinah",
+        "role": "Born in Madinah"
+      },
+      {
+        "year": 661,
+        "location_id": "loc_kufa",
+        "role": "Assumed Caliphate & brokered the 41 AH Peace Accord"
+      }
+    ]
+  },
+  {
+    "id": "fig_husayn_ali",
+    "name": "Al-Husayn ibn Ali (RA)",
+    "arabic_name": "الْحُسَيْنُ بْنُ عَلِيّ",
+    "kunya": "Abu Abdullah (Sayyid al-Shuhada')",
+    "clan": "Banu Hashim (Quraysh)",
+    "tabaqah": "Ahl al-Bayt",
+    "birth_year": 626,
+    "death_year": 680,
+    "color": "#e74c3c",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Grandson of the Prophet (ﷺ) who refused allegiance to tyranny and was martyred at Karbala in 61 AH.",
+    "waypoints": [
+      {
+        "year": 626,
+        "location_id": "loc_madinah",
+        "role": "Born in Madinah"
+      },
+      {
+        "year": 680,
+        "location_id": "loc_karbala",
+        "role": "Martyred at Karbala (10 Muharram 61 AH)"
+      }
+    ]
+  },
+  {
+    "id": "fig_umm_salamah",
+    "name": "Umm Salamah (RA)",
+    "arabic_name": "أُمُّ سَلَمَةَ هِنْدُ بِنْتُ أَبِي أُمَيَّة",
+    "kunya": "Umm al-Mu'minin",
+    "clan": "Banu Makhzum (Quraysh)",
+    "tabaqah": "Umm al-Mu'minin & Strategic Counselor",
+    "birth_year": 580,
+    "death_year": 680,
+    "color": "#e84393",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Renowned for her decisive diplomatic counsel at Al-Hudaybiyyah that resolved the companions' hesitation and preserved unity.",
+    "waypoints": [
+      {
+        "year": 615,
+        "location_id": "loc_aksum",
+        "role": "Hijrah to Abyssinia"
+      },
+      {
+        "year": 628,
+        "location_id": "loc_hudaybiyyah",
+        "role": "Gave pivotal strategic counsel to the Prophet (ﷺ)"
+      }
+    ]
+  },
+  {
+    "id": "fig_hafsah",
+    "name": "Hafsah bint Umar (RA)",
+    "arabic_name": "حَفْصَةُ بِنْتُ عُمَر",
+    "kunya": "Umm al-Mu'minin (Custodian of the Mushaf)",
+    "clan": "Banu Adi (Quraysh)",
+    "tabaqah": "Umm al-Mu'minin",
+    "birth_year": 605,
+    "death_year": 665,
+    "color": "#9b59b6",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Daughter of Caliph Umar and official custodian of the original Abu Bakr Mushaf manuscript used to standardize the Uthmanic codex.",
+    "waypoints": [
+      {
+        "year": 622,
+        "location_id": "loc_madinah",
+        "role": "Custodian of the master Qur'an codex in Madinah"
+      }
+    ]
+  },
+  {
+    "id": "fig_asma_abi_bakr",
+    "name": "Asma' bint Abi Bakr (RA)",
+    "arabic_name": "أَسْمَاءُ بِنْتُ أَبِي بَكْر",
+    "kunya": "Dhat al-Nitaqayn",
+    "clan": "Banu Taym (Quraysh)",
+    "tabaqah": "Senior Sahabiyyah",
+    "birth_year": 595,
+    "death_year": 692,
+    "color": "#fd79a8",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Risked her life delivering food and intelligence to Cave Thawr during the Hijrah and stood fearlessly against Al-Hajjaj in her centenarian years.",
+    "waypoints": [
+      {
+        "year": 622,
+        "location_id": "loc_thawr",
+        "role": "Hijrah logistics & intelligence courier"
+      },
+      {
+        "year": 692,
+        "location_id": "loc_makkah",
+        "role": "Stood firm in Makkah"
+      }
+    ]
+  },
+  {
+    "id": "fig_ibn_umar",
+    "name": "Abdullah ibn Umar (RA)",
+    "arabic_name": "عَبْدُ اللَّهِ بْنُ عُمَر",
+    "kunya": "Abu Abd al-Rahman",
+    "clan": "Banu Adi (Quraysh)",
+    "tabaqah": "Senior Sahabi & Madinan Jurist",
+    "birth_year": 610,
+    "death_year": 693,
+    "color": "#3498db",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Second-most prolific Hadith narrator and paragon of scrupulous Sunnah adherence in Madinah.",
+    "waypoints": [
+      {
+        "year": 627,
+        "location_id": "loc_khandaq",
+        "role": "First battle participation"
+      },
+      {
+        "year": 660,
+        "location_id": "loc_madinah",
+        "role": "Pillar of Madinan Fiqh & Hadith"
+      }
+    ]
+  },
+  {
+    "id": "fig_anas_malik",
+    "name": "Anas ibn Malik (RA)",
+    "arabic_name": "أَنَسُ بْنُ مَالِك",
+    "kunya": "Abu Hamzah (Khadim al-Rasul)",
+    "clan": "Banu al-Najjar (Khazraj)",
+    "tabaqah": "Sahabi & Basran Hadith Pillar",
+    "birth_year": 612,
+    "death_year": 712,
+    "color": "#1abc9c",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Served the Prophet (ﷺ) for ten years in Madinah and later transmitted over 2,200 hadiths in Basra.",
+    "waypoints": [
+      {
+        "year": 622,
+        "location_id": "loc_madinah",
+        "role": "Ten years in the Prophetic household"
+      },
+      {
+        "year": 650,
+        "location_id": "loc_basra",
+        "role": "Taught Hadith in Basra for decades"
+      }
+    ]
+  },
+  {
+    "id": "fig_abu_darda",
+    "name": "Abu al-Darda' (RA)",
+    "arabic_name": "أَبُو الدَّرْدَاءِ عُوَيْمِر",
+    "kunya": "Hakim al-Ummah (Sage of the Nation)",
+    "clan": "Khazraj (Ansar)",
+    "tabaqah": "Sahabi & Chief Qadi of Damascus",
+    "birth_year": 580,
+    "death_year": 652,
+    "color": "#16a085",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Appointed first Chief Judge of Damascus by Caliph Umar, establishing the Great Mosque's 1,600-student Qur'an circles.",
+    "waypoints": [
+      {
+        "year": 625,
+        "location_id": "loc_uhud",
+        "role": "Veteran of Uhud"
+      },
+      {
+        "year": 638,
+        "location_id": "loc_damascus",
+        "role": "First Chief Judge & Qur'an Teacher of Damascus"
+      }
+    ]
+  },
+  {
+    "id": "fig_ammar_yasir",
+    "name": "Ammar ibn Yasir (RA)",
+    "arabic_name": "عَمَّارُ بْنُ يَاسِر",
+    "kunya": "Abu al-Yaqzan",
+    "clan": "Banu Makhzum (Ally)",
+    "tabaqah": "Early Sahabi & Governor of Kufa",
+    "birth_year": 570,
+    "death_year": 657,
+    "color": "#e67e22",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Son of Islam's first martyrs (Sumayyah & Yasir); helped build Masjid Quba and Al-Masjid al-Nabawi, later serving as Governor of Kufa.",
+    "waypoints": [
+      {
+        "year": 622,
+        "location_id": "loc_quba",
+        "role": "Built Masjid Quba"
+      },
+      {
+        "year": 642,
+        "location_id": "loc_kufa",
+        "role": "Governor of Kufa"
+      },
+      {
+        "year": 657,
+        "location_id": "loc_siffin",
+        "role": "Martyred at Siffin"
+      }
+    ]
+  },
+  {
+    "id": "fig_hudhayfah",
+    "name": "Hudhayfah ibn al-Yaman (RA)",
+    "arabic_name": "حُذَيْفَةُ بْنُ الْيَمَان",
+    "kunya": "Sahib Sirr al-Nabi (Keeper of the Secret)",
+    "clan": "Abs / Ally of Ansar",
+    "tabaqah": "Sahabi & Intelligence Chief",
+    "birth_year": 590,
+    "death_year": 656,
+    "color": "#34495e",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Reconnaissance specialist at Al-Khandaq, commander at Nahavand, and the companion who alerted Caliph Uthman to dialectal variations—prompting the Uthmanic Mushaf.",
+    "waypoints": [
+      {
+        "year": 627,
+        "location_id": "loc_khandaq",
+        "role": "Night reconnaissance behind enemy lines"
+      },
+      {
+        "year": 645,
+        "location_id": "loc_kufa",
+        "role": "Catalyzed Uthmanic Mushaf standardization"
+      }
+    ]
+  },
+  {
+    "id": "fig_sad_muadh",
+    "name": "Sa'd ibn Mu'adh (RA)",
+    "arabic_name": "سَعْدُ بْنُ مُعَاذ",
+    "kunya": "Sayyid al-Aws",
+    "clan": "Banu Abd al-Ashhal (Aws)",
+    "tabaqah": "Chief of the Ansar",
+    "birth_year": 590,
+    "death_year": 627,
+    "color": "#d4af37",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Chieftain of the Aws whose conversion brought his entire clan into Islam, securing Madinah for the Hijrah; his passing shook the Throne of the Merciful (Sahih al-Bukhari 3803).",
+    "waypoints": [
+      {
+        "year": 621,
+        "location_id": "loc_madinah",
+        "role": "Embraced Islam via Mus'ab ibn Umayr"
+      },
+      {
+        "year": 624,
+        "location_id": "loc_badr",
+        "role": "Pledged unwavering Ansar support at Badr"
+      },
+      {
+        "year": 627,
+        "location_id": "loc_khandaq",
+        "role": "Martyred from wounds sustained at Al-Khandaq"
+      }
+    ]
+  },
+  {
+    "id": "fig_zayd_harithah",
+    "name": "Zayd ibn Harithah (RA)",
+    "arabic_name": "زَيْدُ بْنُ حَارِثَة",
+    "kunya": "Hibb Rasul Allah",
+    "clan": "Banu Kalb",
+    "tabaqah": "Senior Sahabi & Commander",
+    "birth_year": 581,
+    "death_year": 629,
+    "color": "#f39c12",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Only companion named explicitly in the Qur'an (33:37); led numerous expeditions and was martyred as 1st Commander at Mu'tah.",
+    "waypoints": [
+      {
+        "year": 619,
+        "location_id": "loc_taif",
+        "role": "Shielded the Prophet (ﷺ) at Al-Ta'if"
+      },
+      {
+        "year": 629,
+        "location_id": "loc_mutah",
+        "role": "1st Commander martyred at Mu'tah"
+      }
+    ]
+  },
+  {
+    "id": "fig_usama_zayd",
+    "name": "Usamah ibn Zayd (RA)",
+    "arabic_name": "أُسَامَةُ بْنُ زَيْد",
+    "kunya": "Al-Hibb ibn al-Hibb",
+    "clan": "Banu Kalb",
+    "tabaqah": "Youngest Expedition Commander",
+    "birth_year": 615,
+    "death_year": 674,
+    "color": "#27ae60",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Appointed at age 18 by the Prophet (ﷺ) to command the northern Balqa expedition, which Caliph Abu Bakr faithfully dispatched.",
+    "waypoints": [
+      {
+        "year": 632,
+        "location_id": "loc_madinah",
+        "role": "Dispatched by Abu Bakr to secure the northern frontier"
+      }
+    ]
+  },
+  {
+    "id": "fig_muawiyah",
+    "name": "Mu'awiyah ibn Abi Sufyan (RA)",
+    "arabic_name": "مُعَاوِيَةُ بْنُ أَبِي سُفْيَان",
+    "kunya": "Abu Abd al-Rahman",
+    "clan": "Banu Umayyah (Quraysh)",
+    "tabaqah": "Revelation Scribe & 1st Umayyad Caliph",
+    "birth_year": 602,
+    "death_year": 680,
+    "color": "#2980b9",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Governor of Syria for 20 years, architect of the first Muslim Mediterranean navy, and founder of the Umayyad Caliphate in Damascus.",
+    "waypoints": [
+      {
+        "year": 639,
+        "location_id": "loc_damascus",
+        "role": "Governor of Al-Sham & later Caliph"
+      },
+      {
+        "year": 657,
+        "location_id": "loc_siffin",
+        "role": "Confrontation at Siffin"
+      }
+    ]
+  },
+  {
+    "id": "fig_uqbah_nafi",
+    "name": "Uqbah ibn Nafi'",
+    "arabic_name": "عُقْبَةُ بْنُ نَافِع",
+    "kunya": "Conqueror of the Maghrib",
+    "clan": "Banu Fihr (Quraysh)",
+    "tabaqah": "Umayyad General & City Founder",
+    "birth_year": 622,
+    "death_year": 683,
+    "color": "#0984e3",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Founded the garrison city and Great Mosque of Al-Qayrawan (670 CE) and led the westward expedition to the Atlantic coast.",
+    "waypoints": [
+      {
+        "year": 670,
+        "location_id": "loc_kairouan",
+        "role": "Founded Al-Qayrawan in Ifriqiyah"
+      }
+    ]
+  },
+  {
+    "id": "fig_musa_nusayr",
+    "name": "Musa ibn Nusayr",
+    "arabic_name": "مُوسَى بْنُ نُصَيْر",
+    "kunya": "Governor of Ifriqiyah",
+    "clan": "Lakhmid",
+    "tabaqah": "Umayyad Governor & Strategist",
+    "birth_year": 640,
+    "death_year": 716,
+    "color": "#00b894",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Pacified North Africa, mentored Tariq ibn Ziyad, and oversaw the strategic consolidation of Al-Andalus.",
+    "waypoints": [
+      {
+        "year": 705,
+        "location_id": "loc_kairouan",
+        "role": "Governor of North Africa"
+      },
+      {
+        "year": 712,
+        "location_id": "loc_gibraltar",
+        "role": "Led reinforcement campaign into Iberia"
+      }
+    ]
+  },
+  {
+    "id": "fig_hasan_basri",
+    "name": "Al-Hasan al-Basri",
+    "arabic_name": "الْحَسَنُ الْبَصْرِيّ",
+    "kunya": "Abu Sa'id",
+    "clan": "Tabi'i (Madinah/Basra)",
+    "tabaqah": "Master Tabi'i Scholar & Ethicist",
+    "birth_year": 642,
+    "death_year": 728,
+    "color": "#8e44ad",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Raised in Umm Salamah's household; became the moral conscience of the Umayyad era and foundational teacher of Basran jurisprudence and spirituality.",
+    "waypoints": [
+      {
+        "year": 642,
+        "location_id": "loc_madinah",
+        "role": "Born in Madinah"
+      },
+      {
+        "year": 665,
+        "location_id": "loc_basra",
+        "role": "Chief scholar & moral reformer of Basra"
+      }
+    ]
+  },
+  {
+    "id": "fig_said_musayyib",
+    "name": "Sa'id ibn al-Musayyib",
+    "arabic_name": "سَعِيدُ بْنُ الْمُسَيِّب",
+    "kunya": "Sayyid al-Tabi'in",
+    "clan": "Banu Makhzum (Quraysh)",
+    "tabaqah": "Leader of the Seven Jurists of Madinah",
+    "birth_year": 642,
+    "death_year": 715,
+    "color": "#16a085",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Foremost of the Seven Jurists of Madinah and son-in-law of Abu Hurayrah; preserved Madinan legal consensus.",
+    "waypoints": [
+      {
+        "year": 670,
+        "location_id": "loc_madinah",
+        "role": "Chief jurist of Al-Masjid al-Nabawi"
+      }
+    ]
+  },
+  {
+    "id": "fig_zuhri",
+    "name": "Ibn Shihab al-Zuhri",
+    "arabic_name": "ابْنُ شِهَابٍ الزُّهْرِيّ",
+    "kunya": "Abu Bakr",
+    "clan": "Banu Zuhrah (Quraysh)",
+    "tabaqah": "Pioneer of Official Hadith Compilation",
+    "birth_year": 671,
+    "death_year": 741,
+    "color": "#d4af37",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Commissioned by Caliph Umar ibn Abd al-Aziz to execute the first systematic written compilation of Hadith.",
+    "waypoints": [
+      {
+        "year": 700,
+        "location_id": "loc_madinah",
+        "role": "Studied under the Seven Jurists"
+      },
+      {
+        "year": 718,
+        "location_id": "loc_damascus",
+        "role": "Led official Hadith codification"
+      }
+    ]
+  },
+  {
+    "id": "fig_jafar_sadiq",
+    "name": "Imam Ja'far al-Sadiq",
+    "arabic_name": "الإِمَامُ جَعْفَرُ الصَّادِق",
+    "kunya": "Abu Abdullah",
+    "clan": "Banu Hashim (Ahl al-Bayt)",
+    "tabaqah": "Master Jurist & Teacher of Imams",
+    "birth_year": 702,
+    "death_year": 765,
+    "color": "#2ecc71",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Renowned Madinan polymath and jurist who mentored both Imam Abu Hanifah and Imam Malik, as well as Jabir ibn Hayyan.",
+    "waypoints": [
+      {
+        "year": 730,
+        "location_id": "loc_madinah",
+        "role": "Taught Hadith, Fiqh, and sciences in Madinah"
+      }
+    ]
+  },
+  {
+    "id": "fig_awzai",
+    "name": "Imam Abd al-Rahman al-Awza'i",
+    "arabic_name": "الإِمَامُ الأَوْزَاعِيّ",
+    "kunya": "Imam of Al-Sham",
+    "clan": "Awza' (Yemeni/Syrian)",
+    "tabaqah": "Founder of Awza'i Legal School",
+    "birth_year": 707,
+    "death_year": 774,
+    "color": "#3498db",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Premier jurist of Syria and Al-Andalus; pioneer of Islamic international law (Siyar) who boldly defended non-Muslim citizens' rights against state overreach.",
+    "waypoints": [
+      {
+        "year": 740,
+        "location_id": "loc_damascus",
+        "role": "Chief jurist of Al-Sham"
+      }
+    ]
+  },
+  {
+    "id": "fig_sufyan_thawri",
+    "name": "Sufyan al-Thawri",
+    "arabic_name": "سُفْيَانُ الثَّوْرِيّ",
+    "kunya": "Amir al-Mu'minin fil-Hadith",
+    "clan": "Thawr (Kufa)",
+    "tabaqah": "Master Muhaddith & Jurist",
+    "birth_year": 716,
+    "death_year": 778,
+    "color": "#9b59b6",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Famed Kufan Hadith master and independent jurist who refused political judgeships to preserve scholarly autonomy.",
+    "waypoints": [
+      {
+        "year": 745,
+        "location_id": "loc_kufa",
+        "role": "Taught Hadith & Fiqh in Kufa"
+      },
+      {
+        "year": 775,
+        "location_id": "loc_basra",
+        "role": "Passed away in Basra"
+      }
+    ]
+  },
+  {
+    "id": "fig_abu_yusuf",
+    "name": "Qadi Abu Yusuf",
+    "arabic_name": "الْقَاضِي أَبُو يُوسُف",
+    "kunya": "Chief Justice of the Abbasids",
+    "clan": "Ansar (Kufa)",
+    "tabaqah": "Co-Founder of Hanafi School",
+    "birth_year": 731,
+    "death_year": 798,
+    "color": "#e67e22",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Senior disciple of Imam Abu Hanifah, first Chief Justice (Qadi al-Qudat) in Islamic history, and author of Kitab al-Kharaj on public finance.",
+    "waypoints": [
+      {
+        "year": 755,
+        "location_id": "loc_kufa",
+        "role": "Studied under Imam Abu Hanifah"
+      },
+      {
+        "year": 786,
+        "location_id": "loc_baghdad",
+        "role": "Chief Justice under Harun al-Rashid"
+      }
+    ]
+  },
+  {
+    "id": "fig_shaybani",
+    "name": "Imam Muhammad al-Shaybani",
+    "arabic_name": "مُحَمَّدُ بْنُ الْحَسَنِ الشَّيْبَانِيّ",
+    "kunya": "Father of Islamic International Law",
+    "clan": "Shayban",
+    "tabaqah": "Co-Founder of Hanafi School",
+    "birth_year": 749,
+    "death_year": 805,
+    "color": "#1abc9c",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Codified Hanafi jurisprudence (Zahir al-Riwayah) and authored Al-Siyar al-Kabir, the earliest comprehensive treatise on international law.",
+    "waypoints": [
+      {
+        "year": 770,
+        "location_id": "loc_kufa",
+        "role": "Studied under Abu Hanifah & Malik"
+      },
+      {
+        "year": 795,
+        "location_id": "loc_baghdad",
+        "role": "Authored Al-Siyar al-Kabir"
+      }
+    ]
+  },
+  {
+    "id": "fig_sibawayh",
+    "name": "Sibawayh",
+    "arabic_name": "سِيبَوَيْه",
+    "kunya": "Imam of Arabic Grammar",
+    "clan": "Persian (Basra)",
+    "tabaqah": "Founder of Arabic Linguistics",
+    "birth_year": 760,
+    "death_year": 796,
+    "color": "#f39c12",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Authored Al-Kitab, the foundational grammar of the Arabic language that standardized linguistic analysis for all subsequent Qur'anic exegesis.",
+    "waypoints": [
+      {
+        "year": 780,
+        "location_id": "loc_basra",
+        "role": "Composed Al-Kitab in Basra"
+      }
+    ]
+  },
+  {
+    "id": "fig_khwarizmi",
+    "name": "Muhammad ibn Musa al-Khwarizmi",
+    "arabic_name": "مُحَمَّدُ بْنُ مُوسَى الْخَوَارِزْمِيّ",
+    "kunya": "Father of Algebra & Algorithms",
+    "clan": "Khwarazm",
+    "tabaqah": "Bayt al-Hikmah Mathematician",
+    "birth_year": 780,
+    "death_year": 850,
+    "color": "#00cec9",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Head of the House of Wisdom in Baghdad; authored Al-Kitab al-Mukhtasar fi Hisab al-Jabr wal-Muqabalah, giving the world 'algebra' and 'algorithm.'",
+    "waypoints": [
+      {
+        "year": 820,
+        "location_id": "loc_baghdad",
+        "role": "Chief Mathematician at Bayt al-Hikmah"
+      }
+    ]
+  },
+  {
+    "id": "fig_mamun",
+    "name": "Caliph Al-Ma'mun",
+    "arabic_name": "الْخَلِيفَةُ الْمَأْمُون",
+    "kunya": "Patron of Bayt al-Hikmah",
+    "clan": "Banu al-Abbas",
+    "tabaqah": "7th Abbasid Caliph",
+    "birth_year": 786,
+    "death_year": 833,
+    "color": "#6c5ce7",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Institutionalized Bayt al-Hikmah in Baghdad, sponsored the measurement of the Earth's circumference, and oversaw the golden translation era.",
+    "waypoints": [
+      {
+        "year": 819,
+        "location_id": "loc_baghdad",
+        "role": "Expanded Bayt al-Hikmah & observatories"
+      }
+    ]
+  },
+  {
+    "id": "fig_fatimah_fihri",
+    "name": "Fatimah al-Fihri",
+    "arabic_name": "فَاطِمَةُ الْفِهْرِيَّة",
+    "kunya": "Umm al-Banin",
+    "clan": "Banu Fihr (Qayrawan/Fez)",
+    "tabaqah": "Founder of Al-Qarawiyyin University",
+    "birth_year": 800,
+    "death_year": 880,
+    "color": "#e84393",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Endowed her entire inheritance in 859 CE to establish Al-Qarawiyyin in Fez, recognized by UNESCO as the world's oldest continuously operating university.",
+    "waypoints": [
+      {
+        "year": 820,
+        "location_id": "loc_kairouan",
+        "role": "Born in Al-Qayrawan"
+      },
+      {
+        "year": 859,
+        "location_id": "loc_fez",
+        "role": "Founded University of Al-Qarawiyyin"
+      }
+    ]
+  },
+  {
+    "id": "fig_abu_dawud",
+    "name": "Imam Abu Dawud al-Sijistani",
+    "arabic_name": "الإِمَامُ أَبُو دَاوُد",
+    "kunya": "Author of Sunan Abi Dawud",
+    "clan": "Azd (Sijistan/Basra)",
+    "tabaqah": "Master Muhaddith (Kutub al-Sittah)",
+    "birth_year": 817,
+    "death_year": 889,
+    "color": "#27ae60",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Compiled Sunan Abi Dawud (~4,800 legal hadiths selected from 500,000), focusing specifically on Prophetic legal rulings (Ahkam).",
+    "waypoints": [
+      {
+        "year": 850,
+        "location_id": "loc_baghdad",
+        "role": "Studied under Imam Ahmad"
+      },
+      {
+        "year": 875,
+        "location_id": "loc_basra",
+        "role": "Taught Sunan Abi Dawud in Basra"
+      }
+    ]
+  },
+  {
+    "id": "fig_tirmidhi",
+    "name": "Imam Abu Isa al-Tirmidhi",
+    "arabic_name": "الإِمَامُ التِّرْمِذِيّ",
+    "kunya": "Author of Jami' al-Tirmidhi",
+    "clan": "Tirmidh (Transoxiana)",
+    "tabaqah": "Master Muhaddith & Hadith Theorist",
+    "birth_year": 824,
+    "death_year": 892,
+    "color": "#2980b9",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Student of Al-Bukhari who pioneered explicit Hadith grading terminology (Hasan, Gharib) and authored Al-Shama'il al-Muhammadiyyah.",
+    "waypoints": [
+      {
+        "year": 860,
+        "location_id": "loc_nishapur",
+        "role": "Studied under Al-Bukhari & Muslim"
+      },
+      {
+        "year": 880,
+        "location_id": "loc_samarkand",
+        "role": "Taught in Transoxiana"
+      }
+    ]
+  },
+  {
+    "id": "fig_nasai",
+    "name": "Imam Ahmad al-Nasa'i",
+    "arabic_name": "الإِمَامُ النَّسَائِيّ",
+    "kunya": "Author of Sunan al-Nasa'i",
+    "clan": "Nasa (Khurasan)",
+    "tabaqah": "Master Muhaddith (Kutub al-Sittah)",
+    "birth_year": 829,
+    "death_year": 915,
+    "color": "#8e44ad",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Compiled Al-Sunan al-Sughra with some of the strictest narrator-vetting standards after Bukhari and Muslim.",
+    "waypoints": [
+      {
+        "year": 870,
+        "location_id": "loc_fustat",
+        "role": "Chief Hadith authority in Egypt"
+      },
+      {
+        "year": 915,
+        "location_id": "loc_damascus",
+        "role": "Passed away en route to Makkah"
+      }
+    ]
+  },
+  {
+    "id": "fig_ibn_majah",
+    "name": "Imam Ibn Majah al-Qazwini",
+    "arabic_name": "الإِمَامُ ابْنُ مَاجَه",
+    "kunya": "Author of Sunan Ibn Majah",
+    "clan": "Qazwin",
+    "tabaqah": "Master Muhaddith (Kutub al-Sittah)",
+    "birth_year": 824,
+    "death_year": 887,
+    "color": "#d35400",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Compiled the sixth canonical Sunni Hadith collection, renowned for its crisp chapter organization.",
+    "waypoints": [
+      {
+        "year": 855,
+        "location_id": "loc_baghdad",
+        "role": "Collected Hadith across Iraq, Syria & Egypt"
+      }
+    ]
+  },
+  {
+    "id": "fig_tabari",
+    "name": "Imam Muhammad ibn Jarir al-Tabari",
+    "arabic_name": "الإِمَامُ الطَّبَرِيّ",
+    "kunya": "Shaykh al-Mufassirin & Historian",
+    "clan": "Amol (Tabaristan/Baghdad)",
+    "tabaqah": "Master Exegete & Historian",
+    "birth_year": 839,
+    "death_year": 923,
+    "color": "#d4af37",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Authored Jami' al-Bayan (Tafsir al-Tabari) and Tarikh al-Rusul wal-Muluk—the bedrock primary encyclopedia of Islamic historiography.",
+    "waypoints": [
+      {
+        "year": 870,
+        "location_id": "loc_baghdad",
+        "role": "Composed Tafsir al-Tabari & Tarikh al-Tabari"
+      }
+    ]
+  },
+  {
+    "id": "fig_ashari",
+    "name": "Imam Abu al-Hasan al-Ash'ari",
+    "arabic_name": "الإِمَامُ الأَشْعَرِيّ",
+    "kunya": "Founder of Ash'ari Theology",
+    "clan": "Ash'ar (Basra/Baghdad)",
+    "tabaqah": "Master Theologian",
+    "birth_year": 874,
+    "death_year": 936,
+    "color": "#16a085",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Synthesized scriptural fidelity with rational methodology, forming one of the two primary Sunni theological schools.",
+    "waypoints": [
+      {
+        "year": 912,
+        "location_id": "loc_basra",
+        "role": "Formulated Ash'ari theology"
+      },
+      {
+        "year": 930,
+        "location_id": "loc_baghdad",
+        "role": "Taught in Baghdad"
+      }
+    ]
+  },
+  {
+    "id": "fig_maturidi",
+    "name": "Imam Abu Mansur al-Maturidi",
+    "arabic_name": "الإِمَامُ الْمَاتُرِيدِيّ",
+    "kunya": "Imam al-Huda",
+    "clan": "Samarkand (Transoxiana)",
+    "tabaqah": "Founder of Maturidi Theology",
+    "birth_year": 853,
+    "death_year": 944,
+    "color": "#00b894",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Systematized Hanafi-aligned Sunni theology in Samarkand, authoring Kitab al-Tawhid and Ta'wilat Ahl al-Sunnah.",
+    "waypoints": [
+      {
+        "year": 900,
+        "location_id": "loc_samarkand",
+        "role": "Taught theology & tafsir in Samarkand"
+      }
+    ]
+  },
+  {
+    "id": "fig_abdurrahman_iii",
+    "name": "Caliph Abd al-Rahman III",
+    "arabic_name": "عَبْدُ الرَّحْمَٰنِ النَّاصِر",
+    "kunya": "Al-Nasir li-Din Allah",
+    "clan": "Banu Umayyah (Al-Andalus)",
+    "tabaqah": "1st Caliph of Cordoba",
+    "birth_year": 891,
+    "death_year": 961,
+    "color": "#e74c3c",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Elevated Cordoba into Europe's largest and most scientifically advanced metropolis and built Madinat al-Zahra.",
+    "waypoints": [
+      {
+        "year": 929,
+        "location_id": "loc_cordoba",
+        "role": "Proclaimed Caliphate of Cordoba"
+      }
+    ]
+  },
+  {
+    "id": "fig_zahrawi",
+    "name": "Abu al-Qasim al-Zahrawi (Abulcasis)",
+    "arabic_name": "أَبُو الْقَاسِمِ الزَّهْرَاوِيّ",
+    "kunya": "Father of Modern Surgery",
+    "clan": "Al-Andalus",
+    "tabaqah": "Chief Surgeon & Medical Author",
+    "birth_year": 936,
+    "death_year": 1013,
+    "color": "#e17055",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Authored the 30-volume Kitab al-Tasrif, designing over 200 surgical instruments and pioneering catgut sutures.",
+    "waypoints": [
+      {
+        "year": 980,
+        "location_id": "loc_cordoba",
+        "role": "Court physician & surgeon in Cordoba"
+      }
+    ]
+  },
+  {
+    "id": "fig_ibn_haytham",
+    "name": "Ibn al-Haytham (Alhazen)",
+    "arabic_name": "الْحَسَنُ بْنُ الْهَيْثَم",
+    "kunya": "Father of Modern Optics & Scientific Method",
+    "clan": "Basra / Cairo",
+    "tabaqah": "Physicist & Mathematician",
+    "birth_year": 965,
+    "death_year": 1040,
+    "color": "#0984e3",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Authored Kitab al-Manazir (Book of Optics), establishing controlled experimental verification as the foundation of modern science.",
+    "waypoints": [
+      {
+        "year": 990,
+        "location_id": "loc_basra",
+        "role": "Early scientific studies in Basra"
+      },
+      {
+        "year": 1015,
+        "location_id": "loc_fustat",
+        "role": "Authored Book of Optics in Cairo"
+      }
+    ]
+  },
+  {
+    "id": "fig_biruni",
+    "name": "Abu Rayhan al-Biruni",
+    "arabic_name": "أَبُو الرَّيْحَانِ الْبِيرُونِيّ",
+    "kunya": "Al-Ustadh",
+    "clan": "Khwarazm",
+    "tabaqah": "Polymath, Geodesist & Indologist",
+    "birth_year": 973,
+    "death_year": 1048,
+    "color": "#00cec9",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Calculated the Earth's radius to within 1% accuracy using trigonometry and authored Kitab al-Hind, pioneering comparative anthropology.",
+    "waypoints": [
+      {
+        "year": 1017,
+        "location_id": "loc_delhi",
+        "role": "Conducted geodetic & ethnographic research in South Asia"
+      }
+    ]
+  },
+  {
+    "id": "fig_ibn_hazm",
+    "name": "Imam Ibn Hazm al-Andalusi",
+    "arabic_name": "ابْنُ حَزْمٍ الأَنْدَلُسِيّ",
+    "kunya": "Abu Muhammad",
+    "clan": "Cordoba",
+    "tabaqah": "Zahiri Jurist & Comparative Religion Pioneer",
+    "birth_year": 994,
+    "death_year": 1064,
+    "color": "#c0392b",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Prolific Andalusian polymath who authored Al-Muhalla in comparative fiqh and Al-Fisal in comparative religion.",
+    "waypoints": [
+      {
+        "year": 1025,
+        "location_id": "loc_cordoba",
+        "role": "Authored Al-Muhalla & Tawq al-Hamamah"
+      }
+    ]
+  },
+  {
+    "id": "fig_juwayni",
+    "name": "Imam al-Haramayn al-Juwayni",
+    "arabic_name": "إِمَامُ الْحَرَمَيْنِ الْجُوَيْنِيّ",
+    "kunya": "Imam al-Haramayn",
+    "clan": "Nishapur",
+    "tabaqah": "Shafi'i Jurist & Teacher of Al-Ghazali",
+    "birth_year": 1028,
+    "death_year": 1085,
+    "color": "#9b59b6",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Taught in Makkah, Madinah, and Nishapur; advanced Usul al-Fiqh (Al-Burhan) and political theory (Al-Ghiyathi).",
+    "waypoints": [
+      {
+        "year": 1058,
+        "location_id": "loc_makkah",
+        "role": "Taught four years in Makkah & Madinah"
+      },
+      {
+        "year": 1063,
+        "location_id": "loc_nishapur",
+        "role": "Head of Nizamiyyah of Nishapur"
+      }
+    ]
+  },
+  {
+    "id": "fig_yusuf_tashfin",
+    "name": "Yusuf ibn Tashfin",
+    "arabic_name": "يُوسُفُ بْنُ تَاشْفِين",
+    "kunya": "Amir al-Muslimin",
+    "clan": "Lamtuna (Almoravid)",
+    "tabaqah": "Almoravid Unifier of Maghrib & Al-Andalus",
+    "birth_year": 1009,
+    "death_year": 1106,
+    "color": "#2ecc71",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Founded Marrakesh, unified the Maghrib, and crossed into Iberia to win the Battle of Zallaqah (1086 CE), preserving Al-Andalus for four more centuries.",
+    "waypoints": [
+      {
+        "year": 1086,
+        "location_id": "loc_cordoba",
+        "role": "Saved Al-Andalus at Battle of Zallaqah"
+      }
+    ]
+  },
+  {
+    "id": "fig_nur_al_din",
+    "name": "Nur al-Din Zangi",
+    "arabic_name": "نُورُ الدِّينِ زَنْكِي",
+    "kunya": "Al-Malik al-Adil",
+    "clan": "Zangid",
+    "tabaqah": "Unifier of Syria & Mentor of Salahuddin",
+    "birth_year": 1118,
+    "death_year": 1174,
+    "color": "#3498db",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Unified Muslim Syria, established Dar al-Adl (House of Justice) and public hospitals, and commissioned the famous Minbar for Al-Aqsa.",
+    "waypoints": [
+      {
+        "year": 1154,
+        "location_id": "loc_damascus",
+        "role": "Unified Damascus & prepared the liberation of Al-Quds"
+      }
+    ]
+  },
+  {
+    "id": "fig_ibn_qayyim",
+    "name": "Imam Ibn Qayyim al-Jawziyyah",
+    "arabic_name": "ابْنُ قَيِّمِ الْجَوْزِيَّة",
+    "kunya": "Shams al-Din",
+    "clan": "Damascus",
+    "tabaqah": "Hanbali Jurist & Spiritual Psychologist",
+    "birth_year": 1292,
+    "death_year": 1350,
+    "color": "#e67e22",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Foremost student of Ibn Taymiyyah; authored Zad al-Ma'ad (prophetic statecraft & biography) and Madarij al-Salikin.",
+    "waypoints": [
+      {
+        "year": 1320,
+        "location_id": "loc_damascus",
+        "role": "Authored Zad al-Ma'ad in Damascus"
+      }
+    ]
+  },
+  {
+    "id": "fig_ibn_kathir",
+    "name": "Imam Ismail ibn Kathir",
+    "arabic_name": "ابْنُ كَثِير",
+    "kunya": "Imad al-Din",
+    "clan": "Damascus",
+    "tabaqah": "Master Exegete & Historian",
+    "birth_year": 1300,
+    "death_year": 1373,
+    "color": "#d4af37",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Authored Tafsir al-Qur'an al-Azim (Tafsir Ibn Kathir) and Al-Bidayah wal-Nihayah, applying Hadith-grade verification to exegesis and history.",
+    "waypoints": [
+      {
+        "year": 1340,
+        "location_id": "loc_damascus",
+        "role": "Composed Tafsir Ibn Kathir & Al-Bidayah wal-Nihayah"
+      }
+    ]
+  },
+  {
+    "id": "fig_nawawi",
+    "name": "Imam Yahya ibn Sharaf al-Nawawi",
+    "arabic_name": "الإِمَامُ النَّوَوِيّ",
+    "kunya": "Muhyi al-Din",
+    "clan": "Nawa / Damascus",
+    "tabaqah": "Master Shafi'i Jurist & Muhaddith",
+    "birth_year": 1233,
+    "death_year": 1277,
+    "color": "#27ae60",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Authored Riyad al-Salihin, The Forty Hadith, and Sharh Sahih Muslim—among the most widely studied Islamic texts on Earth.",
+    "waypoints": [
+      {
+        "year": 1251,
+        "location_id": "loc_damascus",
+        "role": "Taught at Dar al-Hadith al-Ashrafiyyah in Damascus"
+      }
+    ]
+  },
+  {
+    "id": "fig_qurtubi",
+    "name": "Imam Abu Abdullah al-Qurtubi",
+    "arabic_name": "الإِمَامُ الْقُرْطُبِيّ",
+    "kunya": "Master of Legal Tafsir",
+    "clan": "Cordoba / Egypt",
+    "tabaqah": "Maliki Jurist & Exegete",
+    "birth_year": 1214,
+    "death_year": 1273,
+    "color": "#1abc9c",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Authored Al-Jami' li-Ahkam al-Qur'an, the premier encyclopedic legal commentary on the Qur'an.",
+    "waypoints": [
+      {
+        "year": 1236,
+        "location_id": "loc_cordoba",
+        "role": "Trained in Cordoba before migrating to Egypt"
+      },
+      {
+        "year": 1250,
+        "location_id": "loc_fustat",
+        "role": "Authored Tafsir al-Qurtubi in Egypt"
+      }
+    ]
+  },
+  {
+    "id": "fig_qutuz",
+    "name": "Sultan Sayf al-Din Qutuz",
+    "arabic_name": "السُّلْطَانُ قُطُز",
+    "kunya": "Al-Malik al-Muzaffar",
+    "clan": "Mamluk Sultanate",
+    "tabaqah": "Victor of Ayn Jalut",
+    "birth_year": 1221,
+    "death_year": 1260,
+    "color": "#c0392b",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Rallied the Mamluk state after the fall of Baghdad and shattered the Mongol army at Ayn Jalut (1260 CE).",
+    "waypoints": [
+      {
+        "year": 1259,
+        "location_id": "loc_fustat",
+        "role": "Mobilized Egypt against the Mongol threat"
+      },
+      {
+        "year": 1260,
+        "location_id": "loc_ayn_jalut",
+        "role": "Decisive victory at Ayn Jalut"
+      }
+    ]
+  },
+  {
+    "id": "fig_baybars",
+    "name": "Sultan Al-Zahir Baybars",
+    "arabic_name": "الظَّاهِرُ بَيْبَرْس",
+    "kunya": "Abu al-Futuh",
+    "clan": "Mamluk Sultanate",
+    "tabaqah": "Architect of the Mamluk State",
+    "birth_year": 1223,
+    "death_year": 1277,
+    "color": "#e74c3c",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Vanguard commander at Ayn Jalut who consolidated the Mamluk Sultanate, built rapid postal intelligence networks, and defended Al-Sham.",
+    "waypoints": [
+      {
+        "year": 1260,
+        "location_id": "loc_ayn_jalut",
+        "role": "Vanguard commander at Ayn Jalut"
+      },
+      {
+        "year": 1265,
+        "location_id": "loc_fustat",
+        "role": "Sultan of Egypt & Syria"
+      }
+    ]
+  },
+  {
+    "id": "fig_shatibi",
+    "name": "Imam Abu Ishaq al-Shatibi",
+    "arabic_name": "الإِمَامُ الشَّاطِبِيّ",
+    "kunya": "Architect of Maqasid al-Shari'ah",
+    "clan": "Granada",
+    "tabaqah": "Maliki Legal Philosopher",
+    "birth_year": 1320,
+    "death_year": 1388,
+    "color": "#6c5ce7",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Authored Al-Muwafaqat, systematically codifying the Higher Objectives of Islamic Law (Maqasid al-Shari'ah).",
+    "waypoints": [
+      {
+        "year": 1360,
+        "location_id": "loc_granada",
+        "role": "Composed Al-Muwafaqat in Nasrid Granada"
+      }
+    ]
+  },
+  {
+    "id": "fig_ibn_battuta",
+    "name": "Ibn Battuta",
+    "arabic_name": "ابْنُ بَطُّوطَة",
+    "kunya": "Shams al-Din (Traveler of Islam)",
+    "clan": "Tangier (Maghrib)",
+    "tabaqah": "Explorer, Qadi & Geographer",
+    "birth_year": 1304,
+    "death_year": 1369,
+    "color": "#f39c12",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Traveled ~117,000 km across 40+ modern countries over 29 years, documenting the interconnected 14th-century Islamic world in Al-Rihlah.",
+    "waypoints": [
+      {
+        "year": 1326,
+        "location_id": "loc_makkah",
+        "role": "First Hajj"
+      },
+      {
+        "year": 1334,
+        "location_id": "loc_delhi",
+        "role": "Served as Maliki Qadi in Delhi"
+      },
+      {
+        "year": 1353,
+        "location_id": "loc_timbuktu",
+        "role": "Visited Mali Empire & Timbuktu"
+      }
+    ]
+  },
+  {
+    "id": "fig_mansa_musa",
+    "name": "Mansa Musa I",
+    "arabic_name": "مَنْسَا مُوسَى",
+    "kunya": "Emperor of Mali",
+    "clan": "Keita Dynasty (Mali)",
+    "tabaqah": "West African Statesman & Patron",
+    "birth_year": 1280,
+    "death_year": 1337,
+    "color": "#d4af37",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Transformed Timbuktu and Sankore into global centers of Islamic learning, architecture, and manuscript preservation.",
+    "waypoints": [
+      {
+        "year": 1324,
+        "location_id": "loc_makkah",
+        "role": "Historic Hajj caravan across the Sahara & Cairo"
+      },
+      {
+        "year": 1325,
+        "location_id": "loc_timbuktu",
+        "role": "Commissioned Djinguereber Mosque & Sankore"
+      }
+    ]
+  },
+  {
+    "id": "fig_ibn_hajar",
+    "name": "Hafiz Ibn Hajar al-Asqalani",
+    "arabic_name": "ابْنُ حَجَرٍ الْعَسْقَلَانِيّ",
+    "kunya": "Amir al-Mu'minin fil-Hadith",
+    "clan": "Cairo",
+    "tabaqah": "Master Hadith Commentator",
+    "birth_year": 1372,
+    "death_year": 1449,
+    "color": "#2ecc71",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Chief Shafi'i Qadi of Egypt who spent 25 years authoring Fath al-Bari, the supreme scholarly commentary on Sahih al-Bukhari.",
+    "waypoints": [
+      {
+        "year": 1414,
+        "location_id": "loc_fustat",
+        "role": "Authored Fath al-Bari in Cairo"
+      }
+    ]
+  },
+  {
+    "id": "fig_ahmad_baba",
+    "name": "Ahmad Baba al-Tinbukti",
+    "arabic_name": "أَحْمَدُ بَابَا التِّمْبُكْتِيّ",
+    "kunya": "Mujaddid of West Africa",
+    "clan": "Sanhaja (Timbuktu)",
+    "tabaqah": "Maliki Jurist & Chancellor of Sankore",
+    "birth_year": 1556,
+    "death_year": 1627,
+    "color": "#16a085",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Authored over 40 works in jurisprudence and biography, issuing landmark fatwas condemning the illegal enslavement of free peoples.",
+    "waypoints": [
+      {
+        "year": 1585,
+        "location_id": "loc_timbuktu",
+        "role": "Chancellor of Sankore University"
+      }
+    ]
+  },
+  {
+    "id": "fig_shah_waliullah",
+    "name": "Shah Waliullah al-Dihlawi",
+    "arabic_name": "شَاه وَلِيُّ اللَّهِ الدِّهْلَوِيّ",
+    "kunya": "Hujjat Allah al-Balighah",
+    "clan": "Delhi",
+    "tabaqah": "South Asian Reformer & Hadith Scholar",
+    "birth_year": 1703,
+    "death_year": 1762,
+    "color": "#9b59b6",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Translated the Qur'an into Persian for broader literacy and authored Hujjat Allah al-Balighah, synthesizing jurisprudence, philosophy, and social ethics.",
+    "waypoints": [
+      {
+        "year": 1731,
+        "location_id": "loc_makkah",
+        "role": "Studied Hadith in Makkah & Madinah"
+      },
+      {
+        "year": 1732,
+        "location_id": "loc_delhi",
+        "role": "Founded Madrasah Rahimiyyah in Delhi"
+      }
+    ]
+  },
+  {
+    "id": "fig_sultan_mansur_melaka",
+    "name": "Sultan Mansur Shah of Melaka",
+    "arabic_name": "السُّلْطَانُ مَنْصُور شَاه",
+    "kunya": "Patron of Nusantara Islam",
+    "clan": "Melaka Sultanate",
+    "tabaqah": "Southeast Asian Statesman",
+    "birth_year": 1442,
+    "death_year": 1477,
+    "color": "#00b894",
+    "nasab_parent_id": null,
+    "lineage_links": [],
+    "biography": "Presided over the Golden Age of the Melaka Sultanate, sponsoring Shafi'i jurisprudence, maritime law (Undang-Undang Laut Melaka), and regional Islamic scholarship.",
+    "waypoints": [
+      {
+        "year": 1459,
+        "location_id": "loc_melaka",
+        "role": "Expanded Melaka as Southeast Asia's premier Islamic maritime hub"
+      }
+    ]
+  }
+]

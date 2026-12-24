@@ -1,0 +1,156 @@
+[
+  {
+    "id": "src_q_8_42",
+    "grading_tier": "QURAN",
+    "work_title": "Al-Qur'an al-Karim",
+    "author": "Divine Revelation",
+    "reference": "Surah Al-Anfal 8:42",
+    "arabic_matn": "إِذْ أَنتُم بِالْعُدْوَةِ الدُّنْيَا وَهُم بِالْعُدْوَةِ الْقُصْوَىٰ وَالرَّكْبُ أَسْفَلَ مِنكُمْ",
+    "translation": "When you were on the near side of the valley, and they were on the farther side, and the caravan was lower than you.",
+    "chicago_citation": "The Qur'an, Surah Al-Anfal 8:42.",
+    "bibtex": "@book{quran_8_42, title={Al-Qur'an al-Karim}, note={Surah Al-Anfal 8:42}}"
+  },
+  {
+    "id": "src_q_48_1",
+    "grading_tier": "QURAN",
+    "work_title": "Al-Qur'an al-Karim",
+    "author": "Divine Revelation",
+    "reference": "Surah Al-Fath 48:1",
+    "arabic_matn": "إِنَّا فَتَحْنَا لَكَ فَتْحًا مُّبِينًا",
+    "translation": "Indeed, We have granted you a manifest victory.",
+    "chicago_citation": "The Qur'an, Surah Al-Fath 48:1.",
+    "bibtex": "@book{quran_48_1, title={Al-Qur'an al-Karim}, note={Surah Al-Fath 48:1}}"
+  },
+  {
+    "id": "src_bukhari_3959",
+    "grading_tier": "SAHIH_HADITH",
+    "work_title": "Sahih al-Bukhari",
+    "author": "Imam Muhammad ibn Isma'il al-Bukhari (d. 256 AH)",
+    "reference": "Kitab al-Maghazi, Hadith 3959 / 3039",
+    "arabic_matn": "أَقَامَ رَسُولُ اللَّهِ ﷺ عَلَى الْجَبَلِ خَمْسِينَ رَامِيًا وَأَمَّرَ عَلَيْهِمْ عَبْدَ اللَّهِ بْنَ جُبَيْرٍ",
+    "translation": "The Messenger of Allah (ﷺ) stationed fifty archers on the hill under the command of Abdullah ibn Jubayr, ordering them not to abandon their post regardless of victory or defeat.",
+    "chicago_citation": "Al-Bukhari, Muhammad ibn Isma'il. Sahih al-Bukhari, Kitab al-Maghazi, Hadith 3039.",
+    "bibtex": "@book{bukhari_3039, author={Al-Bukhari, Muhammad ibn Isma'il}, title={Sahih al-Bukhari}, note={Kitab al-Maghazi, Hadith 3039}}"
+  },
+  {
+    "id": "src_bukhari_2731",
+    "grading_tier": "SAHIH_HADITH",
+    "work_title": "Sahih al-Bukhari",
+    "author": "Imam Muhammad ibn Isma'il al-Bukhari (d. 256 AH)",
+    "reference": "Kitab al-Shurut (Conditions), Hadith 2731–2732",
+    "arabic_matn": "هَذَا مَا قَاضَى عَلَيْهِ مُحَمَّدُ بْنُ عَبْدِ اللَّهِ",
+    "translation": "This is what Muhammad ibn Abdullah has agreed upon [the full diplomatic transcript of the Treaty of Hudaybiyyah narrated by Al-Miswar ibn Makhramah and Marwan].",
+    "chicago_citation": "Al-Bukhari, Muhammad ibn Isma'il. Sahih al-Bukhari, Kitab al-Shurut, Hadith 2731–2732.",
+    "bibtex": "@book{bukhari_2731, author={Al-Bukhari, Muhammad ibn Isma'il}, title={Sahih al-Bukhari}, note={Kitab al-Shurut, Hadith 2731-2732}}"
+  },
+  {
+    "id": "src_bukhari_4986",
+    "grading_tier": "SAHIH_HADITH",
+    "work_title": "Sahih al-Bukhari",
+    "author": "Imam Muhammad ibn Isma'il al-Bukhari (d. 256 AH)",
+    "reference": "Kitab Fada'il al-Qur'an, Hadith 4986",
+    "arabic_matn": "إِنَّ الْقَتْلَ قَدِ اسْتَحَرَّ يَوْمَ الْيَمَامَةِ بِقُرَّاءِ الْقُرْآنِ",
+    "translation": "Casualties have been heavy among the reciters of the Qur'an on the Day of Al-Yamamah; I fear that much of the Qur'an may be lost unless you order its compilation.",
+    "chicago_citation": "Al-Bukhari, Muhammad ibn Isma'il. Sahih al-Bukhari, Kitab Fada'il al-Qur'an, Hadith 4986.",
+    "bibtex": "@book{bukhari_4986, author={Al-Bukhari, Muhammad ibn Isma'il}, title={Sahih al-Bukhari}, note={Kitab Fada'il al-Qur'an, Hadith 4986}}"
+  },
+  {
+    "id": "src_bukhari_4262",
+    "grading_tier": "SAHIH_HADITH",
+    "work_title": "Sahih al-Bukhari",
+    "author": "Imam Muhammad ibn Isma'il al-Bukhari (d. 256 AH)",
+    "reference": "Kitab al-Maghazi (Battle of Mu'tah), Hadith 4262",
+    "arabic_matn": "أَخَذَ الرَّايَةَ زَيْدٌ فَأُصِيبَ، ثُمَّ أَخَذَ جَعْفَرٌ فَأُصِيبَ، ثُمَّ أَخَذَ ابْنُ رَوَاحَةَ فَأُصِيبَ، حَتَّى أَخَذَ الرَّايَةَ سَيْفٌ مِنْ سُيُوفِ اللَّهِ",
+    "translation": "Zayd took the banner and was martyred; then Ja'far took it and was martyred; then Ibn Rawahah took it and was martyred; until a Sword among the Swords of Allah took the banner.",
+    "chicago_citation": "Al-Bukhari, Muhammad ibn Isma'il. Sahih al-Bukhari, Kitab al-Maghazi, Hadith 4262.",
+    "bibtex": "@book{bukhari_4262, author={Al-Bukhari, Muhammad ibn Isma'il}, title={Sahih al-Bukhari}, note={Kitab al-Maghazi, Hadith 4262}}"
+  },
+  {
+    "id": "src_ibn_hisham_sahifah",
+    "grading_tier": "SIYAR_TARIKH",
+    "work_title": "Al-Sirah al-Nabawiyyah",
+    "author": "Ibn Hisham (d. 218 AH) via Ibn Ishaq (d. 151 AH)",
+    "reference": "Vol. 1, pp. 501–504 (Sahifat al-Madinah)",
+    "arabic_matn": "هَذَا كِتَابٌ مِنْ مُحَمَّدٍ النَّبِيِّ بَيْنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ مِنْ قُرَيْشٍ وَيَثْرِبَ وَمَنْ تَبِعَهُمْ فَلَحِقَ بِهِمْ... إِنَّهُمْ أُمَّةٌ وَاحِدَةٌ مِنْ دُونِ النَّاسِ",
+    "translation": "This is a written charter from Muhammad the Prophet between the believers and Muslims of Quraysh and Yathrib and those who follow and join them... they constitute one single community (Ummah Wahidah).",
+    "chicago_citation": "Ibn Hisham, Abd al-Malik. Al-Sirah al-Nabawiyyah, ed. Mustafa al-Saqqa et al. (Cairo: Mustafa al-Babi al-Halabi, 1955), 1:501–504.",
+    "bibtex": "@book{ibnhisham_sahifah, author={Ibn Hisham, Abd al-Malik}, title={Al-Sirah al-Nabawiyyah}, volume={1}, pages={501--504}}"
+  },
+  {
+    "id": "src_tabari_yarmouk",
+    "grading_tier": "SIYAR_TARIKH",
+    "work_title": "Tarikh al-Rusul wal-Muluk",
+    "author": "Abu Ja'far Muhammad ibn Jarir al-Tabari (d. 310 AH)",
+    "reference": "Year 13–15 AH (Opening of Al-Sham, Yarmouk & Pact of Umar)",
+    "arabic_matn": "هَذَا مَا أَعْطَى عَبْدُ اللَّهِ عُمَرُ أَمِيرُ الْمُؤْمِنِينَ أَهْلَ إِيلِيَاءَ مِنَ الْأَمَانِ",
+    "translation": "This is the assurance of safety (Aman) which the servant of Allah, Umar, Commander of the Faithful, has granted to the people of Iliya (Jerusalem).",
+    "chicago_citation": "Al-Tabari, Muhammad ibn Jarir. Tarikh al-Rusul wal-Muluk, Year 15 AH (Pact of Iliya).",
+    "bibtex": "@book{tabari_iliya, author={Al-Tabari, Muhammad ibn Jarir}, title={Tarikh al-Rusul wal-Muluk}, note={Year 15 AH, Pact of Iliya}}"
+  },
+  {
+    "id": "src_q_96_1",
+    "grading_tier": "QURAN",
+    "work_title": "Al-Qur'an al-Karim",
+    "author": "Divine Revelation",
+    "reference": "Surah Al-Alaq 96:1–5",
+    "arabic_matn": "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ ۝ خَلَقَ الْإِنسَانَ مِنْ عَلَقٍ",
+    "translation": "Read in the name of your Lord who created — created man from a clinging substance.",
+    "chicago_citation": "The Qur'an, Surah Al-Alaq 96:1–5.",
+    "bibtex": "@book{quran_96_1, title={Al-Qur'an al-Karim}, note={Surah Al-Alaq 96:1-5}}"
+  },
+  {
+    "id": "src_q_9_40",
+    "grading_tier": "QURAN",
+    "work_title": "Al-Qur'an al-Karim",
+    "author": "Divine Revelation",
+    "reference": "Surah Al-Tawbah 9:40",
+    "arabic_matn": "إِذْ هُمَا فِي الْغَارِ إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا",
+    "translation": "When they were in the cave and he said to his companion, 'Do not grieve; indeed Allah is with us.'",
+    "chicago_citation": "The Qur'an, Surah Al-Tawbah 9:40.",
+    "bibtex": "@book{quran_9_40, title={Al-Qur'an al-Karim}, note={Surah Al-Tawbah 9:40}}"
+  },
+  {
+    "id": "src_q_5_3",
+    "grading_tier": "QURAN",
+    "work_title": "Al-Qur'an al-Karim",
+    "author": "Divine Revelation",
+    "reference": "Surah Al-Ma'idah 5:3",
+    "arabic_matn": "الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِي",
+    "translation": "This day I have perfected for you your religion and completed My favor upon you.",
+    "chicago_citation": "The Qur'an, Surah Al-Ma'idah 5:3.",
+    "bibtex": "@book{quran_5_3, title={Al-Qur'an al-Karim}, note={Surah Al-Ma'idah 5:3}}"
+  },
+  {
+    "id": "src_bukhari_3",
+    "grading_tier": "SAHIH_HADITH",
+    "work_title": "Sahih al-Bukhari",
+    "author": "Imam Muhammad ibn Isma'il al-Bukhari (d. 256 AH)",
+    "reference": "Kitab Bad' al-Wahy (Beginning of Revelation), Hadith 3",
+    "arabic_matn": "كَلَّا وَاللَّهِ مَا يُخْزِيكَ اللَّهُ أَبَدًا، إِنَّكَ لَتَصِلُ الرَّحِمَ، وَتَحْمِلُ الْكَلَّ",
+    "translation": "Never! By Allah, Allah will never disgrace you. You uphold the ties of kinship, bear the burden of the weak, and assist those afflicted by calamity [Khadijah's affirmation].",
+    "chicago_citation": "Al-Bukhari, Muhammad ibn Isma'il. Sahih al-Bukhari, Kitab Bad' al-Wahy, Hadith 3.",
+    "bibtex": "@book{bukhari_3, author={Al-Bukhari, Muhammad ibn Isma'il}, title={Sahih al-Bukhari}, note={Kitab Bad' al-Wahy, Hadith 3}}"
+  },
+  {
+    "id": "src_muslim_1218",
+    "grading_tier": "SAHIH_HADITH",
+    "work_title": "Sahih Muslim",
+    "author": "Imam Muslim ibn al-Hajjaj (d. 261 AH)",
+    "reference": "Kitab al-Hajj, Hadith 1218 (Farewell Sermon)",
+    "arabic_matn": "فَإِنَّ دِمَاءَكُمْ وَأَمْوَالَكُمْ حَرَامٌ عَلَيْكُمْ كَحُرْمَةِ يَوْمِكُمْ هَذَا فِي شَهْرِكُمْ هَذَا فِي بَلَدِكُمْ هَذَا",
+    "translation": "Indeed, your lives and your property are inviolable among you, like the sanctity of this day of yours, in this month of yours, in this land of yours.",
+    "chicago_citation": "Muslim ibn al-Hajjaj. Sahih Muslim, Kitab al-Hajj, Hadith 1218.",
+    "bibtex": "@book{muslim_1218, author={Muslim ibn al-Hajjaj}, title={Sahih Muslim}, note={Kitab al-Hajj, Hadith 1218}}"
+  },
+  {
+    "id": "src_ibn_khaldun_muqaddimah",
+    "grading_tier": "SIYAR_TARIKH",
+    "work_title": "Al-Muqaddimah",
+    "author": "Abd al-Rahman ibn Khaldun (d. 808 AH / 1406 CE)",
+    "reference": "Book I (Science of Human Civilization & Historical Criticism)",
+    "arabic_matn": "فَنُّ التَّارِيخِ... فِي بَاطِنِهِ نَظَرٌ وَتَحْقِيقٌ وَتَعْلِيلٌ لِلْكَائِنَاتِ وَمَبَادِئِهَا دَقِيقٌ",
+    "translation": "The inner meaning of history involves speculation, rigorous verification (Tahqiq), and subtle explanation of the causes and origins of existing things.",
+    "chicago_citation": "Ibn Khaldun, Abd al-Rahman. Al-Muqaddimah, Book I.",
+    "bibtex": "@book{ibnkhaldun_muqaddimah, author={Ibn Khaldun, Abd al-Rahman}, title={Al-Muqaddimah}, note={Book I}}"
+  }
+]

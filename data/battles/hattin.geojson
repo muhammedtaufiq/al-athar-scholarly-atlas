@@ -1,0 +1,73 @@
+{
+  "id": "hattin",
+  "name": "Battle of Hattin (583 AH / 1187 CE)",
+  "center": [
+    32.8017,
+    35.4606
+  ],
+  "zoom": 12,
+  "summary": "Salahuddin lured the Crusader army across arid summer terrain, cut off access to Lake Tiberias, and encircled their exhausted columns at the Horns of Hattin.",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "Horns of Hattin (Final Encirclement)",
+        "side": "terrain",
+        "phase": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.4606,
+          32.8017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "Salahuddin's Water-Denial Pincer (Cutting off Tiberias)",
+        "side": "muslim",
+        "phase": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            35.51,
+            32.79
+          ],
+          [
+            35.485,
+            32.81
+          ],
+          [
+            35.458,
+            32.804
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "Crusader March from Saffuriyyah (Dehydrated)",
+        "side": "opposing",
+        "phase": 1
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            35.38,
+            32.75
+          ],
+          [
+            35.455,
+            32.798
+          ]
+        ]
+      }
+    }
+  ]
+}

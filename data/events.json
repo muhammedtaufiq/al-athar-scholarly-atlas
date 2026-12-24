@@ -1,0 +1,592 @@
+[
+  {
+    "id": "evt_birth",
+    "title": "Birth of the Prophet Muhammad (ﷺ) — Year of the Elephant",
+    "hijri_date": "53 BH (Rabi' al-Awwal)",
+    "gregorian_year": 570,
+    "date_variance": "570–571 CE",
+    "era": "Makkan Origins",
+    "location_id": "loc_makkah",
+    "summary": "Born in Banu Hashim, Makkah, shortly after Abraha's Abyssinian expedition against the Ka'bah failed (Surah Al-Fil).",
+    "participants": [
+      {
+        "figure_id": "fig_muhammad",
+        "role": "Subject of Event"
+      }
+    ],
+    "source_ids": [
+      "src_ibn_hisham_sahifah"
+    ],
+    "ikhtilaf_notes": [
+      {
+        "topic": "Exact Day of Birth in Rabi' al-Awwal",
+        "positions": [
+          {
+            "school": "Ibn Ishaq & Majority Historical Tradition",
+            "view": "12th of Rabi' al-Awwal (Monday)."
+          },
+          {
+            "school": "Ibn Abd al-Barr & Astronomical Calculations (Mahmud Pasha al-Falaki)",
+            "view": "8th or 9th of Rabi' al-Awwal (April 571 CE), aligning with Monday's lunar calendar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_hijrah_constitution",
+    "title": "Al-Hijrah & The Constitution of Madinah (Sahifat al-Madinah)",
+    "hijri_date": "1 AH (Rabi' al-Awwal)",
+    "gregorian_year": 622,
+    "date_variance": "September 622 CE",
+    "era": "Madinan Statecraft",
+    "location_id": "loc_madinah",
+    "summary": "Strategic relocation from Makkah to Yathrib, establishing a pluralistic constitutional charter uniting Muhajirun, Ansar, and allied tribes under mutual defense and rule of law.",
+    "participants": [
+      {
+        "figure_id": "fig_muhammad",
+        "role": "Head of State & Lawgiver"
+      },
+      {
+        "figure_id": "fig_abu_bakr",
+        "role": "Hijrah Companion"
+      },
+      {
+        "figure_id": "fig_ali",
+        "role": "Custodian of Makkan Trusts"
+      },
+      {
+        "figure_id": "fig_umar",
+        "role": "Senior Muhajir"
+      },
+      {
+        "figure_id": "fig_uthman",
+        "role": "Senior Muhajir & Public Benefactor"
+      }
+    ],
+    "source_ids": [
+      "src_ibn_hisham_sahifah"
+    ],
+    "ikhtilaf_notes": [
+      {
+        "topic": "Single Document vs. Composite Charter",
+        "positions": [
+          {
+            "school": "Ibn Ishaq / Classical Reading",
+            "view": "Drafted as a unified constitutional charter in Year 1 AH shortly after arrival."
+          },
+          {
+            "school": "R.B. Serjeant & Some Modern Analysts",
+            "view": "A compilation of closely timed sequential pacts codified between 1 AH and 2 AH."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_badr",
+    "title": "Battle of Badr (Yawm al-Furqan)",
+    "hijri_date": "17 Ramadan 2 AH",
+    "gregorian_year": 624,
+    "date_variance": "March 624 CE",
+    "era": "Madinan Statecraft",
+    "location_id": "loc_badr",
+    "summary": "313 Muslims faced ~1,000 Qurayshi troops. Al-Hubab ibn al-Mundhir's tactical advice secured the water wells, and disciplined linear ranks shattered Quraysh's military hegemony.",
+    "participants": [
+      {
+        "figure_id": "fig_muhammad",
+        "role": "Supreme Commander"
+      },
+      {
+        "figure_id": "fig_abu_bakr",
+        "role": "Command Post Counselor"
+      },
+      {
+        "figure_id": "fig_umar",
+        "role": "Senior Counselor"
+      },
+      {
+        "figure_id": "fig_ali",
+        "role": "Opening Duel Champion & Standard-Bearer"
+      },
+      {
+        "figure_id": "fig_abu_ubaydah",
+        "role": "Infantry Veteran"
+      }
+    ],
+    "source_ids": [
+      "src_q_8_42"
+    ],
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "evt_uhud",
+    "title": "Battle of Uhud",
+    "hijri_date": "Shawwal 3 AH",
+    "gregorian_year": 625,
+    "date_variance": "March 625 CE",
+    "era": "Madinan Statecraft",
+    "location_id": "loc_uhud",
+    "summary": "Initial Muslim tactical dominance reversed when archers abandoned Jabal al-Rumat, allowing Khalid ibn al-Walid's cavalry to execute a rear encirclement.",
+    "participants": [
+      {
+        "figure_id": "fig_muhammad",
+        "role": "Supreme Commander"
+      },
+      {
+        "figure_id": "fig_sad",
+        "role": "Master Archer"
+      },
+      {
+        "figure_id": "fig_khalid",
+        "role": "Opposing Quraysh Cavalry Commander"
+      },
+      {
+        "figure_id": "fig_ali",
+        "role": "Frontline Defender"
+      },
+      {
+        "figure_id": "fig_abu_ubaydah",
+        "role": "Frontline Defender"
+      }
+    ],
+    "source_ids": [
+      "src_bukhari_3959"
+    ],
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "evt_khandaq",
+    "title": "Battle of the Trench (Al-Ahzab)",
+    "hijri_date": "Shawwal 5 AH",
+    "gregorian_year": 627,
+    "date_variance": "April 627 CE",
+    "era": "Madinan Statecraft",
+    "location_id": "loc_khandaq",
+    "summary": "A 10,000-strong tribal confederacy besieged Madinah. Salman al-Farisi's trench neutralized cavalry superiority while Nu'aym ibn Mas'ud's intelligence diplomacy fractured the coalition.",
+    "participants": [
+      {
+        "figure_id": "fig_muhammad",
+        "role": "Supreme Commander"
+      },
+      {
+        "figure_id": "fig_salman",
+        "role": "Chief Fortification Strategist"
+      },
+      {
+        "figure_id": "fig_ali",
+        "role": "Defeated Amr ibn Abd Wadd at the trench breach"
+      }
+    ],
+    "source_ids": [
+      "src_ibn_hisham_sahifah"
+    ],
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "evt_hudaybiyyah",
+    "title": "Treaty of Al-Hudaybiyyah",
+    "hijri_date": "Dhul-Qa'dah 6 AH",
+    "gregorian_year": 628,
+    "date_variance": "March 628 CE",
+    "era": "Diplomatic Breakthrough",
+    "location_id": "loc_hudaybiyyah",
+    "summary": "A 10-year non-aggression pact granting Quraysh formal recognition of Madinah as a peer sovereign state, unlocking peaceful da'wah across Arabia and neutralizing the northern front.",
+    "participants": [
+      {
+        "figure_id": "fig_muhammad",
+        "role": "Chief Negotiator"
+      },
+      {
+        "figure_id": "fig_uthman",
+        "role": "Envoy to Makkah"
+      },
+      {
+        "figure_id": "fig_ali",
+        "role": "Treaty Scribe"
+      },
+      {
+        "figure_id": "fig_umar",
+        "role": "Senior Witness"
+      }
+    ],
+    "source_ids": [
+      "src_q_48_1",
+      "src_bukhari_2731"
+    ],
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "evt_mutah",
+    "title": "Battle of Mu'tah",
+    "hijri_date": "Jumada al-Ula 8 AH",
+    "gregorian_year": 629,
+    "date_variance": "September 629 CE",
+    "era": "Diplomatic Breakthrough",
+    "location_id": "loc_mutah",
+    "summary": "3,000 Muslim troops engaged a vastly larger Byzantine-Ghassanid coalition. Following the pre-designated succession of three martyred commanders, Khalid ibn al-Walid rotated wings to simulate reinforcements and extracted the army intact.",
+    "participants": [
+      {
+        "figure_id": "fig_khalid",
+        "role": "Emergency Field Commander"
+      }
+    ],
+    "source_ids": [
+      "src_bukhari_4262"
+    ],
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "evt_yamamah_mushaf",
+    "title": "Battle of Al-Yamamah & Compilation of the Qur'an",
+    "hijri_date": "11–12 AH",
+    "gregorian_year": 632,
+    "date_variance": "Dec 632 – 633 CE",
+    "era": "Rashidun Caliphate",
+    "location_id": "loc_yamamah",
+    "summary": "Stabilization of Arabia under Caliph Abu Bakr. Recognizing the loss of Huffaz, Umar advised Abu Bakr to commission Zayd ibn Thabit to assemble the first unified Mushaf with strict two-witness verification.",
+    "participants": [
+      {
+        "figure_id": "fig_abu_bakr",
+        "role": "1st Caliph & Commissioner"
+      },
+      {
+        "figure_id": "fig_umar",
+        "role": "Proposer of Compilation"
+      },
+      {
+        "figure_id": "fig_khalid",
+        "role": "Field Commander at Yamamah"
+      },
+      {
+        "figure_id": "fig_zayd_thabit",
+        "role": "Chair of Qur'an Compilation"
+      }
+    ],
+    "source_ids": [
+      "src_bukhari_4986"
+    ],
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "evt_yarmouk",
+    "title": "Battle of Al-Yarmouk",
+    "hijri_date": "Rajab 15 AH",
+    "gregorian_year": 636,
+    "date_variance": "August 636 CE",
+    "era": "Rashidun Caliphate",
+    "location_id": "loc_yarmouk",
+    "summary": "Decisive six-day battle on the Yarmouk plateau ending Byzantine rule in Syria. Demonstrates unified theater command under Abu Ubaydah and tactical cavalry encirclement by Khalid ibn al-Walid.",
+    "participants": [
+      {
+        "figure_id": "fig_abu_ubaydah",
+        "role": "Supreme Theater Commander"
+      },
+      {
+        "figure_id": "fig_khalid",
+        "role": "Tactical Field Commander"
+      },
+      {
+        "figure_id": "fig_amr",
+        "role": "Right/Southern Division Commander"
+      }
+    ],
+    "source_ids": [
+      "src_tabari_yarmouk"
+    ],
+    "ikhtilaf_notes": [
+      {
+        "topic": "Exact Year of Al-Yarmouk",
+        "positions": [
+          {
+            "school": "Al-Baladhuri, Ibn Kathir & Modern Consensus",
+            "view": "Rajab 15 AH (August 636 CE)."
+          },
+          {
+            "school": "Sayf ibn Umar (recorded in Al-Tabari)",
+            "view": "Places the battle earlier in 13 AH (634 CE) before the fall of Damascus."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evt_qadisiyyah",
+    "title": "Battle of Al-Qadisiyyah",
+    "hijri_date": "15 AH",
+    "gregorian_year": 636,
+    "date_variance": "November 636 CE",
+    "era": "Rashidun Caliphate",
+    "location_id": "loc_qadisiyyah",
+    "summary": "Sa'd ibn Abi Waqqas defeated the Sassanian imperial army under Rustam, neutralizing war-elephant formations and opening Iraq.",
+    "participants": [
+      {
+        "figure_id": "fig_sad",
+        "role": "Supreme Commander"
+      },
+      {
+        "figure_id": "fig_umar",
+        "role": "Caliph & Strategic Director in Madinah"
+      }
+    ],
+    "source_ids": [
+      "src_tabari_yarmouk"
+    ],
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "evt_pact_umar",
+    "title": "Pact of Umar & Peaceful Opening of Al-Quds",
+    "hijri_date": "16 AH",
+    "gregorian_year": 637,
+    "date_variance": "637–638 CE",
+    "era": "Rashidun Caliphate",
+    "location_id": "loc_quds",
+    "summary": "Caliph Umar ibn al-Khattab traveled personally to Jerusalem, signing Al-Uhda al-Umariyyah guaranteeing freedom of worship and security of churches, and declined to pray inside the Church of the Holy Sepulchre lest future generations convert it.",
+    "participants": [
+      {
+        "figure_id": "fig_umar",
+        "role": "2nd Caliph & Signatory"
+      },
+      {
+        "figure_id": "fig_abu_ubaydah",
+        "role": "Witness & Commander"
+      },
+      {
+        "figure_id": "fig_khalid",
+        "role": "Witness"
+      },
+      {
+        "figure_id": "fig_amr",
+        "role": "Witness"
+      }
+    ],
+    "source_ids": [
+      "src_tabari_yarmouk"
+    ],
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "evt_hattin_quds",
+    "title": "Battle of Hattin & Liberation of Al-Quds",
+    "hijri_date": "583 AH",
+    "gregorian_year": 1187,
+    "date_variance": "July–October 1187 CE",
+    "era": "Classical Continuity",
+    "location_id": "loc_hattin",
+    "summary": "Salahuddin al-Ayyubi leveraged water control and summer terrain at Hattin, followed by the bloodless capitulation of Jerusalem in Rajab 583 AH.",
+    "participants": [
+      {
+        "figure_id": "fig_salahuddin",
+        "role": "Ayyubid Sultan & Commander"
+      }
+    ],
+    "source_ids": [
+      "src_tabari_yarmouk"
+    ],
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "evt_first_revelation",
+    "title": "First Revelation at Cave of Hira (Iqra')",
+    "hijri_date": "13 BH (Ramadan)",
+    "gregorian_year": 610,
+    "date_variance": "August 610 CE",
+    "era": "Makkan Origins",
+    "location_id": "loc_hira",
+    "summary": "Angel Jibril delivered Surah Al-Alaq (96:1–5) to Muhammad (ﷺ), inaugurating 23 years of revelation. Khadijah bint Khuwaylid immediately affirmed his mission.",
+    "participants": [
+      {
+        "figure_id": "fig_muhammad",
+        "role": "Recipient of Revelation"
+      },
+      {
+        "figure_id": "fig_khadijah",
+        "role": "First Believer & Confidante"
+      }
+    ],
+    "source_ids": [
+      "src_q_96_1",
+      "src_bukhari_3"
+    ],
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "evt_abyssinia_migration",
+    "title": "First & Second Migrations to Abyssinia (Al-Habashah)",
+    "hijri_date": "8–7 BH",
+    "gregorian_year": 615,
+    "date_variance": "615–616 CE",
+    "era": "Makkan Origins",
+    "location_id": "loc_aksum",
+    "summary": "Strategic humanitarian and diplomatic migration to Aksum under King Al-Najashi. Ja'far ibn Abi Talib refuted Quraysh's extradition envoys (Amr ibn al-As) by reciting Surah Maryam.",
+    "participants": [
+      {
+        "figure_id": "fig_jafar",
+        "role": "Spokesman before the Negus"
+      },
+      {
+        "figure_id": "fig_uthman",
+        "role": "First Hijrah Migrant"
+      },
+      {
+        "figure_id": "fig_zubayr",
+        "role": "Migrant"
+      },
+      {
+        "figure_id": "fig_amr",
+        "role": "Pre-Islamic Quraysh Envoy"
+      }
+    ],
+    "source_ids": [
+      "src_ibn_hisham_sahifah"
+    ],
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "evt_cave_thawr",
+    "title": "Refuge at Cave of Thawr (Hijrah Intelligence Operation)",
+    "hijri_date": "1 AH (Safar/Rabi' al-Awwal)",
+    "gregorian_year": 622,
+    "date_variance": "September 622 CE",
+    "era": "Madinan Statecraft",
+    "location_id": "loc_thawr",
+    "summary": "Moving south instead of north to throw off Quraysh trackers, the Prophet (ﷺ) and Abu Bakr coordinated food supply (Asma'), intelligence (Abdullah ibn Abi Bakr), and track-erasure (Amir ibn Fuhayrah).",
+    "participants": [
+      {
+        "figure_id": "fig_muhammad",
+        "role": "Leader of the Hijrah"
+      },
+      {
+        "figure_id": "fig_abu_bakr",
+        "role": "Companion in the Cave"
+      }
+    ],
+    "source_ids": [
+      "src_q_9_40"
+    ],
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "evt_farewell_pilgrimage",
+    "title": "Farewell Pilgrimage & Sermon at Arafat (Hajjat al-Wada')",
+    "hijri_date": "9 Dhul-Hijjah 10 AH",
+    "gregorian_year": 632,
+    "date_variance": "March 632 CE",
+    "era": "Completion of the Mission",
+    "location_id": "loc_arafat",
+    "summary": "Before over 100,000 companions, the Prophet (ﷺ) abolished tribal blood-feuds and usury, affirmed women's rights and racial equality, and received Surah Al-Ma'idah 5:3.",
+    "participants": [
+      {
+        "figure_id": "fig_muhammad",
+        "role": "Deliverer of the Farewell Sermon"
+      },
+      {
+        "figure_id": "fig_abu_bakr",
+        "role": "Senior Companion"
+      },
+      {
+        "figure_id": "fig_umar",
+        "role": "Senior Companion"
+      },
+      {
+        "figure_id": "fig_aishah",
+        "role": "Umm al-Mu'minin"
+      }
+    ],
+    "source_ids": [
+      "src_q_5_3",
+      "src_muslim_1218"
+    ],
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "evt_umar_ii_hadith",
+    "title": "Official Codification of Hadith under Umar ibn Abd al-Aziz",
+    "hijri_date": "99–101 AH",
+    "gregorian_year": 718,
+    "date_variance": "717–720 CE",
+    "era": "Classical Scholarship",
+    "location_id": "loc_damascus",
+    "summary": "Caliph Umar ibn Abd al-Aziz instructed scholars in Madinah (Abu Bakr ibn Hazm and Ibn Shihab al-Zuhri) to systematically record prophetic traditions lest knowledge vanish with the passing of senior Tabi'un.",
+    "participants": [
+      {
+        "figure_id": "fig_umar_ii",
+        "role": "Caliph & Commissioner"
+      }
+    ],
+    "source_ids": [
+      "src_ibn_khaldun_muqaddimah"
+    ],
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "evt_founding_baghdad",
+    "title": "Founding of Baghdad (Madinat al-Salam)",
+    "hijri_date": "145 AH",
+    "gregorian_year": 762,
+    "date_variance": "July 762 CE",
+    "era": "Classical Scholarship",
+    "location_id": "loc_baghdad",
+    "summary": "Caliph Al-Mansur engineered the Round City on the Tigris, inaugurating a five-century global hub of jurisprudence, Hadith, medicine, astronomy, and mathematics.",
+    "participants": [
+      {
+        "figure_id": "fig_mansur",
+        "role": "Founder & Caliph"
+      },
+      {
+        "figure_id": "fig_abu_hanifah",
+        "role": "Senior Jurist in Iraq"
+      }
+    ],
+    "source_ids": [
+      "src_ibn_khaldun_muqaddimah"
+    ],
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "evt_sahih_bukhari",
+    "title": "Completion of Sahih al-Bukhari & Sahih Muslim",
+    "hijri_date": "232–250 AH",
+    "gregorian_year": 846,
+    "date_variance": "846–865 CE",
+    "era": "Classical Scholarship",
+    "location_id": "loc_bukhara",
+    "summary": "Imam al-Bukhari and Imam Muslim established the pinnacle of Isnad-criticism (Ilm al-Rijal), filtering hundreds of thousands of reports into the two most authentic Hadith collections.",
+    "participants": [
+      {
+        "figure_id": "fig_bukhari",
+        "role": "Compiler of Sahih al-Bukhari"
+      },
+      {
+        "figure_id": "fig_muslim",
+        "role": "Compiler of Sahih Muslim"
+      }
+    ],
+    "source_ids": [
+      "src_bukhari_3",
+      "src_muslim_1218"
+    ],
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "evt_constantinople_1453",
+    "title": "Opening of Constantinople (Al-Qustantiniyyah)",
+    "hijri_date": "20 Jumada al-Ula 857 AH",
+    "gregorian_year": 1453,
+    "date_variance": "29 May 1453 CE",
+    "era": "Classical Continuity",
+    "location_id": "loc_constantinople",
+    "summary": "Sultan Mehmed II combined heavy artillery engineering and overland naval transport across Galata to open Constantinople, ushering in the Ottoman imperial era.",
+    "participants": [
+      {
+        "figure_id": "fig_mehmed_ii",
+        "role": "Ottoman Sultan & Commander"
+      }
+    ],
+    "source_ids": [
+      "src_ibn_khaldun_muqaddimah"
+    ],
+    "ikhtilaf_notes": []
+  }
+]

@@ -1,0 +1,75 @@
+{
+  "id": "qadisiyyah",
+  "name": "Battle of Al-Qadisiyyah (15 AH / 636 CE)",
+  "center": [
+    31.5944,
+    44.5067
+  ],
+  "zoom": 12,
+  "summary": "Sa'd ibn Abi Waqqas directed four days of combat (Days of Armaath, Aghwaath, Imaas, and Laylat al-Harir), neutralizing Sassanian war elephants via targeted archers and Qa'qa' ibn Amr's reinforcements.",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "Muslim Line & Qadisiyyah Fortress Command",
+        "side": "muslim",
+        "phase": 1
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            44.485,
+            31.61
+          ],
+          [
+            44.49,
+            31.58
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "Sassanian Imperial Line & War Elephants (Rustam)",
+        "side": "opposing",
+        "phase": 1
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            44.525,
+            31.612
+          ],
+          [
+            44.528,
+            31.582
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "Day 4 Breakthrough toward Rustam's Center",
+        "side": "muslim",
+        "phase": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            44.49,
+            31.595
+          ],
+          [
+            44.526,
+            31.596
+          ]
+        ]
+      }
+    }
+  ]
+}

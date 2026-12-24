@@ -1,0 +1,88 @@
+{
+  "id": "badr",
+  "name": "Battle of Badr (17 Ramadan 2 AH / 624 CE)",
+  "center": [
+    23.78,
+    38.7906
+  ],
+  "zoom": 13,
+  "summary": "Al-Hubab ibn al-Mundhir advised advancing to the nearest water well (Al-Udwa al-Dunya), denying Quraysh water while anchoring the Muslim line with the rising sun behind them.",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "Muslim Camp & Water Wells (Al-Udwa al-Dunya)",
+        "side": "muslim",
+        "phase": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.787,
+          23.784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "Quraysh Camp (Al-Udwa al-Quswa)",
+        "side": "opposing",
+        "phase": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.795,
+          23.773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "Phase 1–2: Disciplined Linear Rank Advance",
+        "side": "muslim",
+        "phase": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            38.787,
+            23.784
+          ],
+          [
+            38.7905,
+            23.7795
+          ],
+          [
+            38.7935,
+            23.7755
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "Quraysh Frontal Assault & Collapse",
+        "side": "opposing",
+        "phase": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            38.795,
+            23.773
+          ],
+          [
+            38.7915,
+            23.7785
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "yarmouk",
+  "name": "Battle of Al-Yarmouk (Rajab 15 AH / 636 CE)",
+  "center": [
+    32.814,
+    35.955
+  ],
+  "zoom": 12,
+  "summary": "Six-day operational masterpiece: Abu Ubaydah held theater command while Khalid ibn al-Walid deployed his Mobile Guard cavalry reserve to turn the Byzantine left flank and seal the Wadi al-Ruqqad bridge.",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "Muslim Four-Corps Line (Abu Ubaydah, Amr, Shurahbil, Yazid)",
+        "side": "muslim",
+        "phase": 1
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            35.97,
+            32.84
+          ],
+          [
+            35.968,
+            32.8
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "Byzantine Field Army (Vahan)",
+        "side": "opposing",
+        "phase": 1
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            35.945,
+            32.842
+          ],
+          [
+            35.942,
+            32.802
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "Day 6: Khalid's Mobile Guard Envelopment & Bridge Capture",
+        "side": "muslim",
+        "phase": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            35.975,
+            32.82
+          ],
+          [
+            35.95,
+            32.852
+          ],
+          [
+            35.925,
+            32.83
+          ]
+        ]
+      }
+    }
+  ]
+}

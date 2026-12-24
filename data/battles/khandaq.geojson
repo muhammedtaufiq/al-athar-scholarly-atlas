@@ -1,0 +1,73 @@
+{
+  "id": "khandaq",
+  "name": "Battle of the Trench / Al-Ahzab (5 AH / 627 CE)",
+  "center": [
+    24.4778,
+    39.5964
+  ],
+  "zoom": 13,
+  "summary": "Volcanic lava fields (Harrat) sealed Madinah's east and west. Salman al-Farisi's 5.5 km trench sealed the open northern corridor, neutralizing the 10,000-strong confederate cavalry.",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "Defensive Trench Line (Al-Khandaq)",
+        "side": "muslim",
+        "phase": 1
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            39.582,
+            24.479
+          ],
+          [
+            39.5964,
+            24.482
+          ],
+          [
+            39.612,
+            24.4785
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "Jabal Sal' (Muslim Command Post)",
+        "side": "terrain",
+        "phase": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.597,
+          24.4745
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "label": "Confederate Siege Encampment (Quraysh & Ghatafan)",
+        "side": "opposing",
+        "phase": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            39.585,
+            24.488
+          ],
+          [
+            39.608,
+            24.487
+          ]
+        ]
+      }
+    }
+  ]
+}

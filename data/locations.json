@@ -1,0 +1,1472 @@
+[
+  {
+    "id": "loc_makkah",
+    "name": "Makkah al-Mukarramah",
+    "arabic_name": "مَكَّةُ الْمُكَرَّمَة",
+    "classical_aliases": [
+      "Bakkah (بَكَّة)",
+      "Umm al-Qura (أُمُّ الْقُرَى)",
+      "Al-Balad al-Amin"
+    ],
+    "region": "Hijaz",
+    "coords": [
+      21.4225,
+      39.8262
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 3,
+    "category": "QURANIC_AND_SEERAH",
+    "quran_refs": [
+      "3:96",
+      "48:24",
+      "6:92",
+      "95:3"
+    ],
+    "summary": "Site of the Ka'bah, birthplace of the Prophet Muhammad (ﷺ), locus of the 13-year Makkan revelation, and peacefully opened in 8 AH (630 CE).",
+    "asbab_al_nuzul": "Surah Al-Balad (90), Surah Quraysh (106), and Surah Al-Fath (48:24) directly reference the sanctuary and its geopolitical immunity.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_madinah",
+    "name": "Al-Madinah al-Munawwarah",
+    "arabic_name": "الْمَدِينَةُ الْمُنَوَّرَة",
+    "classical_aliases": [
+      "Yathrib (يَثْرِب)",
+      "Taybah (طَيْبَة)",
+      "Dar al-Hijrah"
+    ],
+    "region": "Hijaz",
+    "coords": [
+      24.4672,
+      39.6112
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 5,
+    "category": "QURANIC_AND_SEERAH",
+    "quran_refs": [
+      "9:101",
+      "9:120",
+      "33:13",
+      "33:60",
+      "63:8"
+    ],
+    "summary": "Capital of the first Islamic polity founded via the Constitution of Madinah (Sahifat al-Madinah) in 1 AH (622 CE) and seat of the first three Rashidun Caliphs.",
+    "asbab_al_nuzul": "Madani surahs (Al-Baqarah, Al-Nisa, Al-Anfal, Al-Ahzab) legislate statecraft, treaties, inheritance, and communal cohesion.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_badr",
+    "name": "Badr",
+    "arabic_name": "بَدْر",
+    "classical_aliases": [
+      "Badr al-Kubra",
+      "Al-Udwa al-Dunya / al-Quswa"
+    ],
+    "region": "Hijaz",
+    "coords": [
+      23.78,
+      38.7906
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 4,
+    "category": "QURANIC_AND_SEERAH",
+    "quran_refs": [
+      "3:123",
+      "8:42"
+    ],
+    "summary": "Strategic watering station on the Makkah–Syria caravan artery; site of the decisive Battle of Badr (17 Ramadan 2 AH / 624 CE).",
+    "asbab_al_nuzul": "Surah Al-Anfal (8:1–48) was revealed immediately concerning the spoils, battlefield psychology, and tactical positioning at the two valley slopes.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_uhud",
+    "name": "Mount Uhud",
+    "arabic_name": "جَبَلُ أُحُد",
+    "classical_aliases": [
+      "Jabal al-Rumat (Archers' Hill)"
+    ],
+    "region": "Hijaz",
+    "coords": [
+      24.5019,
+      39.6122
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 3,
+    "category": "SEERAH_AND_MILITARY",
+    "quran_refs": [
+      "3:121",
+      "3:152",
+      "3:165"
+    ],
+    "summary": "Volcanic ridge north of Madinah; site of the Battle of Uhud (Shawwal 3 AH / 625 CE), illustrating terrain discipline and the flanking maneuver by Khalid ibn al-Walid.",
+    "asbab_al_nuzul": "Surah Al-Imran (3:121–175) analyzes the breach of orders on Archers' Hill and establishes principles of resilience after setback.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_khandaq",
+    "name": "Al-Khandaq (Northern Madinah Trench)",
+    "arabic_name": "الْخَنْدَق",
+    "classical_aliases": [
+      "Al-Ahzab",
+      "Jabal Sal'"
+    ],
+    "region": "Hijaz",
+    "coords": [
+      24.4778,
+      39.5964
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 3,
+    "category": "QURANIC_AND_SEERAH",
+    "quran_refs": [
+      "33:9",
+      "33:10",
+      "33:22"
+    ],
+    "summary": "Defensive trench proposed by Salman al-Farisi across the open northern corridor of Madinah during the Siege of the Confederates (5 AH / 627 CE).",
+    "asbab_al_nuzul": "Surah Al-Ahzab (33:9–25) recounts the psychological siege, tribal diplomacy, and the windstorm that broke the coalition.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_hudaybiyyah",
+    "name": "Al-Hudaybiyyah",
+    "arabic_name": "الْحُدَيْبِيَة",
+    "classical_aliases": [
+      "Al-Shumaysi"
+    ],
+    "region": "Hijaz",
+    "coords": [
+      21.4411,
+      39.6042
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 4,
+    "category": "QURANIC_AND_SEERAH",
+    "quran_refs": [
+      "48:1",
+      "48:18",
+      "48:24"
+    ],
+    "summary": "Western edge of the Makkan Haram where the Pledge of Ridwan (Bay'at al-Ridwan) and the 10-year Treaty of Hudaybiyyah were concluded (6 AH / 628 CE).",
+    "asbab_al_nuzul": "Surah Al-Fath (48) was revealed on the return journey, designating the diplomatic truce as 'Fathan Mubina' (a manifest victory).",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_khaybar",
+    "name": "Khaybar",
+    "arabic_name": "خَيْبَر",
+    "classical_aliases": [
+      "Hisn al-Qamus",
+      "Al-Natat"
+    ],
+    "region": "Hijaz",
+    "coords": [
+      25.6986,
+      39.2925
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 8,
+    "category": "SEERAH_AND_MILITARY",
+    "quran_refs": [
+      "48:18",
+      "48:20"
+    ],
+    "summary": "Fortified basalt oasis north of Madinah; neutralized in 7 AH (628 CE) through sequential siege warfare and agricultural sharecropping accords (Muzara'ah).",
+    "asbab_al_nuzul": "Exegesis links Surah Al-Fath (48:18–20) ('an imminent conquest and abundant gains') directly to Khaybar.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_mutah",
+    "name": "Mu'tah",
+    "arabic_name": "مُؤْتَة",
+    "classical_aliases": [
+      "Balqa Frontier"
+    ],
+    "region": "Al-Sham",
+    "coords": [
+      31.0933,
+      35.7011
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 6,
+    "category": "SEERAH_AND_MILITARY",
+    "quran_refs": [],
+    "summary": "First major military engagement between the Madinan state and Byzantine-allied Ghassanid forces (8 AH / 629 CE). Khalid ibn al-Walid executed a tactical withdrawal after the martyrdom of Zayd, Ja'far, and Ibn Rawahah.",
+    "asbab_al_nuzul": "No direct verse; extensively documented in Sahih al-Bukhari (Kitab al-Maghazi).",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_hunayn",
+    "name": "Valley of Hunayn",
+    "arabic_name": "حُنَيْن",
+    "classical_aliases": [
+      "Wadi Hunayn",
+      "Awtas"
+    ],
+    "region": "Hijaz",
+    "coords": [
+      21.4667,
+      40.0667
+    ],
+    "certainty_level": "REGIONAL",
+    "certainty_radius_km": 18,
+    "category": "QURANIC_AND_SEERAH",
+    "quran_refs": [
+      "9:25",
+      "9:26"
+    ],
+    "summary": "Narrow defile between Makkah and Ta'if where the Hawazin and Thaqif ambushed the Muslim vanguard in Shawwal 8 AH (630 CE) before the Prophet (ﷺ) rallied the ranks.",
+    "asbab_al_nuzul": "Surah Al-Tawbah (9:25–26) explicitly names Hunayn, warning against overconfidence in numerical superiority.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_taif",
+    "name": "Al-Ta'if",
+    "arabic_name": "الطَّائِف",
+    "classical_aliases": [
+      "Wajj"
+    ],
+    "region": "Hijaz",
+    "coords": [
+      21.2703,
+      40.4158
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 6,
+    "category": "QURANIC_AND_SEERAH",
+    "quran_refs": [
+      "43:31"
+    ],
+    "summary": "Highland walled city of Banu Thaqif; site of the Prophet's (ﷺ) painful 619 CE mission and the 8 AH siege, after which Thaqif voluntarily embraced Islam in 9 AH.",
+    "asbab_al_nuzul": "Surah Al-Zukhruf (43:31) references 'the two great cities' (al-Qaryatayn), unanimously identified in tafsir as Makkah and Al-Ta'if.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_tabuk",
+    "name": "Tabuk",
+    "arabic_name": "تَبُوك",
+    "classical_aliases": [
+      "Jaysh al-Usrah (Expedition of Hardship)"
+    ],
+    "region": "Northern Hijaz",
+    "coords": [
+      28.3835,
+      36.5662
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 8,
+    "category": "QURANIC_AND_SEERAH",
+    "quran_refs": [
+      "9:38",
+      "9:42",
+      "9:117",
+      "9:118"
+    ],
+    "summary": "Northern strategic projection in Rajab 9 AH (630 CE) that secured frontier treaties with Aylah, Jarba, and Dumat al-Jandal without bloodshed.",
+    "asbab_al_nuzul": "Surah Al-Tawbah (9:38–118) addresses mobilization logistics, hypocrisy, and the sincere repentance of the three companions left behind.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_quds",
+    "name": "Al-Quds (Jerusalem)",
+    "arabic_name": "الْقُدْس / بَيْتُ الْمَقْدِس",
+    "classical_aliases": [
+      "Iliya (إِيلِيَاء)",
+      "Al-Masjid al-Aqsa",
+      "Bayt al-Maqdis"
+    ],
+    "region": "Al-Sham",
+    "coords": [
+      31.7767,
+      35.2345
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 4,
+    "category": "QURANIC_AND_SEERAH",
+    "quran_refs": [
+      "17:1",
+      "21:71",
+      "5:21"
+    ],
+    "summary": "First Qiblah, destination of Al-Isra' wal-Mi'raj, peacefully received by Caliph Umar ibn al-Khattab via the Pact of Umar (16 AH / 637 CE), and reclaimed by Salahuddin (583 AH / 1187 CE).",
+    "asbab_al_nuzul": "Surah Al-Isra' (17:1) establishes the spiritual bond between Al-Masjid al-Haram and Al-Masjid al-Aqsa.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_aksum",
+    "name": "Aksum (Abyssinia / Al-Habashah)",
+    "arabic_name": "الْحَبَشَة / أَكْسُوم",
+    "classical_aliases": [
+      "Kingdom of the Negus (Al-Najashi)"
+    ],
+    "region": "Horn of Africa",
+    "coords": [
+      14.1211,
+      38.7234
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 15,
+    "category": "SEERAH_AND_DIPLOMACY",
+    "quran_refs": [
+      "5:82",
+      "5:83"
+    ],
+    "summary": "Sanctuary for the First and Second Migrations (615 CE) under King Ashama ibn Abjar (Al-Najashi), where Ja'far ibn Abi Talib delivered his landmark speech quoting Surah Maryam.",
+    "asbab_al_nuzul": "Classical commentators associate Surah Al-Ma'idah (5:82–83) with the Najashi and the Abyssinian delegation.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_hijr",
+    "name": "Al-Hijr (Mada'in Salih / Hegra)",
+    "arabic_name": "الْحِجْر",
+    "classical_aliases": [
+      "Diyar Thamud",
+      "Hegra"
+    ],
+    "region": "Northern Hijaz",
+    "coords": [
+      26.7917,
+      37.9536
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 10,
+    "category": "QURANIC_PROPHETIC",
+    "quran_refs": [
+      "15:80",
+      "15:82",
+      "7:73",
+      "26:141"
+    ],
+    "summary": "Rock-hewn dwellings associated with the people of Thamud and Prophet Salih (AS). The Prophet (ﷺ) passed near here en route to Tabuk and instructed swift passage with humility (Sahih al-Bukhari 4419).",
+    "asbab_al_nuzul": "Surah Al-Hijr (15:80–84) cites the rock-carved mountains as a historical warning against arrogance.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_madyan",
+    "name": "Madyan (Midian / Al-Bad')",
+    "arabic_name": "مَدْيَن",
+    "classical_aliases": [
+      "Magha'ir Shu'ayb",
+      "Ashab al-Aykah"
+    ],
+    "region": "Northwestern Arabia",
+    "coords": [
+      28.4969,
+      35.0042
+    ],
+    "certainty_level": "REGIONAL",
+    "certainty_radius_km": 45,
+    "category": "QURANIC_PROPHETIC",
+    "quran_refs": [
+      "7:85",
+      "11:84",
+      "28:22",
+      "28:23"
+    ],
+    "summary": "Commercial oasis region of Prophet Shu'ayb (AS) and refuge of Prophet Musa (AS) after departing Egypt.",
+    "asbab_al_nuzul": "Surah Al-A'raf (7:85) and Al-Qasas (28:22–28) highlight economic ethics and Musa's decade of sanctuary.",
+    "ikhtilaf_notes": [
+      {
+        "topic": "Exact extent of Madyan",
+        "positions": [
+          {
+            "school": "Yaqut al-Hamawi & Classical Geographers",
+            "view": "Centered around Al-Bad' east of the Gulf of Aqaba on the caravan road to Syria."
+          },
+          {
+            "school": "Modern Historical Geography",
+            "view": "A broader tribal confederation spanning northwest Hijaz and southern Transjordan."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "loc_sinai",
+    "name": "Tur Sinin (Mount Sinai)",
+    "arabic_name": "طُورِ سِينِين / الْوَادِ الْمُقَدَّسِ طُوًى",
+    "classical_aliases": [
+      "Jabal Musa",
+      "Al-Wadi al-Muqaddas Tuwa"
+    ],
+    "region": "Sinai / NW Arabia",
+    "coords": [
+      28.5392,
+      33.975
+    ],
+    "certainty_level": "CONTESTED",
+    "certainty_radius_km": 110,
+    "category": "QURANIC_PROPHETIC",
+    "quran_refs": [
+      "95:2",
+      "20:12",
+      "28:29",
+      "7:143"
+    ],
+    "summary": "Sacred valley and mountain where Prophet Musa (AS) received direct divine speech and the Tablets.",
+    "asbab_al_nuzul": "Sworn by in Surah Al-Tin (95:2) alongside Makkah and the fig/olive lands of Al-Sham.",
+    "ikhtilaf_notes": [
+      {
+        "topic": "Geographic identification of Mount Sinai",
+        "positions": [
+          {
+            "school": "Majority Classical & Traditional View",
+            "view": "Jabal Musa in the southern Sinai Peninsula (Egypt), continuous pilgrimage tradition since late antiquity."
+          },
+          {
+            "school": "Alternative / NW Arabian Hypothesis",
+            "view": "Some researchers propose Jabal al-Lawz in ancient Midian (NW Saudi Arabia), citing proximity to Madyan."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "loc_ahqaf",
+    "name": "Al-Ahqaf (The Winding Sand-Tracts)",
+    "arabic_name": "الْأَحْقَاف",
+    "classical_aliases": [
+      "Diyar 'Ad"
+    ],
+    "region": "Southern Arabia",
+    "coords": [
+      17.5,
+      51.5
+    ],
+    "certainty_level": "CONTESTED",
+    "certainty_radius_km": 180,
+    "category": "QURANIC_PROPHETIC",
+    "quran_refs": [
+      "46:21"
+    ],
+    "summary": "Desert sand-dune region inhabited by the ancient people of 'Ad to whom Prophet Hud (AS) was sent.",
+    "asbab_al_nuzul": "Surah Al-Ahqaf (46:21–25) warns Quraysh using the fate of 'Ad.",
+    "ikhtilaf_notes": [
+      {
+        "topic": "Exact boundaries of Al-Ahqaf",
+        "positions": [
+          {
+            "school": "Ibn Kathir & Yaqut al-Hamawi",
+            "view": "Winding sand dunes between Yemen (Hadhramaut) and Oman along the southern Rub' al-Khali."
+          },
+          {
+            "school": "Al-Tabari (secondary narration)",
+            "view": "Some early reports placed a branch of 'Ad further north toward Al-Sham, though the southern Arabian consensus predominates."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "loc_iram",
+    "name": "Iram Dhat al-Imad",
+    "arabic_name": "إِرَمَ ذَاتِ الْعِمَاد",
+    "classical_aliases": [
+      "Ubar / Shisr (proposed)",
+      "Iram of the Pillars"
+    ],
+    "region": "Southern Arabia / Contested",
+    "coords": [
+      18.255,
+      53.6486
+    ],
+    "certainty_level": "CONTESTED",
+    "certainty_radius_km": 220,
+    "category": "QURANIC_PROPHETIC",
+    "quran_refs": [
+      "89:7"
+    ],
+    "summary": "Monumental city or tribe of 'Ad cited in Surah Al-Fajr as unmatched in its era.",
+    "asbab_al_nuzul": "Surah Al-Fajr (89:6–8) contrasts civilizational grandeur with moral accountability.",
+    "ikhtilaf_notes": [
+      {
+        "topic": "Nature and location of Iram",
+        "positions": [
+          {
+            "school": "Al-Tabari & Ibn Kathir (Linguistic/Tribal)",
+            "view": "Iram is either the ancestral name of 'Ad al-Ula (tall of stature / tent-pillars) or a vanished city in Yemen/Hadhramaut; Ibn Kathir warns against Isra'iliyyat legends."
+          },
+          {
+            "school": "Modern Archaeological Proposal",
+            "view": "Shisr (Ubar) in Dhofar, Oman, on the frankincense route, though epigraphic confirmation remains debated."
+          },
+          {
+            "school": "Minority Classical Reports",
+            "view": "Some early mufassirun suggested Damascus or Alexandria, which Ibn Kathir explicitly critiques as weak."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "loc_kahf",
+    "name": "Cave of Ashab al-Kahf (Al-Raqim)",
+    "arabic_name": "كَهْفُ أَصْحَابِ الْكَهْف / الرَّقِيم",
+    "classical_aliases": [
+      "Al-Raqim (Amman)",
+      "Ephesus (Anatolia)"
+    ],
+    "region": "Al-Sham / Anatolia",
+    "coords": [
+      31.8981,
+      35.9736
+    ],
+    "certainty_level": "CONTESTED",
+    "certainty_radius_km": 160,
+    "category": "QURANIC_PROPHETIC",
+    "quran_refs": [
+      "18:9",
+      "18:17"
+    ],
+    "summary": "Sanctuary of the believing youths who fled religious persecution and were preserved by divine mercy.",
+    "asbab_al_nuzul": "Surah Al-Kahf (18:9–26) was revealed in response to the Makkan inquiry prompted by rabbis of Yathrib.",
+    "ikhtilaf_notes": [
+      {
+        "topic": "Location of the Cave",
+        "positions": [
+          {
+            "school": "Al-Raqim (Abu Alanda, near Amman, Jordan)",
+            "view": "Supported by several modern scholars and archaeological remains matching the Qur'anic solar orientation and Byzantine mosque above the cave."
+          },
+          {
+            "school": "Ephesus / Tarsus (Anatolia)",
+            "view": "Widely cited in classical tarikh (Al-Tabari, Al-Qurtubi) aligned with the Late Antique 'Seven Sleepers of Ephesus' tradition."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "loc_yamamah",
+    "name": "Al-Yamamah (Aqraba)",
+    "arabic_name": "الْيَمَامَة",
+    "classical_aliases": [
+      "Hadiqat al-Mawt",
+      "Aqraba"
+    ],
+    "region": "Najd",
+    "coords": [
+      24.15,
+      47.3
+    ],
+    "certainty_level": "REGIONAL",
+    "certainty_radius_km": 35,
+    "category": "RASHIDUN_AND_STATECRAFT",
+    "quran_refs": [],
+    "summary": "Decisive battle of the Ridda Wars (11 AH / 632 CE) under Caliph Abu Bakr and Khalid ibn al-Walid. Heavy martyrdom of Qur'an memorizers (Huffaz) catalyzed the first unified Mushaf compilation.",
+    "asbab_al_nuzul": "Catalyst for the compilation of the Qur'an into a single codex (Sahih al-Bukhari 4986).",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_damascus",
+    "name": "Damascus (Dimashq)",
+    "arabic_name": "دِمَشْق",
+    "classical_aliases": [
+      "Al-Sham Capital",
+      "Bab al-Jabiyah / Bab Sharqi"
+    ],
+    "region": "Al-Sham",
+    "coords": [
+      33.5138,
+      36.2765
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 6,
+    "category": "RASHIDUN_AND_STATECRAFT",
+    "quran_refs": [],
+    "summary": "Opened in 14 AH (635 CE) via dual negotiation (Abu Ubaydah at Bab al-Jabiyah) and entry (Khalid ibn al-Walid at Bab Sharqi), later becoming the Umayyad capital.",
+    "asbab_al_nuzul": "Classical fiqh precedent on mixed treaty/force capitulation (Sulh vs. Anwatan).",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_yarmouk",
+    "name": "Battlefield of Al-Yarmouk",
+    "arabic_name": "الْيَرْمُوك",
+    "classical_aliases": [
+      "Wadi al-Ruqqad"
+    ],
+    "region": "Al-Sham",
+    "coords": [
+      32.814,
+      35.955
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 10,
+    "category": "RASHIDUN_AND_STATECRAFT",
+    "quran_refs": [],
+    "summary": "Six-day operational masterpiece (15 AH / 636 CE) led by Khalid ibn al-Walid and Abu Ubaydah ibn al-Jarrah against the Byzantine field army, permanently securing Al-Sham.",
+    "asbab_al_nuzul": "Landmark case in military history for mobile cavalry reserves and terrain encirclement.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_qadisiyyah",
+    "name": "Al-Qadisiyyah",
+    "arabic_name": "الْقَادِسِيَّة",
+    "classical_aliases": [
+      "Gate of Iraq"
+    ],
+    "region": "Iraq / Mesopotamia",
+    "coords": [
+      31.5944,
+      44.5067
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 12,
+    "category": "RASHIDUN_AND_STATECRAFT",
+    "quran_refs": [],
+    "summary": "Four-day decisive engagement (15 AH / 636 CE) commanded by Sa'd ibn Abi Waqqas against Sassanian commander Rustam Farrokhzad, opening Mesopotamia and Ctesiphon.",
+    "asbab_al_nuzul": "Detailed extensively in Al-Tabari's Tarikh al-Rusul wal-Muluk.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_kufa",
+    "name": "Al-Kufah",
+    "arabic_name": "الْكُوفَة",
+    "classical_aliases": [
+      "Misr al-Kufah"
+    ],
+    "region": "Iraq / Mesopotamia",
+    "coords": [
+      32.0294,
+      44.4008
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 8,
+    "category": "RASHIDUN_AND_STATECRAFT",
+    "quran_refs": [],
+    "summary": "Garrison metropolis founded by Sa'd ibn Abi Waqqas (17 AH / 638 CE) under Umar's urban planning directives; later capital of Caliph Ali ibn Abi Talib and cradle of the Hanafi juristic school.",
+    "asbab_al_nuzul": "Major center of Hadith transmission and Arabic grammar (Kufan school).",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_fustat",
+    "name": "Al-Fustat (Egypt)",
+    "arabic_name": "الْفُسْطَاط",
+    "classical_aliases": [
+      "Babylon Fortress",
+      "Misr"
+    ],
+    "region": "Egypt",
+    "coords": [
+      30.0061,
+      31.2333
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 7,
+    "category": "RASHIDUN_AND_STATECRAFT",
+    "quran_refs": [
+      "12:99",
+      "43:51"
+    ],
+    "summary": "First Islamic capital of Egypt established by Amr ibn al-As in 20 AH (641 CE) with Africa's oldest mosque (Masjid Amr ibn al-As).",
+    "asbab_al_nuzul": "Egypt (Misr) is named explicitly multiple times in the Qur'an across the narratives of Yusuf and Musa (AS).",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_gibraltar",
+    "name": "Jabal Tariq (Gibraltar)",
+    "arabic_name": "جَبَلُ طَارِق",
+    "classical_aliases": [
+      "Mons Calpe"
+    ],
+    "region": "Al-Andalus / Iberia",
+    "coords": [
+      36.1408,
+      -5.3536
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 5,
+    "category": "CLASSICAL_EXPANSION",
+    "quran_refs": [],
+    "summary": "Landing point of Tariq ibn Ziyad in 92 AH (711 CE), inaugurating eight centuries of Andalusian Islamic civilization.",
+    "asbab_al_nuzul": "Demonstrates how the platform scales seamlessly beyond the Rashidun era to the full Top 100 Islamic leaders.",
+    "ikhtilaf_notes": [
+      {
+        "topic": "Burning of the ships narrative",
+        "positions": [
+          {
+            "school": "Popular Later Chronicles (Al-Idrisi / Ibn al-Kardabus)",
+            "view": "Reports Tariq burned his boats to prevent retreat."
+          },
+          {
+            "school": "Earliest Sources (Ibn Abd al-Hakam, Akhbar Majmu'ah)",
+            "view": "No mention of burning the ships; modern historians largely view the ship-burning speech as a later rhetorical embellishment."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "loc_hattin",
+    "name": "Horns of Hattin",
+    "arabic_name": "حِطِّين",
+    "classical_aliases": [
+      "Qurun Hattin"
+    ],
+    "region": "Al-Sham",
+    "coords": [
+      32.8017,
+      35.4606
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 5,
+    "category": "CLASSICAL_EXPANSION",
+    "quran_refs": [],
+    "summary": "Decisive water-denial and terrain encirclement victory by Salahuddin al-Ayyubi (583 AH / 1187 CE), leading directly to the peaceful liberation of Al-Quds.",
+    "asbab_al_nuzul": "Echoes Umar ibn al-Khattab's earlier ethical governance of Jerusalem.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_hira",
+    "name": "Cave of Hira (Jabal al-Nur)",
+    "arabic_name": "غَارُ حِرَاء / جَبَلُ النُّور",
+    "classical_aliases": [
+      "Jabal Hira"
+    ],
+    "region": "Hijaz",
+    "coords": [
+      21.4575,
+      39.8592
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 1,
+    "category": "QURANIC_AND_SEERAH",
+    "quran_refs": [
+      "96:1",
+      "96:2",
+      "96:3",
+      "96:4",
+      "96:5"
+    ],
+    "summary": "Mountain cave northeast of Makkah where the Prophet Muhammad (ﷺ) practiced tahannuth (contemplative retreat) and received the first revelation (Surah Al-Alaq 96:1–5) in Ramadan 610 CE.",
+    "asbab_al_nuzul": "Inauguration of the Qur'anic revelation through Angel Jibril (Sahih al-Bukhari 3).",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_thawr",
+    "name": "Cave of Thawr (Jabal Thawr)",
+    "arabic_name": "غَارُ ثَوْر",
+    "classical_aliases": [
+      "Al-Ghar"
+    ],
+    "region": "Hijaz",
+    "coords": [
+      21.3772,
+      39.8497
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 2,
+    "category": "QURANIC_AND_SEERAH",
+    "quran_refs": [
+      "9:40"
+    ],
+    "summary": "Southern mountain refuge where the Prophet (ﷺ) and Abu Bakr al-Siddiq concealed themselves for three nights during the Hijrah (622 CE) while Quraysh scouts searched the northern roads.",
+    "asbab_al_nuzul": "Surah Al-Tawbah (9:40) immortalizes the moment: 'When they were in the cave and he said to his companion: Do not grieve; indeed Allah is with us.'",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_quba",
+    "name": "Quba",
+    "arabic_name": "قُبَاء",
+    "classical_aliases": [
+      "Masjid Quba"
+    ],
+    "region": "Hijaz",
+    "coords": [
+      24.4393,
+      39.6173
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 2,
+    "category": "QURANIC_AND_SEERAH",
+    "quran_refs": [
+      "9:108"
+    ],
+    "summary": "Southern oasis of Madinah where the Prophet (ﷺ) established the first mosque in Islamic history upon arriving from Makkah in Rabi' al-Awwal 1 AH (622 CE).",
+    "asbab_al_nuzul": "Surah Al-Tawbah (9:108) praises it as 'a mosque founded on taqwa (consciousness of God) from the very first day.'",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_arafat",
+    "name": "Plain of Arafat",
+    "arabic_name": "عَرَفَات",
+    "classical_aliases": [
+      "Jabal al-Rahmah"
+    ],
+    "region": "Hijaz",
+    "coords": [
+      21.3549,
+      39.9841
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 5,
+    "category": "QURANIC_AND_SEERAH",
+    "quran_refs": [
+      "2:198",
+      "5:3"
+    ],
+    "summary": "Pinnacle station of Hajj and site of the Prophet's (ﷺ) Farewell Sermon (Khutbat al-Wada') on 9 Dhul-Hijjah 10 AH (632 CE), establishing universal human dignity and equality.",
+    "asbab_al_nuzul": "Surah Al-Ma'idah (5:3) ('This day I have perfected for you your religion') was revealed here (Sahih al-Bukhari 45).",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_muzdalifah",
+    "name": "Muzdalifah (Al-Mash'ar al-Haram)",
+    "arabic_name": "الْمُزْدَلِفَة / الْمَشْعَرُ الْحَرَام",
+    "classical_aliases": [
+      "Jam'"
+    ],
+    "region": "Hijaz",
+    "coords": [
+      21.3925,
+      39.9369
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 3,
+    "category": "QURANIC_AND_SEERAH",
+    "quran_refs": [
+      "2:198"
+    ],
+    "summary": "Open plain between Arafat and Mina where pilgrims spend the night of 10 Dhul-Hijjah in remembrance of Allah.",
+    "asbab_al_nuzul": "Surah Al-Baqarah (2:198) explicitly commands remembrance at Al-Mash'ar al-Haram.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_mina",
+    "name": "Mina",
+    "arabic_name": "مِنَى",
+    "classical_aliases": [
+      "Al-Aqabah (Pledges of Aqabah)"
+    ],
+    "region": "Hijaz",
+    "coords": [
+      21.4133,
+      39.8933
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 4,
+    "category": "QURANIC_AND_SEERAH",
+    "quran_refs": [
+      "2:203"
+    ],
+    "summary": "Valley east of Makkah hosting the Jamarat rites and the secret First and Second Pledges of Al-Aqabah (621–622 CE) between the Prophet (ﷺ) and the Ansar of Yathrib.",
+    "asbab_al_nuzul": "Surah Al-Baqarah (2:203) legislates the 'numbered days' (Ayyam al-Tashriq) spent in Mina.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_safa_marwah",
+    "name": "Al-Safa & Al-Marwah",
+    "arabic_name": "الصَّفَا وَالْمَرْوَة",
+    "classical_aliases": [
+      "Al-Mas'a"
+    ],
+    "region": "Hijaz",
+    "coords": [
+      21.4234,
+      39.8274
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 1,
+    "category": "QURANIC_AND_SEERAH",
+    "quran_refs": [
+      "2:158"
+    ],
+    "summary": "Twin hills adjacent to the Ka'bah commemorating Hajar's search for water; also where the Prophet (ﷺ) first publicly summoned Quraysh clans after Surah Al-Shu'ara 26:214.",
+    "asbab_al_nuzul": "Surah Al-Baqarah (2:158) designates Al-Safa and Al-Marwah among the Symbols of Allah (Sha'a'ir Allah).",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_babil",
+    "name": "Babil (Babylon)",
+    "arabic_name": "بَابِل",
+    "classical_aliases": [
+      "Ard Babil"
+    ],
+    "region": "Iraq / Mesopotamia",
+    "coords": [
+      32.5364,
+      44.4208
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 10,
+    "category": "QURANIC_PROPHETIC",
+    "quran_refs": [
+      "2:102"
+    ],
+    "summary": "Ancient Mesopotamian metropolis explicitly named in Surah Al-Baqarah in connection with the trial of Harut and Marut and the historical context of Prophet Sulayman (AS).",
+    "asbab_al_nuzul": "Surah Al-Baqarah (2:102) exonerates Prophet Sulayman (AS) from sorcery and situates the test of Harut and Marut in Babil.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_saba",
+    "name": "Saba' (Ma'rib, Yemen)",
+    "arabic_name": "سَبَأ / مَأْرِب",
+    "classical_aliases": [
+      "Sadd Ma'rib (Great Dam of Ma'rib)"
+    ],
+    "region": "Yemen",
+    "coords": [
+      15.4622,
+      45.3258
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 15,
+    "category": "QURANIC_PROPHETIC",
+    "quran_refs": [
+      "34:15",
+      "34:16",
+      "27:22"
+    ],
+    "summary": "Ancient Sabaean kingdom famous for its agricultural hydraulic engineering (Dam of Ma'rib), Queen Bilqis's diplomacy with Prophet Sulayman (AS), and the subsequent Flood of al-Arim.",
+    "asbab_al_nuzul": "Surah Saba' (34:15–19) cites its lush gardens and connected trading towns as a lesson in gratitude vs. civilizational collapse.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_nineveh",
+    "name": "Nineveh (Ninawa / Mosul)",
+    "arabic_name": "نِينَوَى",
+    "classical_aliases": [
+      "Qaryat Yunus"
+    ],
+    "region": "Iraq / Mesopotamia",
+    "coords": [
+      36.3594,
+      43.1528
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 12,
+    "category": "QURANIC_PROPHETIC",
+    "quran_refs": [
+      "10:98",
+      "37:147"
+    ],
+    "summary": "Assyrian capital of over one hundred thousand inhabitants to whom Prophet Yunus (AS) was sent—the only ancient nation in the Qur'an that collectively repented before punishment struck.",
+    "asbab_al_nuzul": "Surah Yunus (10:98) and Surah Al-Saffat (37:147–148) highlight the collective repentance of the people of Yunus.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_judi",
+    "name": "Mount Al-Judi",
+    "arabic_name": "الْجُودِيّ",
+    "classical_aliases": [
+      "Jabal al-Judi (Cudi Dagi)"
+    ],
+    "region": "Upper Mesopotamia / SE Anatolia",
+    "coords": [
+      37.3761,
+      42.4581
+    ],
+    "certainty_level": "CONTESTED",
+    "certainty_radius_km": 90,
+    "category": "QURANIC_PROPHETIC",
+    "quran_refs": [
+      "11:44"
+    ],
+    "summary": "Mountain where the Ark of Prophet Nuh (AS) came to rest after the Deluge.",
+    "asbab_al_nuzul": "Surah Hud (11:44): 'And it [the Ark] came to rest upon Al-Judi.'",
+    "ikhtilaf_notes": [
+      {
+        "topic": "Geographic identification of Al-Judi",
+        "positions": [
+          {
+            "school": "Al-Tabari, Ibn Kathir & Yaqut al-Hamawi",
+            "view": "Jabal al-Judi near Jazirat Ibn Umar (modern Cizre, SE Turkey / northern Iraq border)."
+          },
+          {
+            "school": "Alternative Classical / Regional Reports",
+            "view": "Some broader traditions associate it with the wider Ararat/Armenian highland range, though classical Arabic geographers distinguish Al-Judi specifically."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "loc_ukhdud",
+    "name": "Al-Ukhdud (Najran)",
+    "arabic_name": "الأُخْدُود / نَجْرَان",
+    "classical_aliases": [
+      "Ashab al-Ukhdud"
+    ],
+    "region": "Southern Arabia",
+    "coords": [
+      17.4767,
+      44.1783
+    ],
+    "certainty_level": "REGIONAL",
+    "certainty_radius_km": 20,
+    "category": "QURANIC_PROPHETIC",
+    "quran_refs": [
+      "85:4",
+      "85:5"
+    ],
+    "summary": "Site associated with the People of the Trench (Ashab al-Ukhdud)—early monotheist believers martyred in fiery trenches under Himyarite persecution (6th century CE).",
+    "asbab_al_nuzul": "Surah Al-Buruj (85:4–10) consoles persecuted Makkans through the steadfastness of Ashab al-Ukhdud (detailed in Sahih Muslim 3005).",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_rass",
+    "name": "Ashab al-Rass (People of the Well)",
+    "arabic_name": "أَصْحَابُ الرَّسّ",
+    "classical_aliases": [
+      "Al-Rass"
+    ],
+    "region": "Arabia / Contested",
+    "coords": [
+      25.8694,
+      43.4972
+    ],
+    "certainty_level": "CONTESTED",
+    "certainty_radius_km": 250,
+    "category": "QURANIC_PROPHETIC",
+    "quran_refs": [
+      "25:38",
+      "50:12"
+    ],
+    "summary": "Ancient community mentioned alongside 'Ad and Thamud who rejected their messenger.",
+    "asbab_al_nuzul": "Surah Al-Furqan (25:38) and Surah Qaf (50:12) cite them as a historical warning.",
+    "ikhtilaf_notes": [
+      {
+        "topic": "Location of Al-Rass",
+        "positions": [
+          {
+            "school": "Ibn Kathir (summarizing early reports)",
+            "view": "Some scholars placed Al-Rass in Al-Yamamah / Najd (modern Qassim) or Hadhramaut."
+          },
+          {
+            "school": "Al-Qurtubi & Yaqut",
+            "view": "Other narrations linked it to a well in Azerbaijan (Aras River) or Antioch; no single site has consensus."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "loc_sodom",
+    "name": "Al-Mu'tafikah (Dead Sea Basin)",
+    "arabic_name": "الْمُؤْتَفِكَة",
+    "classical_aliases": [
+      "Qura Qawm Lut",
+      "Bahr Lut"
+    ],
+    "region": "Al-Sham",
+    "coords": [
+      31.2,
+      35.48
+    ],
+    "certainty_level": "REGIONAL",
+    "certainty_radius_km": 40,
+    "category": "QURANIC_PROPHETIC",
+    "quran_refs": [
+      "15:74",
+      "15:76",
+      "53:53"
+    ],
+    "summary": "Overturned settlements of the people of Prophet Lut (AS) located along the ancient caravan highway between Arabia and Syria.",
+    "asbab_al_nuzul": "Surah Al-Hijr (15:76) notes: 'And indeed, they are on an established road'—a direct visual reminder to Makkan merchants traveling to Al-Sham.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_majma_bahrayn",
+    "name": "Majma' al-Bahrayn (Junction of the Two Seas)",
+    "arabic_name": "مَجْمَعُ الْبَحْرَيْن",
+    "classical_aliases": [
+      "Meeting of Musa & Al-Khidr"
+    ],
+    "region": "Red Sea / Mediterranean (Contested)",
+    "coords": [
+      27.73,
+      34.25
+    ],
+    "certainty_level": "CONTESTED",
+    "certainty_radius_km": 280,
+    "category": "QURANIC_PROPHETIC",
+    "quran_refs": [
+      "18:60",
+      "18:61"
+    ],
+    "summary": "Symbolic and geographic destination where Prophet Musa (AS) sought out Al-Khidr to learn hidden divine wisdom.",
+    "asbab_al_nuzul": "Surah Al-Kahf (18:60–82) and Sahih al-Bukhari (122).",
+    "ikhtilaf_notes": [
+      {
+        "topic": "Location of Majma' al-Bahrayn",
+        "positions": [
+          {
+            "school": "Ras Muhammad (Sinai — Gulfs of Suez & Aqaba)",
+            "view": "Popular modern geographic reading aligning with Musa's Sinai context."
+          },
+          {
+            "school": "Classical Tafsir (Qatadah / Al-Tabari)",
+            "view": "Variously proposed as the junction of the Persian and Roman seas, or the Strait of Tangier/Gibraltar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "loc_hebron",
+    "name": "Al-Khalil (Hebron)",
+    "arabic_name": "الْخَلِيل",
+    "classical_aliases": [
+      "Masjid al-Ibrahimi",
+      "Habrun"
+    ],
+    "region": "Al-Sham",
+    "coords": [
+      31.5247,
+      35.1107
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 4,
+    "category": "QURANIC_PROPHETIC",
+    "quran_refs": [
+      "21:71"
+    ],
+    "summary": "City of Prophet Ibrahim (AS) ('Khalil Allah'), resting place of the Patriarchs, and major endowment center from the Rashidun era onward.",
+    "asbab_al_nuzul": "Part of 'the land which We had blessed for the worlds' (Surah Al-Anbiya 21:71).",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_yemen_sanaa",
+    "name": "Sana'a (Yemen)",
+    "arabic_name": "صَنْعَاء / الْيَمَن",
+    "classical_aliases": [
+      "Al-Yaman"
+    ],
+    "region": "Yemen",
+    "coords": [
+      15.3694,
+      44.191
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 10,
+    "category": "SEERAH_AND_DIPLOMACY",
+    "quran_refs": [
+      "106:2"
+    ],
+    "summary": "Southern terminus of Quraysh's winter trade journey (Rihlat al-Shita'); peacefully embraced Islam in 9–10 AH and received Mu'adh ibn Jabal as chief jurist and governor.",
+    "asbab_al_nuzul": "Surah Quraysh (106:2) references the winter caravan route to Yemen.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_basra",
+    "name": "Al-Basrah",
+    "arabic_name": "الْبَصْرَة",
+    "classical_aliases": [
+      "Misr al-Basrah"
+    ],
+    "region": "Iraq / Mesopotamia",
+    "coords": [
+      30.5085,
+      47.7804
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 10,
+    "category": "RASHIDUN_AND_STATECRAFT",
+    "quran_refs": [],
+    "summary": "Founded in 14–17 AH under Caliph Umar ibn al-Khattab as a maritime gateway to the Gulf; became the intellectual cradle of Arabic grammar (Sibawayh), Hadith, and early asceticism (Al-Hasan al-Basri).",
+    "asbab_al_nuzul": "Primary hub of the Basran linguistic and Hadith schools.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_siffin",
+    "name": "Siffin (Upper Euphrates)",
+    "arabic_name": "صِفِّين",
+    "classical_aliases": [
+      "Raqqa Plain"
+    ],
+    "region": "Al-Sham / Euphrates",
+    "coords": [
+      35.93,
+      38.9
+    ],
+    "certainty_level": "REGIONAL",
+    "certainty_radius_km": 20,
+    "category": "RASHIDUN_AND_STATECRAFT",
+    "quran_refs": [],
+    "summary": "Site of the 37 AH (657 CE) confrontation and arbitration (Tahkim) between Caliph Ali ibn Abi Talib and Mu'awiyah ibn Abi Sufyan—a defining constitutional turning point.",
+    "asbab_al_nuzul": "Extensively analyzed in classical jurisprudence on intra-Muslim conflict (Ahkam al-Bughat).",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_karbala",
+    "name": "Karbala (Al-Taf)",
+    "arabic_name": "كَرْبَلَاء / الطَّفّ",
+    "classical_aliases": [
+      "Al-Taf"
+    ],
+    "region": "Iraq / Mesopotamia",
+    "coords": [
+      32.616,
+      44.0249
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 6,
+    "category": "CLASSICAL_EXPANSION",
+    "quran_refs": [],
+    "summary": "Site of the martyrdom of Al-Husayn ibn Ali (RA), grandson of the Prophet (ﷺ), on 10 Muharram 61 AH (680 CE)—an enduring moral symbol of standing against tyranny.",
+    "asbab_al_nuzul": "Recorded across all major Sunni and Shi'i historical chronicles (Al-Tabari, Ibn Kathir).",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_kairouan",
+    "name": "Al-Qayrawan (Kairouan)",
+    "arabic_name": "الْقَيْرَوَان",
+    "classical_aliases": [
+      "Ifriqiyah Capital"
+    ],
+    "region": "North Africa (Maghrib)",
+    "coords": [
+      35.6781,
+      10.0963
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 6,
+    "category": "CLASSICAL_EXPANSION",
+    "quran_refs": [],
+    "summary": "Founded by Uqbah ibn Nafi' in 50 AH (670 CE); became the premier center of Maliki jurisprudence and scholarship across North Africa.",
+    "asbab_al_nuzul": "Home to the Great Mosque of Uqbah and pivotal Maliki jurists such as Sahnun.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_baghdad",
+    "name": "Baghdad (Madinat al-Salam)",
+    "arabic_name": "بَغْدَاد / مَدِينَةُ السَّلَام",
+    "classical_aliases": [
+      "The Round City",
+      "Bayt al-Hikmah"
+    ],
+    "region": "Iraq / Mesopotamia",
+    "coords": [
+      33.3152,
+      44.3661
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 8,
+    "category": "CLASSICAL_EXPANSION",
+    "quran_refs": [],
+    "summary": "Founded by Abbasid Caliph Al-Mansur in 145 AH (762 CE); global center of jurisprudence (Imam Ahmad, Imam al-Shafi'i), theology (Al-Ghazali), and scientific translation (Bayt al-Hikmah).",
+    "asbab_al_nuzul": "Intellectual capital of the Islamic Golden Age for five centuries.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_cordoba",
+    "name": "Qurtubah (Cordoba)",
+    "arabic_name": "قُرْطُبَة",
+    "classical_aliases": [
+      "Capital of Al-Andalus"
+    ],
+    "region": "Al-Andalus / Iberia",
+    "coords": [
+      37.8882,
+      -4.7794
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 6,
+    "category": "CLASSICAL_EXPANSION",
+    "quran_refs": [],
+    "summary": "Capital of Umayyad Al-Andalus established by Abd al-Rahman I (756 CE); famed for its Great Mosque, 400,000-volume royal library, and scholars like Ibn Rushd and Al-Qurtubi.",
+    "asbab_al_nuzul": "Bridge of classical Islamic science and philosophy into Europe.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_bukhara",
+    "name": "Bukhara",
+    "arabic_name": "بُخَارَى",
+    "classical_aliases": [
+      "Transoxiana / Ma Wara' al-Nahr"
+    ],
+    "region": "Central Asia",
+    "coords": [
+      39.7747,
+      64.4286
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 8,
+    "category": "CLASSICAL_EXPANSION",
+    "quran_refs": [],
+    "summary": "Jewel of Transoxiana; birthplace of Imam Muhammad ibn Isma'il al-Bukhari (compiler of Sahih al-Bukhari) and polymath Ibn Sina (Avicenna).",
+    "asbab_al_nuzul": "Demonstrates the global scholarly network of Hadith authentication.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_nishapur",
+    "name": "Nishapur (Naysabur)",
+    "arabic_name": "نَيْسَابُور",
+    "classical_aliases": [
+      "Khurasan Scholarly Hub"
+    ],
+    "region": "Khurasan / Persia",
+    "coords": [
+      36.2133,
+      58.7958
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 8,
+    "category": "CLASSICAL_EXPANSION",
+    "quran_refs": [],
+    "summary": "Major Khurasani center of Hadith and Kalam; home of Imam Muslim ibn al-Hajjaj (compiler of Sahih Muslim) and teaching seat of Imam al-Juwayni and Imam al-Ghazali.",
+    "asbab_al_nuzul": "Key node in the eastern Islamic scholarly circuit.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_constantinople",
+    "name": "Al-Qustantiniyyah (Istanbul)",
+    "arabic_name": "الْقُسْطَنْطِينِيَّة / إِسْطَنْبُول",
+    "classical_aliases": [
+      "Islambol",
+      "Constantinople"
+    ],
+    "region": "Anatolia / Rum",
+    "coords": [
+      41.0082,
+      28.9784
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 8,
+    "category": "CLASSICAL_EXPANSION",
+    "quran_refs": [],
+    "summary": "Opened by Ottoman Sultan Mehmed II (Al-Fatih) in 857 AH (1453 CE), transforming the Byzantine capital into the seat of the Ottoman Caliphate for nearly five centuries.",
+    "asbab_al_nuzul": "Associated in historical tradition with the prophetic glad tiding recorded in Musnad Ahmad.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_fez",
+    "name": "Fez (Al-Qarawiyyin)",
+    "arabic_name": "فَاس / الْقَرَوِيِّين",
+    "classical_aliases": [
+      "Madinat Fas"
+    ],
+    "region": "North Africa (Maghrib)",
+    "coords": [
+      34.0649,
+      -4.9735
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 5,
+    "category": "CLASSICAL_EXPANSION",
+    "quran_refs": [],
+    "summary": "Founded by Idris I/II; home to University of Al-Qarawiyyin founded by Fatimah al-Fihri in 859 CE—the world's oldest continuously operating degree-granting university.",
+    "asbab_al_nuzul": "Premier western Islamic center of Maliki jurisprudence and astronomy.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_samarkand",
+    "name": "Samarkand",
+    "arabic_name": "سَمَرْقَنْد",
+    "classical_aliases": [
+      "Marakanda"
+    ],
+    "region": "Central Asia",
+    "coords": [
+      39.6542,
+      66.9597
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 8,
+    "category": "CLASSICAL_EXPANSION",
+    "quran_refs": [],
+    "summary": "Silk Road metropolis of Transoxiana; home to Imam al-Maturidi, Ulugh Beg's observatory, and the earliest paper-making industry in the Islamic world.",
+    "asbab_al_nuzul": "Center of Maturidi theology and astronomical science.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_delhi",
+    "name": "Delhi",
+    "arabic_name": "دِهْلِي",
+    "classical_aliases": [
+      "Shahjahanabad"
+    ],
+    "region": "South Asia (Al-Hind)",
+    "coords": [
+      28.6139,
+      77.209
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 10,
+    "category": "CLASSICAL_EXPANSION",
+    "quran_refs": [],
+    "summary": "Seat of the Delhi Sultanate and Mughal Empire; center of South Asian Hadith and reform scholarship (Shah Waliullah al-Dihlawi).",
+    "asbab_al_nuzul": "Key hub of Indo-Islamic civilization.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_timbuktu",
+    "name": "Timbuktu (Sankore)",
+    "arabic_name": "تِمْبُكْتُو",
+    "classical_aliases": [
+      "City of 333 Saints"
+    ],
+    "region": "West Africa",
+    "coords": [
+      16.7666,
+      -3.0026
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 6,
+    "category": "CLASSICAL_EXPANSION",
+    "quran_refs": [],
+    "summary": "Saharan university metropolis under the Mali and Songhai empires housing hundreds of thousands of Arabic manuscripts at Sankore.",
+    "asbab_al_nuzul": "Testament to West African Islamic scholarship (Ahmad Baba al-Tinbukti).",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_melaka",
+    "name": "Melaka (Malay Archipelago)",
+    "arabic_name": "مَلَقَا",
+    "classical_aliases": [
+      "Malacca Sultanate"
+    ],
+    "region": "Southeast Asia (Nusantara)",
+    "coords": [
+      2.1896,
+      102.2501
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 6,
+    "category": "CLASSICAL_EXPANSION",
+    "quran_refs": [],
+    "summary": "Maritime sultanate that catalyzed the peaceful spread of Islam across the Malay-Indonesian archipelago via trade, Shafi'i jurisprudence, and Jawi scholarship.",
+    "asbab_al_nuzul": "Gateway of Islam in Southeast Asia.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_granada",
+    "name": "Granada (Gharnatah)",
+    "arabic_name": "غَرْنَاطَة",
+    "classical_aliases": [
+      "Al-Hamra (Alhambra)"
+    ],
+    "region": "Al-Andalus / Iberia",
+    "coords": [
+      37.1773,
+      -3.5986
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 5,
+    "category": "CLASSICAL_EXPANSION",
+    "quran_refs": [],
+    "summary": "Final Nasrid bastion of Al-Andalus (1238–1492 CE); home to Imam al-Shatibi (architect of Maqasid al-Shari'ah) and the Alhambra.",
+    "asbab_al_nuzul": "Cradle of Maqasid legal philosophy.",
+    "ikhtilaf_notes": []
+  },
+  {
+    "id": "loc_ayn_jalut",
+    "name": "Ayn Jalut (Spring of Goliath)",
+    "arabic_name": "عَيْنُ جَالُوت",
+    "classical_aliases": [
+      "Jezreel Valley"
+    ],
+    "region": "Al-Sham",
+    "coords": [
+      32.55,
+      35.356
+    ],
+    "certainty_level": "EXACT",
+    "certainty_radius_km": 8,
+    "category": "CLASSICAL_EXPANSION",
+    "quran_refs": [],
+    "summary": "Site of the decisive 658 AH (1260 CE) Mamluk victory under Sultan Qutuz and Baybars that halted the Mongol advance into Egypt and the Hijaz.",
+    "asbab_al_nuzul": "Turning point preserving Cairo and the Hijaz.",
+    "ikhtilaf_notes": []
+  }
+]
